@@ -1,60 +1,129 @@
-INSTALLATION
+OFFLINE AI PROGRAMMER — INSTALLATION GUIDE
+==========================================
 
-1. Close Uncensored AI Studio completely.
+IMPORTANT
+---------
+- This project supports Windows, Linux, and supported macOS systems.
+- Large AI model files are not included in the Git repository.
+- Internet access may be required for first-time setup and model downloads.
+- After required runtimes and models are installed, supported inference tasks can run locally.
 
-2. Back up this folder:
+OPTION A — DOWNLOAD THE ZIP FROM GITHUB
+---------------------------------------
+1. Open:
+   https://github.com/ajleveriza1108/Offline-AI-Programmer
 
-   D:\Uncensored-Local-Writer\loader
+2. Select the green "Code" button.
 
-3. Extract the ZIP.
+3. Select "Download ZIP".
 
-4. Copy every Python file from the ZIP's loader folder into:
+4. Wait for the ZIP file to finish downloading.
 
-   D:\Uncensored-Local-Writer\loader
+5. Extract the ZIP completely before launching the application.
+   Do not run the launch script from inside the compressed ZIP preview.
 
-   Allow Windows to replace the existing files.
+6. The extracted folder will usually be named:
+   Offline-AI-Programmer-main
 
-5. Delete Python cache folders. In PowerShell:
+OPTION B — CLONE WITH GIT
+-------------------------
+git clone https://github.com/ajleveriza1108/Offline-AI-Programmer.git
+cd Offline-AI-Programmer
 
-   Get-ChildItem "D:\Uncensored-Local-Writer" -Directory -Recurse -Filter "__pycache__" | Remove-Item -Recurse -Force
+WINDOWS
+-------
+1. Open the extracted project folder.
+2. Double-click:
+   windows.bat
+3. Allow the first-time setup to finish.
+4. The application should open in a browser.
+5. If the browser does not open automatically, use the URL printed in the terminal. The preferred address is:
+   http://localhost:1420
 
-6. Compile-check the loader:
+PowerShell launch alternative:
 
-   python -m compileall -q "D:\Uncensored-Local-Writer\loader"
+cd "C:\Path\To\Offline-AI-Programmer"
+.\windows.bat
 
-7. Restart Uncensored AI Studio.
+LINUX
+-----
+1. Open a terminal in the extracted project folder.
+2. Make the launcher executable:
 
-8. Translation spot test:
+chmod +x linux.sh
 
-   Translate this into Filipino: The application works completely offline.
+3. Launch:
 
-   The generated internal prompt must contain:
+./linux.sh
 
-   # TASK OUTPUT CONTRACT
-   - Translate all human-readable source text into Filipino.
-   - Return only the Filipino translation.
-   - Do not repeat the source text or add an explanation.
+Optional Linux setup modes may be available through launcher flags. Run the launcher only with options documented by the project.
 
-9. Expected final model response should be Filipino only, for example:
+MACOS
+-----
+1. Open Terminal in the extracted project folder.
+2. Make the launcher executable:
 
-   Ganap na gumagana offline ang application.
+chmod +x mac.sh
 
-FILES INCLUDED
+3. Launch:
 
-- context_optimizer.py
-- intent_classifier.py
-- prompt_builder.py
-- prompt_optimizer.py
-- runtime.py
-- server_bridge.py
-- skill_conflict_resolver.py
-- skill_dependency.py
-- skill_pipeline.py
-- skill_ranker.py
+./mac.sh
 
-TEST SCRIPT
+The current packaged macOS backend is intended for supported Apple Silicon systems. Intel-based macOS systems may require unsupported custom builds.
 
-Run from the extracted package only when the repository path in TEST_V4.py is
-available, or adjust PROJECT at the top of that file:
+MODEL FILES
+-----------
+Text models:
+- Use llama.cpp-compatible GGUF chat, instruct, or coder models.
+- Place imported text models in:
+  app/llm-models/
 
-   python TEST_V4.py
+Image models:
+- Place compatible single-file image checkpoints in:
+  app/models/
+
+Speech and text-to-speech assets:
+- Use the included setup and Model Manager workflows.
+
+Do not commit downloaded model files to GitHub. They are large and may have separate licenses.
+
+VERIFY THE PROJECT
+------------------
+From the project root, verify that these files and folders exist:
+
+Skills/
+app/
+loader/
+scripts/
+launcher.py
+windows.bat
+linux.sh
+mac.sh
+
+Python syntax check:
+
+python -m compileall -q loader
+
+Frontend dependency and build check, when Node.js/npm are available:
+
+cd app/frontend
+npm install
+npm run build
+
+Return to the project root before launching the full application.
+
+TROUBLESHOOTING
+---------------
+1. Read the exact error shown in the launch terminal.
+2. Confirm that the project was fully extracted.
+3. Confirm that model files are in the correct folders.
+4. Confirm that ports 1420, 8080, and 10086 are not blocked by another process.
+5. Use the platform-specific reset script only when required:
+
+Windows:
+  scripts\reset\reset.ps1
+
+Linux/macOS:
+  scripts/reset/reset.sh
+
+6. Do not delete model folders unless you have backups.

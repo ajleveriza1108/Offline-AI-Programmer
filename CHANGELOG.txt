@@ -1,70 +1,40 @@
-UNCENSORED LOCAL WRITER — SKILL ROUTING FIX V4
+OFFLINE AI PROGRAMMER — CHANGELOG
+================================
 
-Built on the verified V3 routing engine.
+Version 0.1.0 — Project Conversion
+----------------------------------
 
-IMPROVEMENTS
+PROJECT
+- Created a new standalone repository named Offline AI Programmer.
+- Started a new Git history for the converted project.
+- Retained the cross-platform local AI runtime and frontend.
 
-1. Translation output enforcement
-   - Detects the requested target language from the user's request.
-   - Adds a task-specific output contract.
-   - Forces translation-only output unless the user asks for an explanation,
-     bilingual output, notes, or the source text.
-   - Explicitly prevents answering in the source language except for names,
-     code, URLs, and terms that must remain unchanged.
+REMOVED
+- Removed the former Skills/Writing Assistant module.
+- Removed the former root-level Business Writer skill.
+- Removed the former root-level Content Planner skill.
 
-2. Task-specific output contracts
-   - Exact email counts, such as "three-email campaign".
-   - Analysis-only requests explicitly prohibit rewriting.
-   - Proofreading requests return corrected text rather than review reports.
-   - Resume requests prohibit invented experience, employers, metrics,
-     certifications, and achievements.
+RETAINED
+- Generic Skills/Core configuration.
+- Python loader and routing architecture.
+- React and Vite frontend.
+- Local text-model runtime.
+- Image-generation workspace.
+- Speech-to-text workspace.
+- Text-to-speech workspace.
+- Windows, Linux, and macOS launchers.
 
-3. Current-request isolation
-   - Normalizes line endings and removes unsafe control characters.
-   - Supports string, dictionary, and multimodal text-part input.
-   - Ignores non-text multimodal parts.
-   - Detects a previously generated skill prompt accidentally sent back as the
-     user request and extracts only its last USER REQUEST section.
-   - Preserves legitimate multi-paragraph user content.
+IN PROGRESS
+- Remove remaining writing-specific tests and orchestration references.
+- Replace old project branding.
+- Add the Developer Assistant module.
+- Add Programming skills.
+- Add Web Development skills.
+- Add Prompt Engineering skills.
+- Replace writing intents with developer intents.
+- Add developer-focused prompt contracts and regression tests.
 
-4. Input diagnostics
-   - Raw and normalized character counts.
-   - Line and paragraph counts.
-   - SHA-256 request fingerprint.
-   - Generated-prompt unwrapping status.
-   - Warnings for embedded internal markers and suspicious multiple content
-     blocks in a sentence-only proofreading request.
-
-5. Routing diagnostics
-   - Selection reasons and matched intents.
-   - Direct-route versus dependency source.
-   - Top rejected relevant candidates.
-   - Translation target and exact requested email count.
-   - Task output contract surfaced through Runtime, SkillPipeline, and the
-     server bridge.
-
-6. Smaller prompts
-   - Maximum compact skill block reduced from 1500 to 1300 characters.
-   - Skill prompt budget reduced from 40% to 35%.
-   - Original routing behavior and maximum of three active skills preserved.
-
-UNCHANGED AND STILL INCLUDED
-
-- context_optimizer.py
-- intent_classifier.py
-- prompt_optimizer.py
-- skill_conflict_resolver.py
-- skill_dependency.py
-- skill_ranker.py
-
-TEST STATUS
-
-- 12/12 routing regression tests passed.
-- Translation output-contract tests passed.
-- Translation-with-explanation exception passed.
-- Exact email-count contract passed.
-- Analysis-only and proofreading output contracts passed.
-- Recursive generated-prompt isolation passed.
-- Multimodal text extraction passed.
-- Suspicious input warning passed.
-- Explicit-name routing passed for all 78/78 discovered skills.
+NOTES
+- Model files are not included in the repository.
+- First-time setup and model downloads may require internet access.
+- Local inference is intended to run on the user's own hardware after setup.

@@ -44,7 +44,7 @@ coreml_venv_ready() {
 
 echo ""
 echo "  ============================================================"
-echo "   Uncensored AI Studio - Apple Silicon CoreML NPU Setup"
+echo "   Offline AI Programmer - Apple Silicon CoreML NPU Setup"
 echo "  ============================================================"
 echo ""
 

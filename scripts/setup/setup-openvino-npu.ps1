@@ -98,7 +98,7 @@ function Ensure-PortablePython {
 
 Write-Host ""
 Write-Host "  ============================================================"
-Write-Host "   Uncensored AI Studio - OpenVINO NPU Setup"
+Write-Host "   Offline AI Programmer - OpenVINO NPU Setup"
 Write-Host "   Portable Python runtime: app/tools/python-win"
 Write-Host "  ============================================================"
 Write-Host ""

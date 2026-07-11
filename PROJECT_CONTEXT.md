@@ -1,1000 +1,267 @@
-\# Uncensored Local Writer
+# Offline AI Programmer — Project Context
 
-\## AI Project Context
+> Read this file completely before generating or modifying code.
 
+## Project Goal
 
+Offline AI Programmer is a cross-platform local AI development workspace focused on three primary domains:
 
-> Read this file completely before generating code.
+1. Programming
+2. Web Development
+3. Prompt Engineering
 
+The project preserves the existing local AI runtime, model management, image generation, speech-to-text, and text-to-speech capabilities while replacing the former writing-specific skill package with a modular developer-assistance system.
 
+The application is intended to run on Windows, Linux, and supported macOS systems using local models and local backend processes after required runtimes and model files have been installed.
 
-\---
+## Core Technology
 
+- Python loader engine
+- React and Vite frontend
+- JavaScript server layer
+- llama.cpp-compatible GGUF text models
+- Local image-generation backend
+- Whisper-compatible speech-to-text backend
+- Kokoro text-to-speech runtime
 
+## Current Architecture
 
-\# Project Goal
-
-
-
-This project is building an \*\*offline AI Writing Assistant\*\* that runs completely locally.
-
-
-
-No cloud AI.
-
-
-
-No OpenAI API.
-
-
-
-No Anthropic API.
-
-
-
-Everything runs through:
-
-
-
-\- llama.cpp
-
-\- GGUF models
-
-\- Python Loader Engine
-
-\- JavaScript Server
-
-\- React Frontend
-
-
-
-The objective is to create a professional offline writing assistant similar to Claude Projects, GPTs, and Cline Skills.
-
-
-
-\---
-
-
-
-\# Current Architecture
-
-
-
-```
-
+```text
 User
-
-&#x20;       │
-
-&#x20;       ▼
-
-Frontend (React)
-
-&#x20;       │
-
-&#x20;       ▼
-
-serve.cjs
-
-&#x20;       │
-
-&#x20;       ▼
-
-server\_bridge.py
-
-&#x20;       │
-
-&#x20;       ▼
-
+  |
+  v
+React Frontend
+  |
+  v
+scripts/server/serve.cjs
+  |
+  v
+loader/server_bridge.py
+  |
+  v
 SkillPipeline
-
-&#x20;       │
-
-&#x20;       ▼
-
+  |
+  v
 Runtime
-
-&#x20;       │
-
-&#x20;       ▼
-
+  |
+  v
+IntentClassifier
+  |
+  v
+SkillRouter
+  |
+  v
 PromptBuilder
-
-&#x20;       │
-
-&#x20;       ▼
-
-llama.cpp
-
-&#x20;       │
-
-&#x20;       ▼
-
+  |
+  v
+Local llama.cpp Backend
+  |
+  v
 GGUF Model
-
 ```
 
+## Target Skill Module
 
+The new primary module is:
 
-\---
-
-
-
-\# Folder Structure
-
-
-
+```text
+Skills/Developer Assistant/
 ```
 
-loader/
+Planned module structure:
 
-&#x20;   runtime.py
-
-&#x20;   server\_bridge.py
-
-&#x20;   skill\_pipeline.py
-
-&#x20;   prompt\_builder.py
-
-&#x20;   skill\_router.py
-
-&#x20;   intent\_classifier.py
-
-&#x20;   module\_loader.py
-
-&#x20;   manifest\_loader.py
-
-&#x20;   directory\_loader.py
-
-&#x20;   ...
-
-
-
+```text
 Skills/
-
-
-
-&#x20;   Writing Assistant/
-
-
-
-&#x20;       manifest.json
-
-
-
-&#x20;       skills.json
-
-
-
-&#x20;       System/
-
-
-
-&#x20;       Engine/
-
-
-
-&#x20;       Intelligence/
-
-
-
-&#x20;       Knowledge/
-
-
-
-&#x20;       Skills/
-
-
-
-&#x20;       Templates/
-
-
-
-&#x20;       Evaluator/
-
-
-
-&#x20;       Examples/
-
-
-
-&#x20;       Personas/
-
-
-
-&#x20;       Styles/
-
-
-
-&#x20;       Workflows/
-
-
-
-&#x20;       Output Formats/
-
-
-
-&#x20;       Quality Rules/
-
+├── Core/
+└── Developer Assistant/
+    ├── manifest.json
+    ├── dependencies.json
+    ├── skills.json
+    ├── README.md
+    ├── Skills/
+    │   ├── Shared/
+    │   ├── Programming/
+    │   ├── Web Development/
+    │   └── Prompt Engineering/
+    ├── Personas/
+    ├── Knowledge/
+    ├── Templates/
+    ├── Workflows/
+    ├── Quality Rules/
+    ├── Output Formats/
+    ├── Examples/
+    └── Test/
 ```
 
+## Primary Intent Groups
+
+### Shared Development
+
+- requirements analysis
+- technical planning
+- solution architecture
+- file-structure planning
+- dependency analysis
+- compatibility review
+- documentation generation
+- quality review
+- revision management
+
+### Programming
+
+- code generation
+- code explanation
+- debugging
+- error-log analysis
+- code review
+- refactoring
+- test generation
+- algorithm design
+- performance optimization
+- security review
+- API development
+- database development
+- command-line development
+- Git and GitHub assistance
+
+### Web Development
+
+- HTML
+- CSS
+- JavaScript
+- TypeScript
+- React
+- frontend development
+- backend development
+- full-stack development
+- responsive design
+- accessibility
+- web performance
+- web security
+- authentication
+- SEO
+- browser debugging
+- deployment guidance
+
+### Prompt Engineering
+
+- prompt writing
+- prompt refinement
+- system prompt design
+- task decomposition
+- persona design
+- context building
+- few-shot example design
+- structured output design
+- prompt evaluation
+- prompt testing
+- prompt optimization
+- model adaptation
+- prompt debugging
+- prompt-injection review
+- RAG prompt design
+- agent workflow design
+
+## Loader Responsibilities
+
+The loader must:
+
+- discover modules dynamically
+- load only relevant skills
+- resolve skill dependencies
+- preserve the user's full current request
+- keep prompt size within model limits
+- avoid loading every resource for every request
+- expose diagnostics without corrupting JSON output
+- remain reusable for future modules
+
+## Prompt-Builder Requirements
+
+The PromptBuilder must:
+
+- include only the selected developer skills and required dependencies
+- preserve code blocks exactly when supplied by the user
+- keep file paths, filenames, commands, URLs, identifiers, and error messages intact
+- avoid inventing unseen file contents
+- distinguish proposed code from code that was actually executed
+- never claim tests passed unless a real test runner returned that result
+- provide complete replacement files when the user explicitly requests complete files
+- clearly label partial snippets and insertion points
+
+## Developer Output Contracts
+
+Generated development responses should normally:
+
+1. identify the affected files
+2. explain the root cause or design decision
+3. provide complete and usable code when requested
+4. include installation, build, test, and run commands when relevant
+5. preserve unrelated working functionality
+6. mention assumptions and unverified behavior
+7. consider Windows, Linux, and macOS compatibility
+8. avoid placeholders unless the user explicitly requests a scaffold
 
+## Coding Rules
 
-\---
+- Preserve the existing modular architecture.
+- Prefer small files with single responsibilities.
+- Do not rewrite unrelated working code.
+- Avoid hidden breaking changes.
+- Include error handling for realistic failure modes.
+- Use secure defaults.
+- Keep secrets out of source code.
+- Validate external input.
+- Use platform-independent paths where practical.
+- Do not claim filesystem, terminal, browser, Git, build, test, or deployment actions occurred unless an integrated tool actually performed them.
 
+## Communication Rules
 
+The JavaScript server parses structured output from Python processes.
 
-\# Pipeline
+- stdout must contain only the expected machine-readable output when JSON is required.
+- diagnostics and debugging messages must go to stderr.
+- logging must never corrupt the response parsed by `serve.cjs`.
 
+## Cross-Platform Requirements
 
+The project targets:
 
-Current execution flow
+- Windows through `windows.bat`
+- Linux through `linux.sh`
+- macOS through `mac.sh`
 
+Platform-specific commands must be labeled clearly. Do not give PowerShell syntax as Command Prompt syntax, and do not give Bash syntax as Windows syntax.
 
+## Current Status
 
-```
+Completed:
 
-User Prompt
+- standalone Git repository created
+- generic loader engine retained
+- React frontend retained
+- local model and media workspaces retained
+- former Writing Assistant module removed
+- generic `Skills/Core` configuration retained
 
+In progress:
 
+- remaining writing-specific references cleanup
+- Developer Assistant module
+- programming intent classification
+- developer-specific prompt contracts
+- skill routing tests
+- project rebranding
 
-↓
+## Next Milestones
 
+1. Finish removing obsolete writing-specific files and references.
+2. Add the Developer Assistant module manifest and registries.
+3. Create the first shared, programming, web-development, and prompt-engineering skills.
+4. Update intent classification and prompt contracts.
+5. Add routing and regression tests.
+6. Update the frontend wording and project documentation.
+7. Validate Windows, Linux, and macOS launch paths.
 
+## Long-Term Direction
 
-Intent Classifier
-
-
-
-↓
-
-
-
-Skill Router
-
-
-
-↓
-
-
-
-Directory Loader
-
-
-
-↓
-
-
-
-Prompt Builder
-
-
-
-↓
-
-
-
-server\_bridge.py
-
-
-
-↓
-
-
-
-serve.cjs
-
-
-
-↓
-
-
-
-llama.cpp
-
-
-
-↓
-
-
-
-Answer
-
-```
-
-
-
-\---
-
-
-
-\# Module System
-
-
-
-Each module has
-
-
-
-```
-
-manifest.json
-
-
-
-skills.json
-
-
-
-README.md
-
-
-
-Folders
-
-```
-
-
-
-Example
-
-
-
-```
-
-Skills/
-
-
-
-&#x20;   Writing Assistant/
-
-
-
-&#x20;   Bible Assistant/
-
-
-
-&#x20;   Coding Assistant/
-
-
-
-&#x20;   Legal Assistant/
-
-
-
-&#x20;   Medical Assistant/
-
-```
-
-
-
-The engine must support multiple modules.
-
-
-
-\---
-
-
-
-\# Runtime Responsibilities
-
-
-
-Runtime loads
-
-
-
-\- System
-
-\- Engine
-
-\- Intelligence
-
-\- Knowledge
-
-\- Quality Rules
-
-
-
-then loads only routed skills.
-
-
-
-Do NOT load every file.
-
-
-
-Runtime must keep prompt compact.
-
-
-
-\---
-
-
-
-\# Prompt Builder Responsibilities
-
-
-
-Prompt Builder
-
-
-
-\- loads markdown
-
-\- loads templates
-
-\- loads evaluator
-
-\- appends user prompt
-
-\- trims context safely
-
-
-
-Never cut off the user request.
-
-
-
-\---
-
-
-
-\# Skill Router Responsibilities
-
-
-
-Skill Router chooses only relevant skills.
-
-
-
-Example
-
-
-
-Business Proposal
-
-
-
-↓
-
-
-
-Proposal Writer
-
-
-
-Business Writer
-
-
-
-Grammar Editor
-
-
-
-Quality Reviewer
-
-
-
-Revision Manager
-
-
-
-Not every skill.
-
-
-
-\---
-
-
-
-\# Intent Classifier
-
-
-
-Intent examples
-
-
-
-Proposal
-
-
-
-Resume
-
-
-
-Blog
-
-
-
-Book
-
-
-
-Email
-
-
-
-Technical Writing
-
-
-
-SEO
-
-
-
-Translation
-
-
-
-Summarization
-
-
-
-Academic
-
-
-
-Documentation
-
-
-
-etc.
-
-
-
-The classifier should support multiple intents in the future.
-
-
-
-\---
-
-
-
-\# Design Rules
-
-
-
-Keep everything modular.
-
-
-
-Small files.
-
-
-
-Single responsibility.
-
-
-
-Avoid giant Python files.
-
-
-
-\---
-
-
-
-\# Coding Rules
-
-
-
-Always preserve existing architecture.
-
-
-
-Never rewrite working code unless requested.
-
-
-
-Never change folder structure.
-
-
-
-Never remove existing functionality.
-
-
-
-Prefer adding modules instead of modifying unrelated code.
-
-
-
-Python files should be complete.
-
-
-
-JavaScript modifications should be snippets unless explicitly requested.
-
-
-
-\---
-
-
-
-\# Logging Rules
-
-
-
-stdout
-
-
-
-ONLY JSON
-
-
-
-stderr
-
-
-
-Debug messages
-
-
-
-Reason
-
-
-
-serve.cjs parses stdout using
-
-
-
-JSON.parse()
-
-
-
-Debug output must never corrupt stdout.
-
-
-
-\---
-
-
-
-\# Current Communication
-
-
-
-serve.cjs
-
-
-
-↓
-
-
-
-server\_bridge.py
-
-
-
-↓
-
-
-
-JSON
-
-
-
-↓
-
-
-
-serve.cjs
-
-
-
-↓
-
-
-
-JSON.parse()
-
-
-
-\---
-
-
-
-\# Models
-
-
-
-Current backend
-
-
-
-llama.cpp
-
-
-
-Current format
-
-
-
-GGUF
-
-
-
-Current context
-
-
-
-4096
-
-
-
-Prompt size should remain below context limits.
-
-
-
-Avoid 60k-character prompts.
-
-
-
-\---
-
-
-
-\# Skills
-
-
-
-Skills are markdown.
-
-
-
-Example
-
-
-
-Proposal Writer.skill.md
-
-
-
-Resume Writer.skill.md
-
-
-
-Grammar Editor.skill.md
-
-
-
-SEO Writer.skill.md
-
-
-
-etc.
-
-
-
-Knowledge files
-
-
-
-Business Writing.md
-
-
-
-Technical Writing.md
-
-
-
-Grammar.md
-
-
-
-Professional Writing.md
-
-
-
-These are reference documents.
-
-
-
-\---
-
-
-
-\# Long-Term Vision
-
-
-
-Create an offline AI workspace supporting:
-
-
-
-Writing Assistant
-
-
-
-Coding Assistant
-
-
-
-Bible Assistant
-
-
-
-Research Assistant
-
-
-
-Office Assistant
-
-
-
-OCR Assistant
-
-
-
-PDF Assistant
-
-
-
-Image Assistant
-
-
-
-Voice Assistant
-
-
-
-Prompt Assistant
-
-
-
-all using the same loader architecture.
-
-
-
-\---
-
-
-
-\# Future Features
-
-
-
-Dynamic skill loading
-
-
-
-Skill chaining
-
-
-
-Memory
-
-
-
-Conversation history
-
-
-
-Project context
-
-
-
-Workflow execution
-
-
-
-Template recommendation
-
-
-
-Evaluator scoring
-
-
-
-Quality review
-
-
-
-Automatic revisions
-
-
-
-Multi-agent orchestration
-
-
-
-Plugin system
-
-
-
-\---
-
-
-
-\# Response Requirements
-
-
-
-When modifying code
-
-
-
-Always preserve architecture.
-
-
-
-Always explain breaking changes.
-
-
-
-Always keep compatibility.
-
-
-
-Generate production-quality Python.
-
-
-
-Avoid placeholders.
-
-
-
-Avoid pseudo-code.
-
-
-
-Prefer maintainable solutions.
-
-
-
-Never simplify the architecture.
-
-
-
-\---
-
-
-
-\# Current Status
-
-
-
-✔ Runtime
-
-✔ Prompt Builder
-
-✔ Skill Pipeline
-
-✔ Server Bridge
-
-✔ Skill Router
-
-✔ Intent Classifier
-
-✔ Directory Loader
-
-
-
-Currently integrating dynamic skills into the prompt pipeline.
-
-
-
-Next milestones
-
-
-
-\- Better Intent Classification
-
-\- Context Optimizer
-
-\- Dynamic Prompt Compression
-
-\- Skill Chaining
-
-\- Multi-module support
-
-\- Memory
-
-\- Plugin API
-
-
-
-End of document.
-
+The architecture should remain extensible so additional modules can be added later without replacing the core loader.
