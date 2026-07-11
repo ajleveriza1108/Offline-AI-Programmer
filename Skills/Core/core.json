@@ -1,0 +1,55 @@
+{
+  "name": "Uncensored Local Studio Core",
+  "version": "1.0.0",
+  "schema_version": 1,
+  "enabled": true,
+  "autoload": true,
+
+  "modules": [
+    {
+      "name": "Bootstrap",
+      "file": "bootstrap.json",
+      "priority": 100
+    },
+    {
+      "name": "Loader",
+      "file": "loader.json",
+      "priority": 95
+    },
+    {
+      "name": "Router",
+      "file": "router.json",
+      "priority": 90
+    },
+    {
+      "name": "Memory",
+      "file": "memory.json",
+      "priority": 85
+    },
+    {
+      "name": "Logger",
+      "file": "logger.json",
+      "priority": 80
+    },
+    {
+      "name": "Diagnostics",
+      "file": "diagnostics.json",
+      "priority": 75
+    },
+    {
+      "name": "Profiles",
+      "file": "profiles.json",
+      "priority": 70
+    },
+    {
+      "name": "Compatibility",
+      "file": "compatibility.json",
+      "priority": 65
+    },
+    {
+      "name": "Version",
+      "file": "version.json",
+      "priority": 60
+    }
+  ]
+}

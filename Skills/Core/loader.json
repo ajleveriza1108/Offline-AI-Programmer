@@ -1,0 +1,26 @@
+{
+  "autoload": true,
+
+  "discover": [
+    "Core",
+    "Writing Assistant"
+  ],
+
+  "required_files": [
+    "manifest.json",
+    "skills.json"
+  ],
+
+  "optional_files": [
+    "engine.json",
+    "system.json",
+    "knowledge.json",
+    "intelligence.json",
+    "evaluator.json",
+    "benchmark.json",
+    "test_manifest.json"
+  ],
+
+  "load_missing_optional": false,
+  "stop_on_missing_required": true
+}

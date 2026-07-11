@@ -1,0 +1,70 @@
+UNCENSORED LOCAL WRITER — SKILL ROUTING FIX V4
+
+Built on the verified V3 routing engine.
+
+IMPROVEMENTS
+
+1. Translation output enforcement
+   - Detects the requested target language from the user's request.
+   - Adds a task-specific output contract.
+   - Forces translation-only output unless the user asks for an explanation,
+     bilingual output, notes, or the source text.
+   - Explicitly prevents answering in the source language except for names,
+     code, URLs, and terms that must remain unchanged.
+
+2. Task-specific output contracts
+   - Exact email counts, such as "three-email campaign".
+   - Analysis-only requests explicitly prohibit rewriting.
+   - Proofreading requests return corrected text rather than review reports.
+   - Resume requests prohibit invented experience, employers, metrics,
+     certifications, and achievements.
+
+3. Current-request isolation
+   - Normalizes line endings and removes unsafe control characters.
+   - Supports string, dictionary, and multimodal text-part input.
+   - Ignores non-text multimodal parts.
+   - Detects a previously generated skill prompt accidentally sent back as the
+     user request and extracts only its last USER REQUEST section.
+   - Preserves legitimate multi-paragraph user content.
+
+4. Input diagnostics
+   - Raw and normalized character counts.
+   - Line and paragraph counts.
+   - SHA-256 request fingerprint.
+   - Generated-prompt unwrapping status.
+   - Warnings for embedded internal markers and suspicious multiple content
+     blocks in a sentence-only proofreading request.
+
+5. Routing diagnostics
+   - Selection reasons and matched intents.
+   - Direct-route versus dependency source.
+   - Top rejected relevant candidates.
+   - Translation target and exact requested email count.
+   - Task output contract surfaced through Runtime, SkillPipeline, and the
+     server bridge.
+
+6. Smaller prompts
+   - Maximum compact skill block reduced from 1500 to 1300 characters.
+   - Skill prompt budget reduced from 40% to 35%.
+   - Original routing behavior and maximum of three active skills preserved.
+
+UNCHANGED AND STILL INCLUDED
+
+- context_optimizer.py
+- intent_classifier.py
+- prompt_optimizer.py
+- skill_conflict_resolver.py
+- skill_dependency.py
+- skill_ranker.py
+
+TEST STATUS
+
+- 12/12 routing regression tests passed.
+- Translation output-contract tests passed.
+- Translation-with-explanation exception passed.
+- Exact email-count contract passed.
+- Analysis-only and proofreading output contracts passed.
+- Recursive generated-prompt isolation passed.
+- Multimodal text extraction passed.
+- Suspicious input warning passed.
+- Explicit-name routing passed for all 78/78 discovered skills.

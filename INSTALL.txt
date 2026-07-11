@@ -1,0 +1,60 @@
+INSTALLATION
+
+1. Close Uncensored AI Studio completely.
+
+2. Back up this folder:
+
+   D:\Uncensored-Local-Writer\loader
+
+3. Extract the ZIP.
+
+4. Copy every Python file from the ZIP's loader folder into:
+
+   D:\Uncensored-Local-Writer\loader
+
+   Allow Windows to replace the existing files.
+
+5. Delete Python cache folders. In PowerShell:
+
+   Get-ChildItem "D:\Uncensored-Local-Writer" -Directory -Recurse -Filter "__pycache__" | Remove-Item -Recurse -Force
+
+6. Compile-check the loader:
+
+   python -m compileall -q "D:\Uncensored-Local-Writer\loader"
+
+7. Restart Uncensored AI Studio.
+
+8. Translation spot test:
+
+   Translate this into Filipino: The application works completely offline.
+
+   The generated internal prompt must contain:
+
+   # TASK OUTPUT CONTRACT
+   - Translate all human-readable source text into Filipino.
+   - Return only the Filipino translation.
+   - Do not repeat the source text or add an explanation.
+
+9. Expected final model response should be Filipino only, for example:
+
+   Ganap na gumagana offline ang application.
+
+FILES INCLUDED
+
+- context_optimizer.py
+- intent_classifier.py
+- prompt_builder.py
+- prompt_optimizer.py
+- runtime.py
+- server_bridge.py
+- skill_conflict_resolver.py
+- skill_dependency.py
+- skill_pipeline.py
+- skill_ranker.py
+
+TEST SCRIPT
+
+Run from the extracted package only when the repository path in TEST_V4.py is
+available, or adjust PROJECT at the top of that file:
+
+   python TEST_V4.py

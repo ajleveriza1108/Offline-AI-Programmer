@@ -1,0 +1,15 @@
+{
+  "routing": {
+    "default": "Writing Assistant",
+
+    "priority": [
+      "Writing Assistant"
+    ],
+
+    "fallback": "Writing Assistant"
+  },
+
+  "automatic_skill_selection": true,
+
+  "allow_multi_module": true
+}

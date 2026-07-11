@@ -1,0 +1,37 @@
+{
+  "version": "1.0.0",
+
+  "load_order": [
+    "Core",
+    "Writing Assistant"
+  ],
+
+  "core_order": [
+    "Loader",
+    "Router",
+    "Memory",
+    "Logger",
+    "Diagnostics",
+    "Profiles",
+    "Compatibility",
+    "Version"
+  ],
+
+  "module_order": [
+    "System",
+    "Engine",
+    "Intelligence",
+    "Knowledge",
+    "Skills",
+    "Templates",
+    "Examples",
+    "Personas",
+    "Styles",
+    "Workflows",
+    "Quality Rules",
+    "Output Formats",
+    "Evaluator",
+    "Tests",
+    "Benchmarks"
+  ]
+}

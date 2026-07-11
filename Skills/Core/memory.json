@@ -1,0 +1,15 @@
+{
+  "enabled": true,
+
+  "remember": [
+    "writing_preferences",
+    "preferred_style",
+    "preferred_tone",
+    "preferred_output",
+    "preferred_language"
+  ],
+
+  "session_only": false,
+
+  "allow_module_memory": true
+}

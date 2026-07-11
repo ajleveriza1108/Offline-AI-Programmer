@@ -1,0 +1,1736 @@
+
+========== RUNTIME INITIALIZE ==========
+Module: /mnt/data/ulw_v4/Uncensored-Local-Writer/Skills/Writing Assistant
+Skills: /mnt/data/ulw_v4/Uncensored-Local-Writer/Skills/Writing Assistant/Skills
+
+========== SKILL REGISTRY ==========
+Files found: 80
+Registered : 78
+Duplicates : 2
+Errors     : 1
+====================================
+
+Skill files: 80
+Registered: 78
+Enabled: 78
+========================================
+
+
+========== INTENT CLASSIFIER ==========
+ -> proofread
+ -> email
+ -> tone
+ -> write
+=======================================
+
+
+========== INTENT CLASSIFIER ==========
+ -> proofread
+ -> email
+ -> tone
+ -> write
+=======================================
+
+
+========== SKILL ROUTER ==========
+Primary: proofread
+Detected: proofread, email, tone, write
+
+781.4509 Email Writer
+712.8268 Proofreader
+68.0109 Tone Changer
+
+==================================
+
+
+========== CONTEXT OPTIMIZER ==========
+Original : 4043 chars
+Optimized: 4043 chars
+Saved    : 0 chars
+=======================================
+
+
+========== INTENT CLASSIFIER ==========
+ -> proofread
+ -> rewrite
+ -> tone
+=======================================
+
+
+========== INTENT CLASSIFIER ==========
+ -> proofread
+ -> rewrite
+ -> tone
+=======================================
+
+
+========== SKILL ROUTER ==========
+Primary: proofread
+Detected: proofread, rewrite, tone
+
+761.9847 Rewrite Assistant
+224.0744 Tone Changer
+219.8509 Grammar Editor
+
+==================================
+
+
+========== CONTEXT OPTIMIZER ==========
+Original : 3985 chars
+Optimized: 3985 chars
+Saved    : 0 chars
+=======================================
+
+
+========== INTENT CLASSIFIER ==========
+ -> proofread
+ -> blog
+ -> seo
+ -> write
+=======================================
+
+
+========== INTENT CLASSIFIER ==========
+ -> proofread
+ -> blog
+ -> seo
+ -> write
+=======================================
+
+
+========== SKILL ROUTER ==========
+Primary: proofread
+Detected: proofread, blog, seo, write
+
+829.6568 Blog Writer
+712.9861 SEO Writer
+712.8268 Proofreader
+
+==================================
+
+
+========== CONTEXT OPTIMIZER ==========
+Original : 3995 chars
+Optimized: 3995 chars
+Saved    : 0 chars
+=======================================
+
+
+========== INTENT CLASSIFIER ==========
+ -> api
+ -> documentation
+ -> write
+=======================================
+
+
+========== INTENT CLASSIFIER ==========
+ -> api
+ -> documentation
+ -> write
+=======================================
+
+
+========== SKILL ROUTER ==========
+Primary: api
+Detected: api, documentation, write
+
+759.7589 API Documentation Writer
+
+==================================
+
+
+========== CONTEXT OPTIMIZER ==========
+Original : 1351 chars
+Optimized: 1351 chars
+Saved    : 0 chars
+=======================================
+
+
+========== INTENT CLASSIFIER ==========
+ -> sop
+ -> workflow
+ -> write
+=======================================
+
+
+========== INTENT CLASSIFIER ==========
+ -> sop
+ -> workflow
+ -> write
+=======================================
+
+
+========== SKILL ROUTER ==========
+Primary: sop
+Detected: sop, workflow, write
+
+78.6772 SOP Builder
+71.8884 Workflow Builder
+
+==================================
+
+
+========== CONTEXT OPTIMIZER ==========
+Original : 2617 chars
+Optimized: 2617 chars
+Saved    : 0 chars
+=======================================
+
+
+========== INTENT CLASSIFIER ==========
+ -> translate
+=======================================
+
+
+========== INTENT CLASSIFIER ==========
+ -> translate
+=======================================
+
+
+========== SKILL ROUTER ==========
+Primary: translate
+Detected: translate
+
+761.9045 Translator
+
+==================================
+
+
+========== CONTEXT OPTIMIZER ==========
+Original : 1613 chars
+Optimized: 1613 chars
+Saved    : 0 chars
+=======================================
+
+
+========== INTENT CLASSIFIER ==========
+ -> resume
+ -> write
+=======================================
+
+
+========== INTENT CLASSIFIER ==========
+ -> resume
+ -> write
+=======================================
+
+
+========== SKILL ROUTER ==========
+Primary: resume
+Detected: resume, write
+
+386.2771 Resume Writer
+
+==================================
+
+
+========== CONTEXT OPTIMIZER ==========
+Original : 1497 chars
+Optimized: 1497 chars
+Saved    : 0 chars
+=======================================
+
+
+========== INTENT CLASSIFIER ==========
+ -> story
+ -> write
+=======================================
+
+
+========== INTENT CLASSIFIER ==========
+ -> story
+ -> write
+=======================================
+
+
+========== SKILL ROUTER ==========
+Primary: story
+Detected: story, write
+
+351.1648 Story Writer
+
+==================================
+
+
+========== CONTEXT OPTIMIZER ==========
+Original : 1365 chars
+Optimized: 1365 chars
+Saved    : 0 chars
+=======================================
+
+
+========== INTENT CLASSIFIER ==========
+ -> email
+ -> write
+=======================================
+
+
+========== INTENT CLASSIFIER ==========
+ -> email
+ -> write
+=======================================
+
+
+========== SKILL ROUTER ==========
+Primary: email
+Detected: email, write
+
+594.7351 Email Campaign Writer
+
+==================================
+
+
+========== CONTEXT OPTIMIZER ==========
+Original : 1368 chars
+Optimized: 1368 chars
+Saved    : 0 chars
+=======================================
+
+
+========== INTENT CLASSIFIER ==========
+ -> tone
+=======================================
+
+
+========== INTENT CLASSIFIER ==========
+ -> tone
+=======================================
+
+
+========== SKILL ROUTER ==========
+Primary: tone
+Detected: tone
+
+782.8699 Tone Analyzer
+
+==================================
+
+
+========== CONTEXT OPTIMIZER ==========
+Original : 1052 chars
+Optimized: 1052 chars
+Saved    : 0 chars
+=======================================
+
+
+========== INTENT CLASSIFIER ==========
+ -> email
+ -> write
+=======================================
+
+
+========== INTENT CLASSIFIER ==========
+ -> email
+ -> write
+=======================================
+
+
+========== SKILL ROUTER ==========
+Primary: email
+Detected: email, write
+
+706.4109 Email Writer
+
+==================================
+
+
+========== CONTEXT OPTIMIZER ==========
+Original : 1368 chars
+Optimized: 1368 chars
+Saved    : 0 chars
+=======================================
+
+
+========== INTENT CLASSIFIER ==========
+ -> proofread
+=======================================
+
+
+========== INTENT CLASSIFIER ==========
+ -> proofread
+=======================================
+
+
+========== SKILL ROUTER ==========
+Primary: proofread
+Detected: proofread
+
+397.4668 Proofreader
+
+==================================
+
+
+========== CONTEXT OPTIMIZER ==========
+Original : 1411 chars
+Optimized: 1411 chars
+Saved    : 0 chars
+=======================================
+
+
+========== INTENT CLASSIFIER ==========
+ -> translate
+=======================================
+
+
+========== INTENT CLASSIFIER ==========
+ -> translate
+=======================================
+
+
+========== SKILL ROUTER ==========
+Primary: translate
+Detected: translate
+
+761.9045 Translator
+
+==================================
+
+
+========== CONTEXT OPTIMIZER ==========
+Original : 1613 chars
+Optimized: 1613 chars
+Saved    : 0 chars
+=======================================
+
+
+========== INTENT CLASSIFIER ==========
+ -> translate
+=======================================
+
+
+========== INTENT CLASSIFIER ==========
+ -> translate
+=======================================
+
+
+========== INTENT CLASSIFIER ==========
+ -> translate
+=======================================
+
+
+========== SKILL ROUTER ==========
+Primary: translate
+Detected: translate
+
+761.9045 Translator
+
+==================================
+
+
+========== CONTEXT OPTIMIZER ==========
+Original : 1411 chars
+Optimized: 1411 chars
+Saved    : 0 chars
+=======================================
+
+
+========== INTENT CLASSIFIER ==========
+ -> email
+ -> write
+=======================================
+
+
+========== INTENT CLASSIFIER ==========
+ -> email
+ -> write
+=======================================
+
+
+========== SKILL ROUTER ==========
+Primary: email
+Detected: email, write
+
+594.7351 Email Campaign Writer
+
+==================================
+
+
+========== CONTEXT OPTIMIZER ==========
+Original : 1368 chars
+Optimized: 1368 chars
+Saved    : 0 chars
+=======================================
+
+
+========== INTENT CLASSIFIER ==========
+ -> tone
+=======================================
+
+
+========== INTENT CLASSIFIER ==========
+ -> tone
+=======================================
+
+
+========== SKILL ROUTER ==========
+Primary: tone
+Detected: tone
+
+782.8699 Tone Analyzer
+
+==================================
+
+
+========== CONTEXT OPTIMIZER ==========
+Original : 1052 chars
+Optimized: 1052 chars
+Saved    : 0 chars
+=======================================
+
+
+========== INTENT CLASSIFIER ==========
+ -> proofread
+=======================================
+
+
+========== INTENT CLASSIFIER ==========
+ -> proofread
+=======================================
+
+
+========== SKILL ROUTER ==========
+Primary: proofread
+Detected: proofread
+
+397.4668 Proofreader
+
+==================================
+
+
+========== CONTEXT OPTIMIZER ==========
+Original : 1411 chars
+Optimized: 1411 chars
+Saved    : 0 chars
+=======================================
+
+
+========== INTENT CLASSIFIER ==========
+ -> email
+ -> write
+=======================================
+
+
+========== INTENT CLASSIFIER ==========
+ -> email
+ -> write
+=======================================
+
+
+========== SKILL ROUTER ==========
+Primary: email
+Detected: email, write
+
+706.4109 Email Writer
+
+==================================
+
+
+========== CONTEXT OPTIMIZER ==========
+Original : 1368 chars
+Optimized: 1368 chars
+Saved    : 0 chars
+=======================================
+
+
+========== INTENT CLASSIFIER ==========
+ -> email
+ -> write
+=======================================
+
+
+========== INTENT CLASSIFIER ==========
+ -> email
+ -> write
+=======================================
+
+
+========== SKILL ROUTER ==========
+Primary: email
+Detected: email, write
+
+706.4109 Email Writer
+
+==================================
+
+
+========== CONTEXT OPTIMIZER ==========
+Original : 1368 chars
+Optimized: 1368 chars
+Saved    : 0 chars
+=======================================
+
+
+========== INTENT CLASSIFIER ==========
+ -> translate
+=======================================
+
+
+========== INTENT CLASSIFIER ==========
+ -> translate
+=======================================
+
+
+========== SKILL ROUTER ==========
+Primary: translate
+Detected: translate
+
+761.9045 Translator
+
+==================================
+
+
+========== CONTEXT OPTIMIZER ==========
+Original : 1613 chars
+Optimized: 1613 chars
+Saved    : 0 chars
+=======================================
+
+
+========== INTENT CLASSIFIER ==========
+ -> proofread
+=======================================
+
+
+========== INTENT CLASSIFIER ==========
+ -> proofread
+=======================================
+
+
+========== SKILL ROUTER ==========
+Primary: proofread
+Detected: proofread
+
+397.4668 Proofreader
+
+==================================
+
+
+========== CONTEXT OPTIMIZER ==========
+Original : 1411 chars
+Optimized: 1411 chars
+Saved    : 0 chars
+=======================================
+
+
+========== INTENT CLASSIFIER ==========
+ -> proofread
+=======================================
+
+
+========== INTENT CLASSIFIER ==========
+ -> general
+=======================================
+
+
+========== SKILL ROUTER ==========
+Primary: general
+Detected: 
+
+357.1378 Writing Assistant
+
+==================================
+
+
+========== INTENT CLASSIFIER ==========
+ -> documentation
+ -> api
+=======================================
+
+
+========== SKILL ROUTER ==========
+Primary: documentation
+Detected: documentation, api
+
+1105.3589 API Documentation Writer
+405.3933 Documentation Writer
+
+==================================
+
+
+========== INTENT CLASSIFIER ==========
+ -> general
+=======================================
+
+
+========== SKILL ROUTER ==========
+Primary: general
+Detected: 
+
+545.7359 Academic Writer
+
+==================================
+
+
+========== INTENT CLASSIFIER ==========
+ -> marketing
+=======================================
+
+
+========== SKILL ROUTER ==========
+Primary: marketing
+Detected: marketing
+
+782.0296 Ad Copy Writer
+
+==================================
+
+
+========== INTENT CLASSIFIER ==========
+ -> blog
+=======================================
+
+
+========== SKILL ROUTER ==========
+Primary: blog
+Detected: blog
+
+1126.6568 Blog Writer
+
+==================================
+
+
+========== INTENT CLASSIFIER ==========
+ -> general
+=======================================
+
+
+========== SKILL ROUTER ==========
+Primary: general
+Detected: 
+
+652.1716 Book Editor
+
+==================================
+
+
+========== INTENT CLASSIFIER ==========
+ -> general
+=======================================
+
+
+========== SKILL ROUTER ==========
+Primary: general
+Detected: 
+
+779.5167 Book Formatter
+
+==================================
+
+
+========== INTENT CLASSIFIER ==========
+ -> general
+=======================================
+
+
+========== SKILL ROUTER ==========
+Primary: general
+Detected: 
+
+652.9972 Book Writer
+
+==================================
+
+
+========== INTENT CLASSIFIER ==========
+ -> general
+=======================================
+
+
+========== SKILL ROUTER ==========
+Primary: general
+Detected: 
+
+752.7696 Brand Voice Writer
+
+==================================
+
+
+========== INTENT CLASSIFIER ==========
+ -> general
+=======================================
+
+
+========== SKILL ROUTER ==========
+Primary: general
+Detected: 
+
+733.5725 Business Analyst Writer
+
+==================================
+
+
+========== INTENT CLASSIFIER ==========
+ -> general
+=======================================
+
+
+========== SKILL ROUTER ==========
+Primary: general
+Detected: 
+
+653.8216 Business Writer
+
+==================================
+
+
+========== INTENT CLASSIFIER ==========
+ -> general
+=======================================
+
+
+========== SKILL ROUTER ==========
+Primary: general
+Detected: 
+
+543.6273 Changelog Writer
+
+==================================
+
+
+========== INTENT CLASSIFIER ==========
+ -> research
+=======================================
+
+
+========== SKILL ROUTER ==========
+Primary: research
+Detected: research
+
+715.0634 Citation Assistant
+
+==================================
+
+
+========== INTENT CLASSIFIER ==========
+ -> general
+=======================================
+
+
+========== SKILL ROUTER ==========
+Primary: general
+Detected: 
+
+505.6567 Content Planner
+
+==================================
+
+
+========== INTENT CLASSIFIER ==========
+ -> general
+=======================================
+
+
+========== SKILL ROUTER ==========
+Primary: general
+Detected: 
+
+544.8359 Copy Editor
+
+==================================
+
+
+========== INTENT CLASSIFIER ==========
+ -> general
+=======================================
+
+
+========== SKILL ROUTER ==========
+Primary: general
+Detected: 
+
+505.9236 Copywriter
+
+==================================
+
+
+========== INTENT CLASSIFIER ==========
+ -> general
+=======================================
+
+
+========== SKILL ROUTER ==========
+Primary: general
+Detected: 
+
+651.8222 Course Creator
+
+==================================
+
+
+========== INTENT CLASSIFIER ==========
+ -> cover_letter
+=======================================
+
+
+========== SKILL ROUTER ==========
+Primary: cover_letter
+Detected: cover_letter
+
+1139.8495 Cover Letter Writer
+
+==================================
+
+
+========== INTENT CLASSIFIER ==========
+ -> general
+=======================================
+
+
+========== SKILL ROUTER ==========
+Primary: general
+Detected: 
+
+545.0741 Creative Writer
+
+==================================
+
+
+========== INTENT CLASSIFIER ==========
+ -> documentation
+=======================================
+
+
+========== SKILL ROUTER ==========
+Primary: documentation
+Detected: documentation
+
+356.7933 Documentation Writer
+
+==================================
+
+
+========== INTENT CLASSIFIER ==========
+ -> email
+=======================================
+
+
+========== SKILL ROUTER ==========
+Primary: email
+Detected: email
+
+930.6151 Email Campaign Writer
+
+==================================
+
+
+========== INTENT CLASSIFIER ==========
+ -> email
+=======================================
+
+
+========== SKILL ROUTER ==========
+Primary: email
+Detected: email
+
+1107.6109 Email Writer
+
+==================================
+
+
+========== INTENT CLASSIFIER ==========
+ -> general
+=======================================
+
+
+========== SKILL ROUTER ==========
+Primary: general
+Detected: 
+
+505.0183 Executive Assistant
+
+==================================
+
+
+========== INTENT CLASSIFIER ==========
+ -> general
+=======================================
+
+
+========== SKILL ROUTER ==========
+Primary: general
+Detected: 
+
+505.1076 Fact Checker
+
+==================================
+
+
+========== INTENT CLASSIFIER ==========
+ -> general
+=======================================
+
+
+========== SKILL ROUTER ==========
+Primary: general
+Detected: 
+
+545.3937 Ghost Writer
+
+==================================
+
+
+========== INTENT CLASSIFIER ==========
+ -> general
+=======================================
+
+
+========== SKILL ROUTER ==========
+Primary: general
+Detected: 
+
+546.0109 Grammar Editor
+
+==================================
+
+
+========== INTENT CLASSIFIER ==========
+ -> general
+=======================================
+
+
+========== SKILL ROUTER ==========
+Primary: general
+Detected: 
+
+545.3602 Grant Writer
+
+==================================
+
+
+========== INTENT CLASSIFIER ==========
+ -> general
+=======================================
+
+
+========== SKILL ROUTER ==========
+Primary: general
+Detected: 
+
+544.2254 Kindle Writer
+
+==================================
+
+
+========== INTENT CLASSIFIER ==========
+ -> general
+=======================================
+
+
+========== SKILL ROUTER ==========
+Primary: general
+Detected: 
+
+968.9657 Landing Page Writer
+
+==================================
+
+
+========== INTENT CLASSIFIER ==========
+ -> write
+=======================================
+
+
+========== SKILL ROUTER ==========
+Primary: write
+Detected: write
+
+545.3261 Legal Draft Writer
+
+==================================
+
+
+========== INTENT CLASSIFIER ==========
+ -> training
+=======================================
+
+
+========== SKILL ROUTER ==========
+Primary: training
+Detected: training
+
+909.043 Lesson Plan Writer
+
+==================================
+
+
+========== INTENT CLASSIFIER ==========
+ -> general
+=======================================
+
+
+========== SKILL ROUTER ==========
+Primary: general
+Detected: 
+
+699.0471 Meeting Notes
+
+==================================
+
+
+========== INTENT CLASSIFIER ==========
+ -> general
+=======================================
+
+
+========== SKILL ROUTER ==========
+Primary: general
+Detected: 
+
+653.2567 Newsletter Writer
+
+==================================
+
+
+========== INTENT CLASSIFIER ==========
+ -> general
+=======================================
+
+
+========== SKILL ROUTER ==========
+Primary: general
+Detected: 
+
+733.7938 Plain Language Writer
+
+==================================
+
+
+========== INTENT CLASSIFIER ==========
+ -> general
+=======================================
+
+
+========== SKILL ROUTER ==========
+Primary: general
+Detected: 
+
+544.9178 Policy Writer
+
+==================================
+
+
+========== INTENT CLASSIFIER ==========
+ -> general
+=======================================
+
+
+========== SKILL ROUTER ==========
+Primary: general
+Detected: 
+
+734.2212 Press Release Writer
+
+==================================
+
+
+========== INTENT CLASSIFIER ==========
+ -> marketing
+=======================================
+
+
+========== SKILL ROUTER ==========
+Primary: marketing
+Detected: marketing
+
+753.9951 Product Description Writer
+
+==================================
+
+
+========== INTENT CLASSIFIER ==========
+ -> general
+=======================================
+
+
+========== SKILL ROUTER ==========
+Primary: general
+Detected: 
+
+504.0273 Prompt Optimizer
+
+==================================
+
+
+========== INTENT CLASSIFIER ==========
+ -> general
+=======================================
+
+
+========== SKILL ROUTER ==========
+Primary: general
+Detected: 
+
+356.677 Prompt Writer
+
+==================================
+
+
+========== INTENT CLASSIFIER ==========
+ -> general
+=======================================
+
+
+========== SKILL ROUTER ==========
+Primary: general
+Detected: 
+
+545.4268 Proofreader
+
+==================================
+
+
+========== INTENT CLASSIFIER ==========
+ -> proposal
+=======================================
+
+
+========== SKILL ROUTER ==========
+Primary: proposal
+Detected: proposal
+
+1106.8917 Proposal Writer
+
+==================================
+
+
+========== INTENT CLASSIFIER ==========
+ -> general
+=======================================
+
+
+========== SKILL ROUTER ==========
+Primary: general
+Detected: 
+
+543.9442 Quiz Generator
+
+==================================
+
+
+========== INTENT CLASSIFIER ==========
+ -> general
+=======================================
+
+
+========== SKILL ROUTER ==========
+Primary: general
+Detected: 
+
+752.134 Release Notes Writer
+
+==================================
+
+
+========== INTENT CLASSIFIER ==========
+ -> general
+=======================================
+
+
+========== SKILL ROUTER ==========
+Primary: general
+Detected: 
+
+355.9578 Report Writer
+
+==================================
+
+
+========== INTENT CLASSIFIER ==========
+ -> resume
+=======================================
+
+
+========== SKILL ROUTER ==========
+Primary: resume
+Detected: resume
+
+1058.8771 Resume Writer
+
+==================================
+
+
+========== INTENT CLASSIFIER ==========
+ -> rewrite
+=======================================
+
+
+========== SKILL ROUTER ==========
+Primary: rewrite
+Detected: rewrite
+
+1107.5847 Rewrite Assistant
+
+==================================
+
+
+========== INTENT CLASSIFIER ==========
+ -> seo
+=======================================
+
+
+========== SKILL ROUTER ==========
+Primary: seo
+Detected: seo
+
+723.7861 SEO Writer
+
+==================================
+
+
+========== INTENT CLASSIFIER ==========
+ -> workflow
+ -> sop
+=======================================
+
+
+========== SKILL ROUTER ==========
+Primary: workflow
+Detected: workflow, sop
+
+771.6772 SOP Builder
+235.6884 Workflow Builder
+
+==================================
+
+
+========== INTENT CLASSIFIER ==========
+ -> general
+=======================================
+
+
+========== SKILL ROUTER ==========
+Primary: general
+Detected: 
+
+733.4781 Sales Letter Writer
+
+==================================
+
+
+========== INTENT CLASSIFIER ==========
+ -> general
+=======================================
+
+
+========== SKILL ROUTER ==========
+Primary: general
+Detected: 
+
+545.4918 Script Writer
+
+==================================
+
+
+========== INTENT CLASSIFIER ==========
+ -> general
+=======================================
+
+
+========== SKILL ROUTER ==========
+Primary: general
+Detected: 
+
+754.1466 Social Media Writer
+
+==================================
+
+
+========== INTENT CLASSIFIER ==========
+ -> general
+=======================================
+
+
+========== SKILL ROUTER ==========
+Primary: general
+Detected: 
+
+653.1853 Speech Writer
+
+==================================
+
+
+========== INTENT CLASSIFIER ==========
+ -> story
+=======================================
+
+
+========== SKILL ROUTER ==========
+Primary: story
+Detected: story
+
+723.9648 Story Writer
+
+==================================
+
+
+========== INTENT CLASSIFIER ==========
+ -> general
+=======================================
+
+
+========== SKILL ROUTER ==========
+Primary: general
+Detected: 
+
+698.1511 Style Guide Assistant
+
+==================================
+
+
+========== INTENT CLASSIFIER ==========
+ -> general
+=======================================
+
+
+========== SKILL ROUTER ==========
+Primary: general
+Detected: 
+
+653.9315 Summarizer
+
+==================================
+
+
+========== INTENT CLASSIFIER ==========
+ -> general
+=======================================
+
+
+========== SKILL ROUTER ==========
+Primary: general
+Detected: 
+
+544.0605 Table of Contents Builder
+
+==================================
+
+
+========== INTENT CLASSIFIER ==========
+ -> general
+=======================================
+
+
+========== SKILL ROUTER ==========
+Primary: general
+Detected: 
+
+545.1117 Technical Editor
+
+==================================
+
+
+========== INTENT CLASSIFIER ==========
+ -> general
+=======================================
+
+
+========== SKILL ROUTER ==========
+Primary: general
+Detected: 
+
+545.4595 Technical Writer
+
+==================================
+
+
+========== INTENT CLASSIFIER ==========
+ -> general
+=======================================
+
+
+========== SKILL ROUTER ==========
+Primary: general
+Detected: 
+
+543.4159 Template Builder
+
+==================================
+
+
+========== INTENT CLASSIFIER ==========
+ -> tone
+=======================================
+
+
+========== SKILL ROUTER ==========
+Primary: tone
+Detected: tone
+
+932.1932 Tone Changer
+
+==================================
+
+
+========== INTENT CLASSIFIER ==========
+ -> general
+=======================================
+
+
+========== SKILL ROUTER ==========
+Primary: general
+Detected: 
+
+653.9045 Translator
+
+==================================
+
+
+========== INTENT CLASSIFIER ==========
+ -> general
+=======================================
+
+
+========== SKILL ROUTER ==========
+Primary: general
+Detected: 
+
+545.1488 UX Writer
+
+==================================
+
+
+========== INTENT CLASSIFIER ==========
+ -> workflow
+=======================================
+
+
+========== SKILL ROUTER ==========
+Primary: workflow
+Detected: workflow
+
+770.2884 Workflow Builder
+
+==================================
+
+
+========== INTENT CLASSIFIER ==========
+ -> general
+=======================================
+
+
+========== SKILL ROUTER ==========
+Primary: general
+Detected: 
+
+543.8839 Worksheet Creator
+
+==================================
+
+
+========== INTENT CLASSIFIER ==========
+ -> general
+=======================================
+
+
+========== SKILL ROUTER ==========
+Primary: general
+Detected: 
+
+779.678 eBook Formatter
+
+==================================
+
+
+========== INTENT CLASSIFIER ==========
+ -> general
+=======================================
+
+
+========== SKILL ROUTER ==========
+Primary: general
+Detected: 
+
+687.1438 Audience Detector
+
+==================================
+
+
+========== INTENT CLASSIFIER ==========
+ -> general
+=======================================
+
+
+========== SKILL ROUTER ==========
+Primary: general
+Detected: 
+
+512.0637 Consistency Checker
+
+==================================
+
+
+========== INTENT CLASSIFIER ==========
+ -> general
+=======================================
+
+
+========== SKILL ROUTER ==========
+Primary: general
+Detected: 
+
+530.1958 Context Manager
+
+==================================
+
+
+========== INTENT CLASSIFIER ==========
+ -> general
+=======================================
+
+
+========== SKILL ROUTER ==========
+Primary: general
+Detected: 
+
+705.2468 Intent Classifier
+
+==================================
+
+
+========== INTENT CLASSIFIER ==========
+ -> general
+=======================================
+
+
+========== SKILL ROUTER ==========
+Primary: general
+Detected: 
+
+551.6906 Outline Builder
+
+==================================
+
+
+========== INTENT CLASSIFIER ==========
+ -> general
+=======================================
+
+
+========== SKILL ROUTER ==========
+Primary: general
+Detected: 
+
+513.0088 Quality Reviewer
+
+==================================
+
+
+========== INTENT CLASSIFIER ==========
+ -> general
+=======================================
+
+
+========== SKILL ROUTER ==========
+Primary: general
+Detected: 
+
+784.2864 Readability Analyzer
+
+==================================
+
+
+========== INTENT CLASSIFIER ==========
+ -> general
+=======================================
+
+
+========== SKILL ROUTER ==========
+Primary: general
+Detected: 
+
+511.9809 Revision Manager
+
+==================================
+
+
+========== INTENT CLASSIFIER ==========
+ -> general
+=======================================
+
+
+========== SKILL ROUTER ==========
+Primary: general
+Detected: 
+
+512.2214 Skill Router
+
+==================================
+
+
+========== INTENT CLASSIFIER ==========
+ -> general
+=======================================
+
+
+========== SKILL ROUTER ==========
+Primary: general
+Detected: 
+
+687.1174 Style Matcher
+
+==================================
+
+
+========== INTENT CLASSIFIER ==========
+ -> tone
+=======================================
+
+
+========== SKILL ROUTER ==========
+Primary: tone
+Detected: tone
+
+1109.9199 Tone Analyzer
+
+==================================
+
+
+========== INTENT CLASSIFIER ==========
+ -> general
+=======================================
+
+
+========== SKILL ROUTER ==========
+Primary: general
+Detected: 
+
+362.8719 Writing Orchestrator
+
+==================================
+
+
+========== INTENT CLASSIFIER ==========
+ -> general
+=======================================
+
+
+========== SKILL ROUTER ==========
+Primary: general
+Detected: 
+
+854.8296 My Secret Test
+
+==================================
+
+PASS apology_email: ['Email Writer', 'Proofreader', 'Tone Changer'] (4456 chars)
+PASS rewrite_tone_grammar: ['Rewrite Assistant', 'Tone Changer', 'Grammar Editor'] (4387 chars)
+PASS seo_blog_proofread: ['Blog Writer', 'SEO Writer', 'Proofreader'] (4384 chars)
+PASS api_documentation: ['API Documentation Writer'] (1742 chars)
+PASS sop_workflow: ['SOP Builder', 'Workflow Builder'] (3033 chars)
+PASS translation: ['Translator'] (1971 chars)
+PASS resume: ['Resume Writer'] (1858 chars)
+PASS story: ['Story Writer'] (1743 chars)
+PASS email_campaign: ['Email Campaign Writer'] (1744 chars)
+PASS tone_analysis: ['Tone Analyzer'] (1481 chars)
+PASS simple_email: ['Email Writer'] (1732 chars)
+PASS proofread_only: ['Proofreader'] (1810 chars)
+PASS translation_contract {'target': True, 'contract': True, 'no_source_repeat': True, 'source_language_block': True}
+PASS translation_explanation {'target': True, 'no_only_rule': True}
+PASS email_count_contract {'count': True, 'contract': True}
+PASS mode_contracts {'analysis_only': True, 'proofread_text_only': True}
+PASS request_isolation {'unwrapped': True, 'warning': True, 'request_once': True, 'active_header_once': True, 'skill': True}
+PASS multimodal_input {'translator': True, 'image_ignored': True, 'target': True}
+PASS input_warning {'warning': True, 'preserved': True}
+Explicit-routing smoke test: 78/78 passed
+
+ALL V4 TESTS PASSED

@@ -1,0 +1,37 @@
+# Models (very large)
+*.gguf
+*.bin
+*.safetensors
+*.ckpt
+
+# Runtime downloads
+app/tools/
+app/backend/
+app/llm-backend/
+app/speech-backend/
+app/tts-runtime/
+
+# Node
+node_modules/
+npm-debug.log
+
+# Build output
+dist/
+app/dist/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Logs
+Logs/
+*.log
+
+# Temp
+Temp/
+tmp/
+
+# OS files
+.DS_Store
+Thumbs.db
