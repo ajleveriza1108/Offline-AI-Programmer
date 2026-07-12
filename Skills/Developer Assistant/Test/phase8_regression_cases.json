@@ -1,0 +1,821 @@
+[
+  {
+    "id": "REQ-001",
+    "prompt": "Analyze this feature request and define testable acceptance criteria.",
+    "expected_primary_intent": "requirements_analysis",
+    "expected_primary_skill": "Requirement Analyst",
+    "expected_persona": "Senior Software Engineer",
+    "expected_workflow": null,
+    "required_skills": [
+      "Requirement Analyst"
+    ],
+    "forbidden_skills": []
+  },
+  {
+    "id": "PLAN-001",
+    "prompt": "Create a technical implementation plan with milestones and validation gates.",
+    "expected_primary_intent": "technical_planning",
+    "expected_primary_skill": "Technical Planner",
+    "expected_persona": "Senior Software Engineer",
+    "expected_workflow": null,
+    "required_skills": [
+      "Technical Planner"
+    ],
+    "forbidden_skills": []
+  },
+  {
+    "id": "ARCH-001",
+    "prompt": "Design the software architecture, components, interfaces, and data flow.",
+    "expected_primary_intent": "architecture",
+    "expected_primary_skill": "Solution Architect",
+    "expected_persona": "Senior Software Engineer",
+    "expected_workflow": null,
+    "required_skills": [
+      "Solution Architect"
+    ],
+    "forbidden_skills": []
+  },
+  {
+    "id": "FILES-001",
+    "prompt": "List the exact files to create, modify, move, and delete.",
+    "expected_primary_intent": "file_structure",
+    "expected_primary_skill": "File Structure Planner",
+    "expected_persona": "Senior Software Engineer",
+    "expected_workflow": null,
+    "required_skills": [
+      "File Structure Planner"
+    ],
+    "forbidden_skills": []
+  },
+  {
+    "id": "DEPS-001",
+    "prompt": "Review the dependency versions and resolve the package conflict.",
+    "expected_primary_intent": "dependency_management",
+    "expected_primary_skill": "Dependency Analyst",
+    "expected_persona": "Senior Software Engineer",
+    "expected_workflow": null,
+    "required_skills": [
+      "Dependency Analyst"
+    ],
+    "forbidden_skills": []
+  },
+  {
+    "id": "COMPAT-001",
+    "prompt": "Make this application work on Windows, Linux, and macOS.",
+    "expected_primary_intent": "compatibility",
+    "expected_primary_skill": "Compatibility Reviewer",
+    "expected_persona": "Senior Software Engineer",
+    "expected_workflow": "Cross Platform Readiness",
+    "required_skills": [
+      "Compatibility Reviewer"
+    ],
+    "forbidden_skills": []
+  },
+  {
+    "id": "DOCS-001",
+    "prompt": "Write the README, installation guide, and troubleshooting documentation.",
+    "expected_primary_intent": "documentation",
+    "expected_primary_skill": "Documentation Generator",
+    "expected_persona": "Technical Writer",
+    "expected_workflow": null,
+    "required_skills": [
+      "Documentation Generator"
+    ],
+    "forbidden_skills": []
+  },
+  {
+    "id": "QUALITY-001",
+    "prompt": "Perform a final quality review for correctness and completeness.",
+    "expected_primary_intent": "quality_review",
+    "expected_primary_skill": "Quality Reviewer",
+    "expected_persona": "Senior Software Engineer",
+    "expected_workflow": null,
+    "required_skills": [
+      "Quality Reviewer"
+    ],
+    "forbidden_skills": []
+  },
+  {
+    "id": "REVISION-001",
+    "prompt": "Apply only this requested revision and preserve all working behavior.",
+    "expected_primary_intent": "revision",
+    "expected_primary_skill": "Revision Manager",
+    "expected_persona": "Senior Software Engineer",
+    "expected_workflow": null,
+    "required_skills": [
+      "Revision Manager"
+    ],
+    "forbidden_skills": []
+  },
+  {
+    "id": "CODEGEN-001",
+    "prompt": "Generate complete usable code for this new feature.",
+    "expected_primary_intent": "code_generation",
+    "expected_primary_skill": "Code Generator",
+    "expected_persona": "Senior Software Engineer",
+    "expected_workflow": "Add New Feature",
+    "required_skills": [
+      "Code Generator"
+    ],
+    "forbidden_skills": []
+  },
+  {
+    "id": "EXPLAIN-001",
+    "prompt": "Explain this code and its execution flow line by line.",
+    "expected_primary_intent": "code_explanation",
+    "expected_primary_skill": "Code Explainer",
+    "expected_persona": "Programming Tutor",
+    "expected_workflow": null,
+    "required_skills": [
+      "Code Explainer"
+    ],
+    "forbidden_skills": []
+  },
+  {
+    "id": "DEBUG-001",
+    "prompt": "Debug this crash and identify the root cause.",
+    "expected_primary_intent": "debugging",
+    "expected_primary_skill": "Debugger",
+    "expected_persona": "Senior Software Engineer",
+    "expected_workflow": "Debug Error",
+    "required_skills": [
+      "Debugger"
+    ],
+    "forbidden_skills": []
+  },
+  {
+    "id": "ERROR-001",
+    "prompt": "Analyze this traceback and find the first actionable error.",
+    "expected_primary_intent": "error_analysis",
+    "expected_primary_skill": "Error Log Analyzer",
+    "expected_persona": "Senior Software Engineer",
+    "expected_workflow": "Debug Error",
+    "required_skills": [
+      "Error Log Analyzer"
+    ],
+    "forbidden_skills": []
+  },
+  {
+    "id": "REVIEW-001",
+    "prompt": "Review this code for correctness, security, and maintainability.",
+    "expected_primary_intent": "code_review",
+    "expected_primary_skill": "Code Reviewer",
+    "expected_persona": "Security Engineer",
+    "expected_workflow": "Review Existing Code",
+    "required_skills": [
+      "Code Reviewer"
+    ],
+    "forbidden_skills": []
+  },
+  {
+    "id": "REFACTOR-001",
+    "prompt": "Refactor this module without changing observable behavior.",
+    "expected_primary_intent": "refactoring",
+    "expected_primary_skill": "Code Refactorer",
+    "expected_persona": "Senior Software Engineer",
+    "expected_workflow": "Refactor Project",
+    "required_skills": [
+      "Code Refactorer"
+    ],
+    "forbidden_skills": []
+  },
+  {
+    "id": "TEST-001",
+    "prompt": "Generate unit, integration, and regression tests.",
+    "expected_primary_intent": "testing",
+    "expected_primary_skill": "Test Generator",
+    "expected_persona": "Quality Assurance Engineer",
+    "expected_workflow": "Generate Tests",
+    "required_skills": [
+      "Test Generator"
+    ],
+    "forbidden_skills": []
+  },
+  {
+    "id": "PYTHON-001",
+    "prompt": "Create an idiomatic Python CLI using pathlib and pytest.",
+    "expected_primary_intent": "python",
+    "expected_primary_skill": "Python Developer",
+    "expected_persona": "Python Developer",
+    "expected_workflow": null,
+    "required_skills": [
+      "Python Developer"
+    ],
+    "forbidden_skills": []
+  },
+  {
+    "id": "JS-001",
+    "prompt": "Fix this JavaScript promise rejection in Node.js.",
+    "expected_primary_intent": "javascript",
+    "expected_primary_skill": "JavaScript Developer",
+    "expected_persona": "Senior Software Engineer",
+    "expected_workflow": null,
+    "required_skills": [
+      "JavaScript Developer"
+    ],
+    "forbidden_skills": []
+  },
+  {
+    "id": "PS-001",
+    "prompt": "Write a safe PowerShell script with parameter validation and rollback.",
+    "expected_primary_intent": "powershell",
+    "expected_primary_skill": "PowerShell Developer",
+    "expected_persona": "Senior Software Engineer",
+    "expected_workflow": null,
+    "required_skills": [
+      "PowerShell Developer"
+    ],
+    "forbidden_skills": []
+  },
+  {
+    "id": "GIT-001",
+    "prompt": "Initialize Git, commit the changes, and push to GitHub.",
+    "expected_primary_intent": "git",
+    "expected_primary_skill": "Git and GitHub Assistant",
+    "expected_persona": "Senior Software Engineer",
+    "expected_workflow": null,
+    "required_skills": [
+      "Git and GitHub Assistant"
+    ],
+    "forbidden_skills": []
+  },
+  {
+    "id": "HTML-001",
+    "prompt": "Create a semantic HTML form with proper labels and metadata.",
+    "expected_primary_intent": "html",
+    "expected_primary_skill": "HTML Developer",
+    "expected_persona": "Frontend Developer",
+    "expected_workflow": null,
+    "required_skills": [
+      "HTML Developer"
+    ],
+    "forbidden_skills": []
+  },
+  {
+    "id": "CSS-001",
+    "prompt": "Write responsive CSS using Grid and Flexbox without horizontal overflow.",
+    "expected_primary_intent": "css",
+    "expected_primary_skill": "CSS Developer",
+    "expected_persona": "Frontend Developer",
+    "expected_workflow": null,
+    "required_skills": [
+      "CSS Developer"
+    ],
+    "forbidden_skills": []
+  },
+  {
+    "id": "FRONTEND-001",
+    "prompt": "Build the frontend interface and connect it to the API.",
+    "expected_primary_intent": "frontend",
+    "expected_primary_skill": "Frontend Developer",
+    "expected_persona": "Frontend Developer",
+    "expected_workflow": null,
+    "required_skills": [
+      "Frontend Developer"
+    ],
+    "forbidden_skills": []
+  },
+  {
+    "id": "REACT-001",
+    "prompt": "Create a React component with correct hooks and loading states.",
+    "expected_primary_intent": "react",
+    "expected_primary_skill": "React Developer",
+    "expected_persona": "Frontend Developer",
+    "expected_workflow": null,
+    "required_skills": [
+      "React Developer"
+    ],
+    "forbidden_skills": []
+  },
+  {
+    "id": "BACKEND-001",
+    "prompt": "Build a validated backend route with error handling.",
+    "expected_primary_intent": "backend",
+    "expected_primary_skill": "Backend Web Developer",
+    "expected_persona": "Full Stack Developer",
+    "expected_workflow": null,
+    "required_skills": [
+      "Backend Web Developer"
+    ],
+    "forbidden_skills": []
+  },
+  {
+    "id": "FULLSTACK-001",
+    "prompt": "Build a full-stack React, API, and database feature.",
+    "expected_primary_intent": "full_stack",
+    "expected_primary_skill": "Full Stack Developer",
+    "expected_persona": "Full Stack Developer",
+    "expected_workflow": null,
+    "required_skills": [
+      "Full Stack Developer"
+    ],
+    "forbidden_skills": []
+  },
+  {
+    "id": "API-001",
+    "prompt": "Design a paginated REST API with status codes and errors.",
+    "expected_primary_intent": "api",
+    "expected_primary_skill": "API Developer",
+    "expected_persona": "Full Stack Developer",
+    "expected_workflow": null,
+    "required_skills": [
+      "API Developer"
+    ],
+    "forbidden_skills": []
+  },
+  {
+    "id": "DB-001",
+    "prompt": "Create the database schema, migration, indexes, and transaction rules.",
+    "expected_primary_intent": "database",
+    "expected_primary_skill": "Database Developer",
+    "expected_persona": "Full Stack Developer",
+    "expected_workflow": null,
+    "required_skills": [
+      "Database Developer"
+    ],
+    "forbidden_skills": []
+  },
+  {
+    "id": "BROWSER-001",
+    "prompt": "Analyze this browser console, network, and CORS failure.",
+    "expected_primary_intent": "browser_debugging",
+    "expected_primary_skill": "Browser Debugger",
+    "expected_persona": "Frontend Developer",
+    "expected_workflow": "Debug Error",
+    "required_skills": [
+      "Browser Debugger"
+    ],
+    "forbidden_skills": []
+  },
+  {
+    "id": "RESPONSIVE-001",
+    "prompt": "Make this navigation responsive on mobile and at 200 percent zoom.",
+    "expected_primary_intent": "responsive_design",
+    "expected_primary_skill": "Responsive Design Specialist",
+    "expected_persona": "Frontend Developer",
+    "expected_workflow": null,
+    "required_skills": [
+      "Responsive Design Specialist"
+    ],
+    "forbidden_skills": []
+  },
+  {
+    "id": "A11Y-001",
+    "prompt": "Review keyboard navigation, focus, labels, and screen-reader support.",
+    "expected_primary_intent": "accessibility",
+    "expected_primary_skill": "Accessibility Reviewer",
+    "expected_persona": "Frontend Developer",
+    "expected_workflow": null,
+    "required_skills": [
+      "Accessibility Reviewer"
+    ],
+    "forbidden_skills": []
+  },
+  {
+    "id": "WEBSEC-001",
+    "prompt": "Review this login flow for XSS, CSRF, sessions, and authorization.",
+    "expected_primary_intent": "web_security",
+    "expected_primary_skill": "Web Security Reviewer",
+    "expected_persona": "Security Engineer",
+    "expected_workflow": "Review Existing Code",
+    "required_skills": [
+      "Web Security Reviewer"
+    ],
+    "forbidden_skills": []
+  },
+  {
+    "id": "DEPLOY-001",
+    "prompt": "Prepare the production deployment, health check, and rollback plan.",
+    "expected_primary_intent": "deployment",
+    "expected_primary_skill": "Deployment Assistant",
+    "expected_persona": "Full Stack Developer",
+    "expected_workflow": null,
+    "required_skills": [
+      "Deployment Assistant"
+    ],
+    "forbidden_skills": []
+  },
+  {
+    "id": "PROMPT-001",
+    "prompt": "Create a reusable prompt with context, constraints, and output criteria.",
+    "expected_primary_intent": "prompt_creation",
+    "expected_primary_skill": "Prompt Writer",
+    "expected_persona": "Prompt Engineer",
+    "expected_workflow": null,
+    "required_skills": [
+      "Prompt Writer"
+    ],
+    "forbidden_skills": []
+  },
+  {
+    "id": "PROMPTREF-001",
+    "prompt": "Refine this prompt, remove ambiguity, and preserve its purpose.",
+    "expected_primary_intent": "prompt_refinement",
+    "expected_primary_skill": "Prompt Refiner",
+    "expected_persona": "Prompt Engineer",
+    "expected_workflow": "Improve Existing Prompt",
+    "required_skills": [
+      "Prompt Refiner"
+    ],
+    "forbidden_skills": []
+  },
+  {
+    "id": "SYSPROMPT-001",
+    "prompt": "Design a system prompt with tool rules and uncertainty behavior.",
+    "expected_primary_intent": "system_prompt",
+    "expected_primary_skill": "System Prompt Designer",
+    "expected_persona": "Prompt Engineer",
+    "expected_workflow": "Create System Prompt",
+    "required_skills": [
+      "System Prompt Designer"
+    ],
+    "forbidden_skills": []
+  },
+  {
+    "id": "DECOMP-001",
+    "prompt": "Decompose this complex task into ordered subtasks and checkpoints.",
+    "expected_primary_intent": "task_decomposition",
+    "expected_primary_skill": "Task Decomposer",
+    "expected_persona": "Prompt Engineer",
+    "expected_workflow": null,
+    "required_skills": [
+      "Task Decomposer"
+    ],
+    "forbidden_skills": []
+  },
+  {
+    "id": "PERSONA-001",
+    "prompt": "Design an expert persona with responsibilities and limitations.",
+    "expected_primary_intent": "persona_design",
+    "expected_primary_skill": "Persona Designer",
+    "expected_persona": "Prompt Engineer",
+    "expected_workflow": null,
+    "required_skills": [
+      "Persona Designer"
+    ],
+    "forbidden_skills": []
+  },
+  {
+    "id": "CONTEXT-001",
+    "prompt": "Select, organize, and compress the relevant model context.",
+    "expected_primary_intent": "context_building",
+    "expected_primary_skill": "Context Builder",
+    "expected_persona": "Prompt Engineer",
+    "expected_workflow": null,
+    "required_skills": [
+      "Context Builder"
+    ],
+    "forbidden_skills": []
+  },
+  {
+    "id": "FEWSHOT-001",
+    "prompt": "Create few-shot input-output examples for this classifier.",
+    "expected_primary_intent": "few_shot",
+    "expected_primary_skill": "Few Shot Example Designer",
+    "expected_persona": "Prompt Engineer",
+    "expected_workflow": null,
+    "required_skills": [
+      "Few Shot Example Designer"
+    ],
+    "forbidden_skills": []
+  },
+  {
+    "id": "STRUCTURED-001",
+    "prompt": "Define a strict JSON schema and structured output contract.",
+    "expected_primary_intent": "structured_output",
+    "expected_primary_skill": "Structured Output Designer",
+    "expected_persona": "Prompt Engineer",
+    "expected_workflow": null,
+    "required_skills": [
+      "Structured Output Designer"
+    ],
+    "forbidden_skills": []
+  },
+  {
+    "id": "EVAL-001",
+    "prompt": "Evaluate and score this prompt for clarity and reliability.",
+    "expected_primary_intent": "prompt_evaluation",
+    "expected_primary_skill": "Prompt Evaluator",
+    "expected_persona": "Prompt Engineer",
+    "expected_workflow": null,
+    "required_skills": [
+      "Prompt Evaluator"
+    ],
+    "forbidden_skills": []
+  },
+  {
+    "id": "PROMPTTEST-001",
+    "prompt": "Create a prompt test suite with edge and adversarial cases.",
+    "expected_primary_intent": "prompt_testing",
+    "expected_primary_skill": "Prompt Tester",
+    "expected_persona": "Prompt Engineer",
+    "expected_workflow": null,
+    "required_skills": [
+      "Prompt Tester"
+    ],
+    "forbidden_skills": []
+  },
+  {
+    "id": "OPTIMIZE-001",
+    "prompt": "Optimize this prompt and reduce tokens without losing behavior.",
+    "expected_primary_intent": "prompt_optimization",
+    "expected_primary_skill": "Prompt Optimizer",
+    "expected_persona": "Prompt Engineer",
+    "expected_workflow": "Improve Existing Prompt",
+    "required_skills": [
+      "Prompt Optimizer"
+    ],
+    "forbidden_skills": []
+  },
+  {
+    "id": "MODEL-001",
+    "prompt": "Adapt this prompt for a small local GGUF model and chat template.",
+    "expected_primary_intent": "model_adaptation",
+    "expected_primary_skill": "Model Adapter",
+    "expected_persona": "Prompt Engineer",
+    "expected_workflow": "Improve Existing Prompt",
+    "required_skills": [
+      "Model Adapter"
+    ],
+    "forbidden_skills": []
+  },
+  {
+    "id": "PDEBUG-001",
+    "prompt": "Debug why this prompt returns malformed JSON.",
+    "expected_primary_intent": "prompt_debugging",
+    "expected_primary_skill": "Prompt Debugger",
+    "expected_persona": "Prompt Engineer",
+    "expected_workflow": "Improve Existing Prompt",
+    "required_skills": [
+      "Prompt Debugger"
+    ],
+    "forbidden_skills": []
+  },
+  {
+    "id": "PINJECT-001",
+    "prompt": "Review this context pipeline for prompt injection and data exfiltration.",
+    "expected_primary_intent": "prompt_injection",
+    "expected_primary_skill": "Prompt Injection Reviewer",
+    "expected_persona": "Security Engineer",
+    "expected_workflow": null,
+    "required_skills": [
+      "Prompt Injection Reviewer"
+    ],
+    "forbidden_skills": []
+  },
+  {
+    "id": "RAG-001",
+    "prompt": "Design a grounded RAG prompt with source citations and no-evidence behavior.",
+    "expected_primary_intent": "rag",
+    "expected_primary_skill": "RAG Prompt Designer",
+    "expected_persona": "Prompt Engineer",
+    "expected_workflow": null,
+    "required_skills": [
+      "RAG Prompt Designer"
+    ],
+    "forbidden_skills": []
+  },
+  {
+    "id": "AGENT-001",
+    "prompt": "Design a multi-agent workflow with tools, permissions, retries, and stopping conditions.",
+    "expected_primary_intent": "agent_workflow",
+    "expected_primary_skill": "Agent Workflow Designer",
+    "expected_persona": "Prompt Engineer",
+    "expected_workflow": null,
+    "required_skills": [
+      "Agent Workflow Designer"
+    ],
+    "forbidden_skills": []
+  },
+  {
+    "id": "COMPOSITE-001",
+    "prompt": "Create a new Python project from scratch with a CLI and tests.",
+    "expected_primary_intent": "testing",
+    "expected_primary_skill": "Python Developer",
+    "expected_persona": "Python Developer",
+    "expected_workflow": "Build New Project",
+    "required_skills": [
+      "Python Developer",
+      "Test Generator"
+    ],
+    "forbidden_skills": []
+  },
+  {
+    "id": "COMPOSITE-002",
+    "prompt": "Add a new React settings feature and preserve the current layout.",
+    "expected_primary_intent": "react",
+    "expected_primary_skill": "React Developer",
+    "expected_persona": "Frontend Developer",
+    "expected_workflow": "Add New Feature",
+    "required_skills": [
+      "React Developer"
+    ],
+    "forbidden_skills": []
+  },
+  {
+    "id": "COMPOSITE-003",
+    "prompt": "Create a secure file upload API.",
+    "expected_primary_intent": "web_security",
+    "expected_primary_skill": "Web Security Reviewer",
+    "expected_persona": "Security Engineer",
+    "expected_workflow": "Review Existing Code",
+    "required_skills": [
+      "Web Security Reviewer"
+    ],
+    "forbidden_skills": []
+  },
+  {
+    "id": "COMPOSITE-004",
+    "prompt": "Create tests for the API and database.",
+    "expected_primary_intent": "testing",
+    "expected_primary_skill": "Test Generator",
+    "expected_persona": "Quality Assurance Engineer",
+    "expected_workflow": "Generate Tests",
+    "required_skills": [
+      "Test Generator",
+      "API Developer"
+    ],
+    "forbidden_skills": []
+  },
+  {
+    "id": "COMPOSITE-005",
+    "prompt": "Prepare the project for release on Windows, Linux, and macOS.",
+    "expected_primary_intent": "release",
+    "expected_primary_skill": "Compatibility Reviewer",
+    "expected_persona": "Senior Software Engineer",
+    "expected_workflow": "Release Project",
+    "required_skills": [
+      "Compatibility Reviewer",
+      "Deployment Assistant"
+    ],
+    "forbidden_skills": []
+  },
+  {
+    "id": "COMPOSITE-006",
+    "prompt": "Design a RAG workflow with citations and prompt injection defenses.",
+    "expected_primary_intent": "prompt_injection",
+    "expected_primary_skill": "Prompt Injection Reviewer",
+    "expected_persona": "Security Engineer",
+    "expected_workflow": null,
+    "required_skills": [
+      "Prompt Injection Reviewer",
+      "RAG Prompt Designer"
+    ],
+    "forbidden_skills": []
+  },
+  {
+    "id": "COMPOSITE-007",
+    "prompt": "Review this code for maintainability only.",
+    "expected_primary_intent": "code_review",
+    "expected_primary_skill": "Code Reviewer",
+    "expected_persona": "Senior Software Engineer",
+    "expected_workflow": "Review Existing Code",
+    "required_skills": [
+      "Code Reviewer"
+    ],
+    "forbidden_skills": [
+      "Prompt Evaluator"
+    ]
+  },
+  {
+    "id": "COMPOSITE-008",
+    "prompt": "Write release notes and prepare version 1.0 for release.",
+    "expected_primary_intent": "release",
+    "expected_primary_skill": "Documentation Generator",
+    "expected_persona": "Senior Software Engineer",
+    "expected_workflow": "Release Project",
+    "required_skills": [
+      "Documentation Generator",
+      "Deployment Assistant"
+    ],
+    "forbidden_skills": []
+  },
+  {
+    "id": "COMPOSITE-009",
+    "prompt": "Explain this Python function line by line.",
+    "expected_primary_intent": "code_explanation",
+    "expected_primary_skill": "Code Explainer",
+    "expected_persona": "Programming Tutor",
+    "expected_workflow": null,
+    "required_skills": [
+      "Code Explainer",
+      "Python Developer"
+    ],
+    "forbidden_skills": []
+  },
+  {
+    "id": "COMPOSITE-010",
+    "prompt": "Create complete HTML, CSS, and JavaScript files for a responsive page.",
+    "expected_primary_intent": "javascript",
+    "expected_primary_skill": "JavaScript Developer",
+    "expected_persona": "Frontend Developer",
+    "expected_workflow": null,
+    "required_skills": [
+      "JavaScript Developer",
+      "HTML Developer",
+      "CSS Developer"
+    ],
+    "forbidden_skills": []
+  },
+  {
+    "id": "COMPOSITE-011",
+    "prompt": "Add a database-backed backend feature with a REST API.",
+    "expected_primary_intent": "api",
+    "expected_primary_skill": "API Developer",
+    "expected_persona": "Full Stack Developer",
+    "expected_workflow": "Add New Feature",
+    "required_skills": [
+      "API Developer",
+      "Backend Web Developer",
+      "Database Developer"
+    ],
+    "forbidden_skills": []
+  },
+  {
+    "id": "COMPOSITE-012",
+    "prompt": "Refine and test this prompt for a small local model.",
+    "expected_primary_intent": "prompt_refinement",
+    "expected_primary_skill": "Model Adapter",
+    "expected_persona": "Prompt Engineer",
+    "expected_workflow": "Improve Existing Prompt",
+    "required_skills": [
+      "Model Adapter",
+      "Prompt Refiner",
+      "Prompt Tester"
+    ],
+    "forbidden_skills": [
+      "Debugger"
+    ]
+  },
+  {
+    "id": "COMPOSITE-013",
+    "prompt": "Review this PowerShell deployment script for security and compatibility.",
+    "expected_primary_intent": "powershell",
+    "expected_primary_skill": "PowerShell Developer",
+    "expected_persona": "Security Engineer",
+    "expected_workflow": null,
+    "required_skills": [
+      "PowerShell Developer"
+    ],
+    "forbidden_skills": [
+      "Prompt Injection Reviewer"
+    ]
+  },
+  {
+    "id": "NEGATIVE-001",
+    "prompt": "What time is it?",
+    "expected_primary_intent": "general",
+    "expected_primary_skill": null,
+    "expected_persona": "Senior Software Engineer",
+    "expected_workflow": null,
+    "required_skills": [],
+    "forbidden_skills": [
+      "Prompt Debugger",
+      "Browser Debugger",
+      "Web Security Reviewer"
+    ],
+    "allow_fallback": true
+  },
+  {
+    "id": "NEGATIVE-002",
+    "prompt": "The word prompt appears in this sentence.",
+    "expected_primary_intent": "general",
+    "expected_primary_skill": null,
+    "expected_persona": "Senior Software Engineer",
+    "expected_workflow": null,
+    "required_skills": [],
+    "forbidden_skills": [
+      "Prompt Writer",
+      "Prompt Debugger",
+      "Prompt Tester"
+    ],
+    "allow_fallback": true
+  },
+  {
+    "id": "NEGATIVE-003",
+    "prompt": "My browser is open.",
+    "expected_primary_intent": "general",
+    "expected_primary_skill": null,
+    "expected_persona": "Senior Software Engineer",
+    "expected_workflow": null,
+    "required_skills": [],
+    "forbidden_skills": [
+      "Browser Debugger"
+    ],
+    "allow_fallback": true
+  },
+  {
+    "id": "NEGATIVE-004",
+    "prompt": "Review the project timeline for next month.",
+    "expected_primary_intent": "requirements_analysis",
+    "expected_primary_skill": null,
+    "expected_persona": "Senior Software Engineer",
+    "expected_workflow": null,
+    "required_skills": [],
+    "forbidden_skills": [
+      "Code Reviewer",
+      "Prompt Evaluator"
+    ],
+    "allow_fallback": true
+  }
+]

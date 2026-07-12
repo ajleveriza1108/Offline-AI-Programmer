@@ -1,0 +1,38 @@
+[
+  {
+    "prompt": "Design the architecture and plan for this cross-platform local AI project.",
+    "persona": "Senior Software Engineer"
+  },
+  {
+    "prompt": "Write and test a safe Python CLI that runs from a USB drive.",
+    "persona": "Python Developer"
+  },
+  {
+    "prompt": "Create an accessible responsive React settings screen.",
+    "persona": "Frontend Developer"
+  },
+  {
+    "prompt": "Build the inventory feature from React through API and database.",
+    "persona": "Full Stack Developer"
+  },
+  {
+    "prompt": "Review this login and file-upload flow for security weaknesses.",
+    "persona": "Security Engineer"
+  },
+  {
+    "prompt": "Create a regression and compatibility test plan for this release.",
+    "persona": "Quality Assurance Engineer"
+  },
+  {
+    "prompt": "Create and test a system prompt for a small local coding model.",
+    "persona": "Prompt Engineer"
+  },
+  {
+    "prompt": "Write the installation manual and troubleshooting guide.",
+    "persona": "Technical Writer"
+  },
+  {
+    "prompt": "Explain this traceback and teach me how to debug similar problems.",
+    "persona": "Programming Tutor"
+  }
+]

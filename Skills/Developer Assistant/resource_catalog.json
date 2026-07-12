@@ -1,0 +1,20 @@
+{
+  "schema_version": "1.0",
+  "module": "developer_assistant",
+  "version": "0.8.0",
+  "counts": {
+    "skills": 49,
+    "personas": 9,
+    "advanced_workflows": 10,
+    "knowledge_files_added": 8,
+    "templates_added": 10,
+    "output_formats_added": 5
+  },
+  "registries": {
+    "skills": "skills.json",
+    "dependencies": "dependencies.json",
+    "personas": "personas.json",
+    "workflows": "workflows.json"
+  },
+  "phase": 8
+}

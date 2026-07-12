@@ -1,0 +1,25 @@
+{
+  "schema_version": "1.0",
+  "phase": 8,
+  "version": "0.8.0",
+  "expected": {
+    "skills": 49,
+    "personas": 9,
+    "advanced_workflows": 10,
+    "loader_files": 6,
+    "routing_cases": 66,
+    "prompt_preservation_cases": 5
+  },
+  "suites": [
+    "registry integrity",
+    "loader API contracts",
+    "intent and skill routing",
+    "persona and workflow selection",
+    "prompt preservation",
+    "prompt budget behavior",
+    "security and legacy-brand scanning",
+    "installer safety",
+    "installed project integration",
+    "optional Node.js syntax and frontend build checks"
+  ]
+}

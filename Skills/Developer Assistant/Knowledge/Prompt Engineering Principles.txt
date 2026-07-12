@@ -1,0 +1,16 @@
+PROMPT ENGINEERING PRINCIPLES
+
+- Start with a measurable goal.
+- Preserve instruction priority.
+- Separate instructions from data.
+- Label untrusted external content.
+- Define missing-information and uncertainty behavior.
+- Use explicit output contracts.
+- Prefer concise clarity over decorative detail.
+- Use examples only when they add distinct behavioral guidance.
+- Do not request hidden chain-of-thought.
+- Test normal, missing, conflicting, adversarial, and format-pressure cases.
+- Adapt prompts to the actual model and runtime.
+- Keep high-impact tools behind validation and approval.
+- Preserve source attribution in retrieval workflows.
+- Never claim prompt improvement, robustness, or security without evaluation.

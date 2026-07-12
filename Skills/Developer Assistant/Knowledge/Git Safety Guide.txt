@@ -1,0 +1,18 @@
+GIT SAFETY GUIDE
+
+Before destructive Git operations:
+1. run git status
+2. verify the current branch
+3. verify remotes
+4. review untracked and ignored files
+5. create a backup branch or copy when risk is high
+
+Before committing:
+- run project checks
+- review git diff
+- review staged changes
+- exclude secrets, models, caches, dependencies, and build outputs
+
+After pushing:
+- confirm the remote branch updated
+- confirm the working tree is clean

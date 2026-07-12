@@ -1,0 +1,57 @@
+OFFLINE AI PROGRAMMER — FINAL PHASE 8
+======================================
+
+Phase 8 is cumulative and includes every generated file from Phases 1–8:
+
+- 49 active skills
+- 9 expert personas
+- 10 advanced workflows
+- focused developer routing
+- developer prompt assembly
+- 66 routing regression cases
+- prompt-preservation tests
+- installation backup and automatic restore
+
+WINDOWS INSTALLATION
+
+1. Extract this ZIP completely.
+2. Open PowerShell inside the extracted Offline_AI_Programmer_Phase8 folder.
+3. Run:
+
+   powershell -ExecutionPolicy Bypass -File ".\install_phase8.ps1"
+
+Default project path:
+
+   D:\Dropbox\Python\Projects\Uncensored-Local-Programming
+
+Custom project path:
+
+   powershell -ExecutionPolicy Bypass -File ".\install_phase8.ps1" -ProjectRoot "D:\Your\Project"
+
+CORE TESTS AFTER INSTALLATION
+
+   .\run_phase8_tests.ps1
+
+FULL TESTS
+
+   .\run_phase8_tests.ps1 -Full
+
+Full mode attempts Node.js server syntax and frontend build checks only when
+their existing local prerequisites are present. It does not install packages or
+use the internet.
+
+EXPECTED FINAL LINE
+
+   PHASE 8 VALIDATION PASSED
+
+BACKUP AND RESTORE
+
+The installer stores the previous Developer Assistant module and replaced
+loader files under:
+
+   .phase-backups\phase8-TIMESTAMP\
+
+If installation or validation fails, the installer restores the prior files
+automatically.
+
+Do not commit until Phase 8 validation passes.

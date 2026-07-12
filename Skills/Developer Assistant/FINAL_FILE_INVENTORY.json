@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0",
+  "phase": 8,
+  "version": "0.8.0",
+  "module": "developer_assistant",
+  "counts": {
+    "active_skills": 49,
+    "personas": 9,
+    "advanced_workflows": 10,
+    "loader_files": 6,
+    "routing_regression_cases": 66,
+    "prompt_preservation_cases": 5
+  },
+  "loader_files": [
+    "loader/intent_classifier.py",
+    "loader/skill_ranker.py",
+    "loader/skill_router.py",
+    "loader/persona_loader.py",
+    "loader/workflow_loader.py",
+    "loader/prompt_builder.py"
+  ],
+  "test_files": [
+    "Test/phase8_testlib.py",
+    "Test/test_phase8_suite.py",
+    "Test/validate_phase8.py",
+    "Test/phase8_test_manifest.json",
+    "Test/phase8_regression_cases.json",
+    "Test/phase8_prompt_preservation_cases.json"
+  ],
+  "completion": {
+    "phase_1": "module scaffold",
+    "phase_2": "shared development skills",
+    "phase_3": "programming skills",
+    "phase_4": "web development skills",
+    "phase_5": "prompt engineering skills",
+    "phase_6": "personas and advanced resources",
+    "phase_7": "routing and prompt builder",
+    "phase_8": "regression and integration suite"
+  }
+}

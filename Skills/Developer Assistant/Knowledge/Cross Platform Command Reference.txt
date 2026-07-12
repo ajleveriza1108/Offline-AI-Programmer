@@ -1,0 +1,21 @@
+CROSS-PLATFORM COMMAND REFERENCE
+
+PowerShell:
+- use Join-Path and -LiteralPath
+- quote paths containing spaces
+- check $LASTEXITCODE after native commands
+- distinguish Windows PowerShell 5.1 from PowerShell 7+
+
+Command Prompt:
+- uses different quoting, variables, and line continuation from PowerShell
+- do not label PowerShell commands as CMD
+
+Bash:
+- quote variables
+- avoid assuming GNU-only flags on macOS
+- preserve executable permission
+
+All platforms:
+- avoid working-directory assumptions
+- make encodings explicit
+- test line endings, permissions, ports, and process behavior

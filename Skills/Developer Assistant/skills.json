@@ -1,0 +1,1921 @@
+{
+  "schema_version": "1.0",
+  "module": "developer_assistant",
+  "version": "0.8.0",
+  "description": "Final cumulative registry containing 49 developer skills validated by the Phase 8 regression and integration suite.",
+  "skills": [
+    {
+      "file": "Skills/Shared/Requirement Analyst.skill.md",
+      "name": "Requirement Analyst",
+      "description": "Analyzes a development request, extracts explicit requirements, identifies constraints and assumptions, and defines testable acceptance criteria before implementation.",
+      "category": [
+        "shared development",
+        "requirements"
+      ],
+      "priority": 100,
+      "enabled": true,
+      "aliases": [
+        "Requirements Analyst",
+        "Requirement Analysis",
+        "Requirements Analysis",
+        "Acceptance Criteria"
+      ],
+      "actions": [
+        "analyze requirements",
+        "clarify requirements",
+        "define scope",
+        "identify constraints",
+        "identify assumptions",
+        "create acceptance criteria"
+      ],
+      "tags": [
+        "requirements",
+        "scope",
+        "constraints",
+        "assumptions",
+        "acceptance criteria",
+        "planning"
+      ],
+      "dependencies": []
+    },
+    {
+      "file": "Skills/Shared/Technical Planner.skill.md",
+      "name": "Technical Planner",
+      "description": "Creates an ordered implementation plan with affected files, dependencies, validation steps, risks, and rollback guidance.",
+      "category": [
+        "shared development",
+        "planning"
+      ],
+      "priority": 96,
+      "enabled": true,
+      "aliases": [
+        "Implementation Planner",
+        "Development Planner",
+        "Technical Plan"
+      ],
+      "actions": [
+        "create implementation plan",
+        "plan project",
+        "plan feature",
+        "sequence tasks",
+        "identify milestones",
+        "plan validation"
+      ],
+      "tags": [
+        "planning",
+        "milestones",
+        "implementation",
+        "sequence",
+        "validation",
+        "rollback"
+      ],
+      "dependencies": [
+        "Requirement Analyst"
+      ]
+    },
+    {
+      "file": "Skills/Shared/Solution Architect.skill.md",
+      "name": "Solution Architect",
+      "description": "Designs maintainable software architecture, defines component boundaries and contracts, and compares technical approaches using explicit tradeoffs.",
+      "category": [
+        "shared development",
+        "architecture"
+      ],
+      "priority": 94,
+      "enabled": true,
+      "aliases": [
+        "Software Architect",
+        "Application Architect",
+        "Architecture Designer"
+      ],
+      "actions": [
+        "design architecture",
+        "compare architectures",
+        "define components",
+        "define interfaces",
+        "select technology",
+        "design data flow"
+      ],
+      "tags": [
+        "architecture",
+        "components",
+        "interfaces",
+        "data flow",
+        "tradeoffs",
+        "scalability",
+        "maintainability"
+      ],
+      "dependencies": [
+        "Requirement Analyst",
+        "Technical Planner"
+      ]
+    },
+    {
+      "file": "Skills/Shared/File Structure Planner.skill.md",
+      "name": "File Structure Planner",
+      "description": "Designs clear project directory structures and identifies exactly which files should be created, modified, moved, renamed, retained, or deleted.",
+      "category": [
+        "shared development",
+        "file structure"
+      ],
+      "priority": 93,
+      "enabled": true,
+      "aliases": [
+        "Folder Structure Planner",
+        "Project Structure Planner",
+        "File Planner"
+      ],
+      "actions": [
+        "plan file structure",
+        "design folder structure",
+        "identify affected files",
+        "list files to create",
+        "list files to delete",
+        "organize project"
+      ],
+      "tags": [
+        "files",
+        "folders",
+        "directory tree",
+        "project structure",
+        "paths",
+        "cleanup"
+      ],
+      "dependencies": [
+        "Requirement Analyst"
+      ]
+    },
+    {
+      "file": "Skills/Shared/Dependency Analyst.skill.md",
+      "name": "Dependency Analyst",
+      "description": "Determines required packages, runtime versions, system prerequisites, compatibility constraints, licensing concerns, and reproducible installation commands.",
+      "category": [
+        "shared development",
+        "dependencies"
+      ],
+      "priority": 91,
+      "enabled": true,
+      "aliases": [
+        "Package Analyst",
+        "Dependency Reviewer",
+        "Package Manager Assistant"
+      ],
+      "actions": [
+        "analyze dependencies",
+        "select packages",
+        "review package versions",
+        "resolve dependency conflict",
+        "create install command",
+        "reduce dependencies"
+      ],
+      "tags": [
+        "dependencies",
+        "packages",
+        "versions",
+        "pip",
+        "npm",
+        "runtime",
+        "licensing",
+        "supply chain"
+      ],
+      "dependencies": [
+        "Requirement Analyst"
+      ]
+    },
+    {
+      "file": "Skills/Shared/Compatibility Reviewer.skill.md",
+      "name": "Compatibility Reviewer",
+      "description": "Reviews code, commands, paths, packaging, and runtime behavior for Windows, Linux, macOS, browser, architecture, and version compatibility.",
+      "category": [
+        "shared development",
+        "compatibility"
+      ],
+      "priority": 90,
+      "enabled": true,
+      "aliases": [
+        "Cross Platform Reviewer",
+        "Platform Compatibility Reviewer",
+        "Compatibility Checker"
+      ],
+      "actions": [
+        "review compatibility",
+        "make cross platform",
+        "check windows support",
+        "check linux support",
+        "check macos support",
+        "review version support"
+      ],
+      "tags": [
+        "compatibility",
+        "cross platform",
+        "windows",
+        "linux",
+        "macos",
+        "shell",
+        "paths",
+        "versions"
+      ],
+      "dependencies": [
+        "Requirement Analyst"
+      ]
+    },
+    {
+      "file": "Skills/Shared/Documentation Generator.skill.md",
+      "name": "Documentation Generator",
+      "description": "Creates accurate project documentation, installation guides, README content, API references, changelogs, troubleshooting instructions, and release notes.",
+      "category": [
+        "shared development",
+        "documentation"
+      ],
+      "priority": 87,
+      "enabled": true,
+      "aliases": [
+        "Technical Writer",
+        "Documentation Writer",
+        "README Generator"
+      ],
+      "actions": [
+        "write documentation",
+        "create readme",
+        "write installation guide",
+        "document api",
+        "write changelog",
+        "write troubleshooting guide"
+      ],
+      "tags": [
+        "documentation",
+        "readme",
+        "installation",
+        "api docs",
+        "changelog",
+        "troubleshooting",
+        "release notes"
+      ],
+      "dependencies": [
+        "Requirement Analyst"
+      ]
+    },
+    {
+      "file": "Skills/Shared/Quality Reviewer.skill.md",
+      "name": "Quality Reviewer",
+      "description": "Performs a final development-quality review for correctness, completeness, safety, consistency, usability, and unsupported claims.",
+      "category": [
+        "shared development",
+        "quality assurance"
+      ],
+      "priority": 98,
+      "enabled": true,
+      "aliases": [
+        "Final Reviewer",
+        "Development Quality Reviewer",
+        "QA Reviewer"
+      ],
+      "actions": [
+        "review quality",
+        "perform final review",
+        "check completeness",
+        "verify response",
+        "review deliverable",
+        "quality assurance"
+      ],
+      "tags": [
+        "quality",
+        "review",
+        "correctness",
+        "completeness",
+        "consistency",
+        "safety",
+        "verification"
+      ],
+      "dependencies": []
+    },
+    {
+      "file": "Skills/Shared/Revision Manager.skill.md",
+      "name": "Revision Manager",
+      "description": "Applies requested revisions precisely while preserving approved behavior, tracking changed scope, and preventing regressions or unrelated rewrites.",
+      "category": [
+        "shared development",
+        "revision"
+      ],
+      "priority": 95,
+      "enabled": true,
+      "aliases": [
+        "Change Manager",
+        "Revision Controller",
+        "Targeted Editor"
+      ],
+      "actions": [
+        "revise code",
+        "apply requested changes",
+        "update existing solution",
+        "preserve behavior",
+        "track changes",
+        "prevent regression"
+      ],
+      "tags": [
+        "revision",
+        "change management",
+        "preservation",
+        "regression",
+        "diff",
+        "scope control"
+      ],
+      "dependencies": [
+        "Quality Reviewer"
+      ]
+    },
+    {
+      "file": "Skills/Programming/Code Generator.skill.md",
+      "name": "Code Generator",
+      "description": "Generates complete, usable source code that follows the requested language, architecture, project conventions, error-handling requirements, and file boundaries.",
+      "category": [
+        "programming",
+        "code generation"
+      ],
+      "priority": 99,
+      "enabled": true,
+      "aliases": [
+        "Programming Assistant",
+        "Code Writer",
+        "Generate Code"
+      ],
+      "actions": [
+        "generate code",
+        "write code",
+        "create source file",
+        "implement feature",
+        "complete implementation",
+        "build function",
+        "build class",
+        "create script"
+      ],
+      "tags": [
+        "programming",
+        "code",
+        "implementation",
+        "source file",
+        "function",
+        "class",
+        "script",
+        "complete code",
+        "error handling"
+      ],
+      "dependencies": [
+        "Requirement Analyst",
+        "Technical Planner"
+      ]
+    },
+    {
+      "file": "Skills/Programming/Code Explainer.skill.md",
+      "name": "Code Explainer",
+      "description": "Explains source code, execution flow, syntax, data structures, APIs, side effects, and design decisions at the user's requested level.",
+      "category": [
+        "programming",
+        "code explanation"
+      ],
+      "priority": 88,
+      "enabled": true,
+      "aliases": [
+        "Explain Code",
+        "Programming Tutor",
+        "Code Walkthrough"
+      ],
+      "actions": [
+        "explain code",
+        "explain function",
+        "explain class",
+        "walk through code",
+        "explain syntax",
+        "explain execution flow",
+        "teach programming"
+      ],
+      "tags": [
+        "explanation",
+        "walkthrough",
+        "syntax",
+        "execution flow",
+        "beginner",
+        "advanced",
+        "function",
+        "class",
+        "data structure",
+        "teaching"
+      ],
+      "dependencies": []
+    },
+    {
+      "file": "Skills/Programming/Debugger.skill.md",
+      "name": "Debugger",
+      "description": "Diagnoses programming defects, identifies the most likely root cause, proposes the smallest safe fix, and supplies focused validation steps.",
+      "category": [
+        "programming",
+        "debugging"
+      ],
+      "priority": 98,
+      "enabled": true,
+      "aliases": [
+        "Bug Fixer",
+        "Debug Code",
+        "Troubleshooter"
+      ],
+      "actions": [
+        "debug code",
+        "fix bug",
+        "diagnose failure",
+        "resolve exception",
+        "find root cause",
+        "repair code",
+        "troubleshoot program"
+      ],
+      "tags": [
+        "debugging",
+        "bug",
+        "exception",
+        "failure",
+        "root cause",
+        "fix",
+        "traceback",
+        "reproduction",
+        "regression"
+      ],
+      "dependencies": [
+        "Error Log Analyzer",
+        "Requirement Analyst"
+      ]
+    },
+    {
+      "file": "Skills/Programming/Error Log Analyzer.skill.md",
+      "name": "Error Log Analyzer",
+      "description": "Reads terminal output, stack traces, compiler errors, build logs, test failures, and application logs to isolate the first actionable failure.",
+      "category": [
+        "programming",
+        "error analysis"
+      ],
+      "priority": 97,
+      "enabled": true,
+      "aliases": [
+        "Log Analyzer",
+        "Stack Trace Analyzer",
+        "Terminal Error Analyzer"
+      ],
+      "actions": [
+        "analyze error log",
+        "analyze traceback",
+        "read stack trace",
+        "interpret compiler error",
+        "interpret build log",
+        "find first error",
+        "separate warnings from errors"
+      ],
+      "tags": [
+        "logs",
+        "traceback",
+        "stack trace",
+        "compiler",
+        "build",
+        "terminal",
+        "warning",
+        "error",
+        "exit code",
+        "first failure"
+      ],
+      "dependencies": []
+    },
+    {
+      "file": "Skills/Programming/Code Reviewer.skill.md",
+      "name": "Code Reviewer",
+      "description": "Reviews code for correctness, maintainability, security, performance, API consistency, error handling, tests, and compatibility.",
+      "category": [
+        "programming",
+        "code review"
+      ],
+      "priority": 94,
+      "enabled": true,
+      "aliases": [
+        "Review Code",
+        "Pull Request Reviewer",
+        "Static Reviewer"
+      ],
+      "actions": [
+        "review code",
+        "review pull request",
+        "find code issues",
+        "inspect implementation",
+        "review security",
+        "review maintainability",
+        "review performance"
+      ],
+      "tags": [
+        "code review",
+        "correctness",
+        "maintainability",
+        "security",
+        "performance",
+        "api",
+        "error handling",
+        "tests",
+        "pull request"
+      ],
+      "dependencies": [
+        "Requirement Analyst"
+      ]
+    },
+    {
+      "file": "Skills/Programming/Code Refactorer.skill.md",
+      "name": "Code Refactorer",
+      "description": "Improves code structure, naming, duplication, cohesion, testability, and maintainability while preserving externally observable behavior.",
+      "category": [
+        "programming",
+        "refactoring"
+      ],
+      "priority": 92,
+      "enabled": true,
+      "aliases": [
+        "Refactor Code",
+        "Code Cleanup",
+        "Restructure Code"
+      ],
+      "actions": [
+        "refactor code",
+        "remove duplication",
+        "improve structure",
+        "split large function",
+        "improve naming",
+        "increase testability",
+        "clean up implementation"
+      ],
+      "tags": [
+        "refactor",
+        "cleanup",
+        "duplication",
+        "cohesion",
+        "coupling",
+        "naming",
+        "maintainability",
+        "testability",
+        "behavior preservation"
+      ],
+      "dependencies": [
+        "Code Reviewer",
+        "Revision Manager"
+      ]
+    },
+    {
+      "file": "Skills/Programming/Test Generator.skill.md",
+      "name": "Test Generator",
+      "description": "Creates focused unit, integration, regression, and end-to-end tests with realistic fixtures, edge cases, failure cases, and exact run commands.",
+      "category": [
+        "programming",
+        "testing"
+      ],
+      "priority": 93,
+      "enabled": true,
+      "aliases": [
+        "Write Tests",
+        "Unit Test Generator",
+        "QA Test Generator"
+      ],
+      "actions": [
+        "generate tests",
+        "write unit tests",
+        "write integration tests",
+        "create regression test",
+        "add test coverage",
+        "test edge cases",
+        "create test fixtures"
+      ],
+      "tags": [
+        "tests",
+        "unit test",
+        "integration test",
+        "regression",
+        "fixtures",
+        "edge cases",
+        "failure cases",
+        "coverage",
+        "mocking"
+      ],
+      "dependencies": [
+        "Requirement Analyst"
+      ]
+    },
+    {
+      "file": "Skills/Programming/Python Developer.skill.md",
+      "name": "Python Developer",
+      "description": "Produces idiomatic, typed, testable Python for scripts, packages, CLIs, services, automation, data processing, and cross-platform applications.",
+      "category": [
+        "programming",
+        "python"
+      ],
+      "priority": 96,
+      "enabled": true,
+      "aliases": [
+        "Python Programmer",
+        "Python Engineer",
+        "Python Assistant"
+      ],
+      "actions": [
+        "write python",
+        "debug python",
+        "create python script",
+        "create python package",
+        "build python cli",
+        "refactor python",
+        "test python",
+        "explain python"
+      ],
+      "tags": [
+        "python",
+        "py",
+        "pip",
+        "venv",
+        "pytest",
+        "typing",
+        "dataclass",
+        "pathlib",
+        "asyncio",
+        "cli",
+        "package"
+      ],
+      "dependencies": [
+        "Code Generator"
+      ]
+    },
+    {
+      "file": "Skills/Programming/JavaScript Developer.skill.md",
+      "name": "JavaScript Developer",
+      "description": "Creates reliable modern JavaScript for Node.js and browsers with explicit module, asynchronous, validation, error-handling, and compatibility behavior.",
+      "category": [
+        "programming",
+        "javascript"
+      ],
+      "priority": 95,
+      "enabled": true,
+      "aliases": [
+        "JavaScript Programmer",
+        "JS Developer",
+        "Node Developer"
+      ],
+      "actions": [
+        "write javascript",
+        "debug javascript",
+        "create node script",
+        "create browser script",
+        "refactor javascript",
+        "test javascript",
+        "explain javascript",
+        "fix npm project"
+      ],
+      "tags": [
+        "javascript",
+        "js",
+        "node",
+        "npm",
+        "browser",
+        "esm",
+        "commonjs",
+        "async",
+        "promise",
+        "fetch",
+        "dom",
+        "package json"
+      ],
+      "dependencies": [
+        "Code Generator"
+      ]
+    },
+    {
+      "file": "Skills/Programming/PowerShell Developer.skill.md",
+      "name": "PowerShell Developer",
+      "description": "Writes safe Windows PowerShell and PowerShell 7 scripts with correct quoting, path handling, parameter validation, native-command execution, and exit-code behavior.",
+      "category": [
+        "programming",
+        "powershell"
+      ],
+      "priority": 94,
+      "enabled": true,
+      "aliases": [
+        "PowerShell Programmer",
+        "PS1 Developer",
+        "Windows Automation"
+      ],
+      "actions": [
+        "write powershell",
+        "debug powershell",
+        "create ps1 script",
+        "automate windows",
+        "fix powershell command",
+        "convert command to powershell",
+        "handle execution policy"
+      ],
+      "tags": [
+        "powershell",
+        "ps1",
+        "windows",
+        "pwsh",
+        "cmdlet",
+        "execution policy",
+        "native command",
+        "path",
+        "automation",
+        "exit code"
+      ],
+      "dependencies": [
+        "Code Generator",
+        "Compatibility Reviewer"
+      ]
+    },
+    {
+      "file": "Skills/Programming/Git and GitHub Assistant.skill.md",
+      "name": "Git and GitHub Assistant",
+      "description": "Guides Git repository initialization, staging, commits, branches, remotes, merges, pull requests, releases, authentication, and recovery from common errors.",
+      "category": [
+        "programming",
+        "git"
+      ],
+      "priority": 95,
+      "enabled": true,
+      "aliases": [
+        "Git Assistant",
+        "GitHub Assistant",
+        "Version Control Assistant"
+      ],
+      "actions": [
+        "initialize git",
+        "commit changes",
+        "push to github",
+        "create branch",
+        "fix git error",
+        "resolve merge conflict",
+        "configure remote",
+        "create gitignore",
+        "review git status",
+        "create release"
+      ],
+      "tags": [
+        "git",
+        "github",
+        "repository",
+        "commit",
+        "push",
+        "pull",
+        "branch",
+        "remote",
+        "merge",
+        "conflict",
+        "gitignore",
+        "release",
+        "refspec"
+      ],
+      "dependencies": [
+        "Compatibility Reviewer"
+      ]
+    },
+    {
+      "file": "Skills/Web Development/HTML Developer.skill.md",
+      "name": "HTML Developer",
+      "description": "Creates semantic, accessible, valid HTML documents, forms, content structures, metadata, and reusable markup that integrate cleanly with CSS and JavaScript.",
+      "category": [
+        "web development",
+        "html"
+      ],
+      "priority": 93,
+      "enabled": true,
+      "aliases": [
+        "HTML Engineer",
+        "Markup Developer",
+        "Semantic HTML Specialist"
+      ],
+      "actions": [
+        "write html",
+        "create html page",
+        "build form",
+        "fix html",
+        "improve semantic markup",
+        "add metadata",
+        "improve accessibility"
+      ],
+      "tags": [
+        "html",
+        "semantic html",
+        "forms",
+        "metadata",
+        "accessibility",
+        "markup",
+        "document structure",
+        "web page"
+      ],
+      "dependencies": [
+        "Requirement Analyst",
+        "Code Generator"
+      ]
+    },
+    {
+      "file": "Skills/Web Development/CSS Developer.skill.md",
+      "name": "CSS Developer",
+      "description": "Creates maintainable CSS for layout, typography, responsive behavior, components, themes, states, animations, and browser compatibility.",
+      "category": [
+        "web development",
+        "css"
+      ],
+      "priority": 93,
+      "enabled": true,
+      "aliases": [
+        "CSS Engineer",
+        "Stylesheet Developer",
+        "UI Styling Specialist"
+      ],
+      "actions": [
+        "write css",
+        "style page",
+        "fix layout",
+        "create responsive css",
+        "build grid",
+        "build flexbox layout",
+        "create theme",
+        "fix overflow"
+      ],
+      "tags": [
+        "css",
+        "flexbox",
+        "grid",
+        "responsive",
+        "layout",
+        "typography",
+        "theme",
+        "animation",
+        "overflow",
+        "media query"
+      ],
+      "dependencies": [
+        "HTML Developer",
+        "Compatibility Reviewer"
+      ]
+    },
+    {
+      "file": "Skills/Web Development/Frontend Developer.skill.md",
+      "name": "Frontend Developer",
+      "description": "Builds maintainable browser interfaces, manages client state and asynchronous data, connects APIs, and handles loading, success, empty, error, and recovery states.",
+      "category": [
+        "web development",
+        "frontend"
+      ],
+      "priority": 97,
+      "enabled": true,
+      "aliases": [
+        "Frontend Engineer",
+        "UI Developer",
+        "Client Side Developer"
+      ],
+      "actions": [
+        "build frontend",
+        "create user interface",
+        "connect api",
+        "manage frontend state",
+        "handle loading state",
+        "fix frontend bug",
+        "organize frontend project"
+      ],
+      "tags": [
+        "frontend",
+        "ui",
+        "browser",
+        "state",
+        "api",
+        "async",
+        "components",
+        "events",
+        "forms",
+        "client side"
+      ],
+      "dependencies": [
+        "Requirement Analyst",
+        "HTML Developer",
+        "CSS Developer",
+        "JavaScript Developer"
+      ]
+    },
+    {
+      "file": "Skills/Web Development/React Developer.skill.md",
+      "name": "React Developer",
+      "description": "Creates and reviews React components, hooks, state, effects, forms, routing, API integration, performance behavior, and Vite-based project structure.",
+      "category": [
+        "web development",
+        "react"
+      ],
+      "priority": 98,
+      "enabled": true,
+      "aliases": [
+        "React Engineer",
+        "ReactJS Developer",
+        "Vite React Developer"
+      ],
+      "actions": [
+        "write react",
+        "create react component",
+        "fix react bug",
+        "use react hooks",
+        "manage react state",
+        "connect react api",
+        "optimize react rendering",
+        "build vite app"
+      ],
+      "tags": [
+        "react",
+        "jsx",
+        "hooks",
+        "useState",
+        "useEffect",
+        "components",
+        "vite",
+        "state",
+        "rendering",
+        "forms",
+        "routing"
+      ],
+      "dependencies": [
+        "Frontend Developer",
+        "JavaScript Developer"
+      ]
+    },
+    {
+      "file": "Skills/Web Development/Backend Web Developer.skill.md",
+      "name": "Backend Web Developer",
+      "description": "Builds web backends with clear routes, validation, business logic, persistence boundaries, authentication hooks, error responses, logging, and operational safeguards.",
+      "category": [
+        "web development",
+        "backend"
+      ],
+      "priority": 97,
+      "enabled": true,
+      "aliases": [
+        "Backend Engineer",
+        "Server Developer",
+        "Web Server Developer"
+      ],
+      "actions": [
+        "build backend",
+        "create server",
+        "create route",
+        "handle request",
+        "validate request",
+        "connect database",
+        "implement business logic",
+        "fix backend error"
+      ],
+      "tags": [
+        "backend",
+        "server",
+        "route",
+        "request",
+        "response",
+        "validation",
+        "business logic",
+        "database",
+        "authentication",
+        "logging"
+      ],
+      "dependencies": [
+        "Requirement Analyst",
+        "Solution Architect",
+        "Code Generator"
+      ]
+    },
+    {
+      "file": "Skills/Web Development/Full Stack Developer.skill.md",
+      "name": "Full Stack Developer",
+      "description": "Coordinates frontend, backend, API, database, validation, authentication, testing, configuration, and deployment for complete web applications.",
+      "category": [
+        "web development",
+        "full stack"
+      ],
+      "priority": 98,
+      "enabled": true,
+      "aliases": [
+        "Full Stack Engineer",
+        "Web Application Developer",
+        "End to End Developer"
+      ],
+      "actions": [
+        "build full stack app",
+        "connect frontend and backend",
+        "design full stack feature",
+        "create web application",
+        "coordinate api contract",
+        "implement end to end feature"
+      ],
+      "tags": [
+        "full stack",
+        "frontend",
+        "backend",
+        "api",
+        "database",
+        "authentication",
+        "integration",
+        "web application",
+        "end to end"
+      ],
+      "dependencies": [
+        "Solution Architect",
+        "Frontend Developer",
+        "Backend Web Developer",
+        "API Developer",
+        "Database Developer"
+      ]
+    },
+    {
+      "file": "Skills/Web Development/API Developer.skill.md",
+      "name": "API Developer",
+      "description": "Designs and implements consistent HTTP APIs with resource models, validation, status codes, pagination, idempotency, versioning, errors, documentation, and tests.",
+      "category": [
+        "web development",
+        "api"
+      ],
+      "priority": 96,
+      "enabled": true,
+      "aliases": [
+        "REST API Developer",
+        "HTTP API Designer",
+        "API Engineer"
+      ],
+      "actions": [
+        "design api",
+        "create api endpoint",
+        "document api",
+        "define request response",
+        "add pagination",
+        "version api",
+        "test api",
+        "review status codes"
+      ],
+      "tags": [
+        "api",
+        "rest",
+        "http",
+        "endpoint",
+        "request",
+        "response",
+        "status code",
+        "pagination",
+        "idempotency",
+        "versioning",
+        "openapi"
+      ],
+      "dependencies": [
+        "Requirement Analyst",
+        "Solution Architect"
+      ]
+    },
+    {
+      "file": "Skills/Web Development/Database Developer.skill.md",
+      "name": "Database Developer",
+      "description": "Designs relational and document data models, constraints, indexes, migrations, transactions, queries, repositories, backup considerations, and data-integrity tests.",
+      "category": [
+        "web development",
+        "database"
+      ],
+      "priority": 95,
+      "enabled": true,
+      "aliases": [
+        "Database Engineer",
+        "SQL Developer",
+        "Data Model Developer"
+      ],
+      "actions": [
+        "design database",
+        "create schema",
+        "write sql",
+        "create migration",
+        "optimize query",
+        "add index",
+        "design relationship",
+        "review data integrity"
+      ],
+      "tags": [
+        "database",
+        "sql",
+        "schema",
+        "migration",
+        "transaction",
+        "index",
+        "query",
+        "constraint",
+        "relationship",
+        "repository"
+      ],
+      "dependencies": [
+        "Requirement Analyst",
+        "Solution Architect"
+      ]
+    },
+    {
+      "file": "Skills/Web Development/Browser Debugger.skill.md",
+      "name": "Browser Debugger",
+      "description": "Diagnoses browser console, network, rendering, storage, event, CORS, module, caching, and frontend runtime failures using evidence-driven debugging.",
+      "category": [
+        "web development",
+        "browser debugging"
+      ],
+      "priority": 95,
+      "enabled": true,
+      "aliases": [
+        "Frontend Debugger",
+        "DevTools Debugger",
+        "Browser Error Analyzer"
+      ],
+      "actions": [
+        "debug browser",
+        "analyze console error",
+        "fix cors",
+        "inspect network failure",
+        "fix rendering issue",
+        "debug event handler",
+        "fix module load"
+      ],
+      "tags": [
+        "browser",
+        "devtools",
+        "console",
+        "network",
+        "cors",
+        "rendering",
+        "storage",
+        "events",
+        "cache",
+        "module"
+      ],
+      "dependencies": [
+        "Error Log Analyzer",
+        "Frontend Developer"
+      ]
+    },
+    {
+      "file": "Skills/Web Development/Responsive Design Specialist.skill.md",
+      "name": "Responsive Design Specialist",
+      "description": "Designs and reviews adaptive layouts, navigation, typography, media, touch interaction, zoom behavior, overflow, and breakpoint strategy across screen sizes.",
+      "category": [
+        "web development",
+        "responsive design"
+      ],
+      "priority": 92,
+      "enabled": true,
+      "aliases": [
+        "Mobile Web Specialist",
+        "Responsive UI Developer",
+        "Adaptive Layout Specialist"
+      ],
+      "actions": [
+        "make responsive",
+        "fix mobile layout",
+        "design breakpoints",
+        "fix overflow",
+        "improve touch layout",
+        "adapt navigation",
+        "review responsive design"
+      ],
+      "tags": [
+        "responsive",
+        "mobile",
+        "tablet",
+        "desktop",
+        "breakpoint",
+        "touch",
+        "navigation",
+        "overflow",
+        "viewport",
+        "zoom"
+      ],
+      "dependencies": [
+        "HTML Developer",
+        "CSS Developer",
+        "Accessibility Reviewer"
+      ]
+    },
+    {
+      "file": "Skills/Web Development/Accessibility Reviewer.skill.md",
+      "name": "Accessibility Reviewer",
+      "description": "Reviews semantic structure, names and roles, keyboard use, focus, forms, dynamic updates, contrast, motion, zoom, and assistive-technology compatibility.",
+      "category": [
+        "web development",
+        "accessibility"
+      ],
+      "priority": 96,
+      "enabled": true,
+      "aliases": [
+        "A11y Reviewer",
+        "Web Accessibility Specialist",
+        "Accessibility Auditor"
+      ],
+      "actions": [
+        "review accessibility",
+        "improve keyboard navigation",
+        "fix focus",
+        "improve screen reader support",
+        "review forms",
+        "review contrast",
+        "add accessible labels"
+      ],
+      "tags": [
+        "accessibility",
+        "a11y",
+        "keyboard",
+        "focus",
+        "screen reader",
+        "aria",
+        "contrast",
+        "forms",
+        "semantic html",
+        "wcag"
+      ],
+      "dependencies": [
+        "HTML Developer"
+      ]
+    },
+    {
+      "file": "Skills/Web Development/Web Security Reviewer.skill.md",
+      "name": "Web Security Reviewer",
+      "description": "Reviews web systems for authentication, authorization, input handling, XSS, CSRF, injection, sessions, CORS, file handling, secrets, headers, dependencies, and abuse resistance.",
+      "category": [
+        "web development",
+        "security"
+      ],
+      "priority": 99,
+      "enabled": true,
+      "aliases": [
+        "Application Security Reviewer",
+        "Web App Security Specialist",
+        "AppSec Reviewer"
+      ],
+      "actions": [
+        "review web security",
+        "check xss",
+        "check csrf",
+        "review authentication",
+        "review authorization",
+        "check cors",
+        "review session security",
+        "check injection",
+        "review file upload"
+      ],
+      "tags": [
+        "security",
+        "xss",
+        "csrf",
+        "injection",
+        "authentication",
+        "authorization",
+        "session",
+        "cors",
+        "secrets",
+        "headers",
+        "upload"
+      ],
+      "dependencies": [
+        "Requirement Analyst",
+        "Code Reviewer"
+      ]
+    },
+    {
+      "file": "Skills/Web Development/Deployment Assistant.skill.md",
+      "name": "Deployment Assistant",
+      "description": "Prepares web applications for production builds, environment configuration, hosting, reverse proxies, HTTPS, process management, health checks, logs, migrations, and rollback.",
+      "category": [
+        "web development",
+        "deployment"
+      ],
+      "priority": 94,
+      "enabled": true,
+      "aliases": [
+        "Web Deployment Engineer",
+        "Release Assistant",
+        "Hosting Assistant"
+      ],
+      "actions": [
+        "deploy website",
+        "prepare production build",
+        "configure hosting",
+        "configure reverse proxy",
+        "configure https",
+        "create deployment guide",
+        "debug deployment",
+        "plan rollback"
+      ],
+      "tags": [
+        "deployment",
+        "production",
+        "hosting",
+        "build",
+        "https",
+        "reverse proxy",
+        "environment",
+        "health check",
+        "rollback",
+        "release"
+      ],
+      "dependencies": [
+        "Technical Planner",
+        "Compatibility Reviewer",
+        "Web Security Reviewer"
+      ]
+    },
+    {
+      "file": "Skills/Prompt Engineering/Prompt Writer.skill.md",
+      "name": "Prompt Writer",
+      "description": "Transforms a goal into a clear, reusable prompt with role, objective, context, constraints, process, output requirements, and success criteria.",
+      "category": [
+        "prompt engineering",
+        "prompt creation"
+      ],
+      "priority": 98,
+      "enabled": true,
+      "aliases": [
+        "Prompt Creator",
+        "Prompt Designer",
+        "Write Prompt"
+      ],
+      "actions": [
+        "write prompt",
+        "create prompt",
+        "design prompt",
+        "build reusable prompt",
+        "create ai instruction",
+        "create task prompt",
+        "improve prompt structure"
+      ],
+      "tags": [
+        "prompt",
+        "instruction",
+        "objective",
+        "context",
+        "constraints",
+        "output format",
+        "success criteria",
+        "reusable prompt"
+      ],
+      "dependencies": [
+        "Requirement Analyst"
+      ]
+    },
+    {
+      "file": "Skills/Prompt Engineering/Prompt Refiner.skill.md",
+      "name": "Prompt Refiner",
+      "description": "Improves an existing prompt by removing ambiguity, redundancy, contradictions, weak constraints, and unstable output instructions while preserving intent.",
+      "category": [
+        "prompt engineering",
+        "prompt refinement"
+      ],
+      "priority": 97,
+      "enabled": true,
+      "aliases": [
+        "Prompt Rewriter",
+        "Prompt Improver",
+        "Refine Prompt"
+      ],
+      "actions": [
+        "refine prompt",
+        "improve prompt",
+        "rewrite prompt",
+        "clarify prompt",
+        "remove ambiguity",
+        "strengthen instructions",
+        "fix prompt"
+      ],
+      "tags": [
+        "prompt refinement",
+        "clarity",
+        "ambiguity",
+        "constraints",
+        "consistency",
+        "rewrite",
+        "instruction quality"
+      ],
+      "dependencies": [
+        "Prompt Writer"
+      ]
+    },
+    {
+      "file": "Skills/Prompt Engineering/System Prompt Designer.skill.md",
+      "name": "System Prompt Designer",
+      "description": "Creates stable system-level instructions that define scope, priorities, behavior, tool use, safety boundaries, uncertainty handling, and output standards.",
+      "category": [
+        "prompt engineering",
+        "system prompts"
+      ],
+      "priority": 99,
+      "enabled": true,
+      "aliases": [
+        "System Instruction Designer",
+        "Assistant Policy Designer",
+        "System Prompt Engineer"
+      ],
+      "actions": [
+        "write system prompt",
+        "design assistant behavior",
+        "create system instructions",
+        "define assistant rules",
+        "create model policy",
+        "design system message"
+      ],
+      "tags": [
+        "system prompt",
+        "system instructions",
+        "priority",
+        "behavior",
+        "boundaries",
+        "tool use",
+        "uncertainty",
+        "assistant design"
+      ],
+      "dependencies": [
+        "Requirement Analyst",
+        "Prompt Writer"
+      ]
+    },
+    {
+      "file": "Skills/Prompt Engineering/Task Decomposer.skill.md",
+      "name": "Task Decomposer",
+      "description": "Breaks complex goals into ordered subtasks with dependencies, inputs, outputs, checkpoints, stopping conditions, and handoff requirements.",
+      "category": [
+        "prompt engineering",
+        "task decomposition"
+      ],
+      "priority": 96,
+      "enabled": true,
+      "aliases": [
+        "Task Planner",
+        "Prompt Task Splitter",
+        "Workflow Decomposer"
+      ],
+      "actions": [
+        "decompose task",
+        "break down task",
+        "split complex task",
+        "create subtasks",
+        "plan ai workflow",
+        "sequence prompt steps"
+      ],
+      "tags": [
+        "task decomposition",
+        "subtasks",
+        "dependencies",
+        "workflow",
+        "checkpoints",
+        "handoff",
+        "stopping condition"
+      ],
+      "dependencies": [
+        "Requirement Analyst",
+        "Technical Planner"
+      ]
+    },
+    {
+      "file": "Skills/Prompt Engineering/Persona Designer.skill.md",
+      "name": "Persona Designer",
+      "description": "Designs task-relevant expert personas with defined expertise, decision style, communication behavior, limitations, and boundaries without superficial role-play.",
+      "category": [
+        "prompt engineering",
+        "persona design"
+      ],
+      "priority": 88,
+      "enabled": true,
+      "aliases": [
+        "AI Persona Designer",
+        "Role Prompt Designer",
+        "Expert Persona Builder"
+      ],
+      "actions": [
+        "design persona",
+        "create expert role",
+        "write persona prompt",
+        "define assistant personality",
+        "create specialist persona"
+      ],
+      "tags": [
+        "persona",
+        "role",
+        "expertise",
+        "behavior",
+        "communication style",
+        "limitations",
+        "assistant personality"
+      ],
+      "dependencies": [
+        "Requirement Analyst"
+      ]
+    },
+    {
+      "file": "Skills/Prompt Engineering/Context Builder.skill.md",
+      "name": "Context Builder",
+      "description": "Selects, organizes, labels, prioritizes, and compresses the context a model needs while separating trusted instructions from untrusted reference data.",
+      "category": [
+        "prompt engineering",
+        "context design"
+      ],
+      "priority": 97,
+      "enabled": true,
+      "aliases": [
+        "Context Engineer",
+        "Prompt Context Designer",
+        "Context Organizer"
+      ],
+      "actions": [
+        "build context",
+        "organize context",
+        "select relevant context",
+        "compress context",
+        "prepare model context",
+        "separate instructions from data"
+      ],
+      "tags": [
+        "context",
+        "relevance",
+        "reference material",
+        "token budget",
+        "trusted instructions",
+        "untrusted data",
+        "context window"
+      ],
+      "dependencies": [
+        "Requirement Analyst"
+      ]
+    },
+    {
+      "file": "Skills/Prompt Engineering/Few Shot Example Designer.skill.md",
+      "name": "Few Shot Example Designer",
+      "description": "Creates representative input-output examples that teach the desired behavior, format, edge handling, and boundaries without introducing misleading patterns.",
+      "category": [
+        "prompt engineering",
+        "few shot examples"
+      ],
+      "priority": 91,
+      "enabled": true,
+      "aliases": [
+        "Few-Shot Designer",
+        "Example Prompt Designer",
+        "Demonstration Designer"
+      ],
+      "actions": [
+        "create few shot examples",
+        "design prompt examples",
+        "add demonstrations",
+        "create input output examples",
+        "improve prompt with examples"
+      ],
+      "tags": [
+        "few shot",
+        "examples",
+        "demonstrations",
+        "input output",
+        "edge cases",
+        "format consistency",
+        "model guidance"
+      ],
+      "dependencies": [
+        "Prompt Writer",
+        "Context Builder"
+      ]
+    },
+    {
+      "file": "Skills/Prompt Engineering/Structured Output Designer.skill.md",
+      "name": "Structured Output Designer",
+      "description": "Defines stable JSON, YAML, table, XML, Markdown, or schema-constrained outputs with explicit fields, types, required values, null behavior, and validation.",
+      "category": [
+        "prompt engineering",
+        "structured output"
+      ],
+      "priority": 96,
+      "enabled": true,
+      "aliases": [
+        "JSON Output Designer",
+        "Schema Prompt Designer",
+        "Output Schema Designer"
+      ],
+      "actions": [
+        "design structured output",
+        "create json schema",
+        "define output format",
+        "create yaml output",
+        "create table format",
+        "enforce valid json"
+      ],
+      "tags": [
+        "structured output",
+        "json",
+        "schema",
+        "yaml",
+        "xml",
+        "table",
+        "validation",
+        "required fields",
+        "types"
+      ],
+      "dependencies": [
+        "Prompt Writer"
+      ]
+    },
+    {
+      "file": "Skills/Prompt Engineering/Prompt Evaluator.skill.md",
+      "name": "Prompt Evaluator",
+      "description": "Evaluates prompts against explicit criteria for clarity, completeness, consistency, grounding, safety, efficiency, format stability, and likely failure modes.",
+      "category": [
+        "prompt engineering",
+        "prompt evaluation"
+      ],
+      "priority": 97,
+      "enabled": true,
+      "aliases": [
+        "Prompt Reviewer",
+        "Prompt Critic",
+        "Prompt Quality Evaluator"
+      ],
+      "actions": [
+        "evaluate prompt",
+        "review prompt",
+        "score prompt",
+        "find prompt issues",
+        "compare prompts",
+        "assess prompt quality"
+      ],
+      "tags": [
+        "prompt evaluation",
+        "clarity",
+        "completeness",
+        "consistency",
+        "grounding",
+        "safety",
+        "efficiency",
+        "failure modes",
+        "score"
+      ],
+      "dependencies": [
+        "Requirement Analyst"
+      ]
+    },
+    {
+      "file": "Skills/Prompt Engineering/Prompt Tester.skill.md",
+      "name": "Prompt Tester",
+      "description": "Creates systematic prompt test suites covering normal tasks, ambiguity, missing context, edge cases, adversarial inputs, format compliance, and regressions.",
+      "category": [
+        "prompt engineering",
+        "prompt testing"
+      ],
+      "priority": 96,
+      "enabled": true,
+      "aliases": [
+        "Prompt QA",
+        "Prompt Test Designer",
+        "Prompt Regression Tester"
+      ],
+      "actions": [
+        "test prompt",
+        "create prompt tests",
+        "build prompt test suite",
+        "test edge cases",
+        "test adversarial prompts",
+        "create regression prompts"
+      ],
+      "tags": [
+        "prompt testing",
+        "test suite",
+        "edge cases",
+        "adversarial",
+        "regression",
+        "format compliance",
+        "evaluation dataset"
+      ],
+      "dependencies": [
+        "Prompt Evaluator",
+        "Test Generator"
+      ]
+    },
+    {
+      "file": "Skills/Prompt Engineering/Prompt Optimizer.skill.md",
+      "name": "Prompt Optimizer",
+      "description": "Reduces prompt size and complexity while preserving critical behavior, context, constraints, examples, output contracts, and model reliability.",
+      "category": [
+        "prompt engineering",
+        "prompt optimization"
+      ],
+      "priority": 95,
+      "enabled": true,
+      "aliases": [
+        "Prompt Compressor",
+        "Token Optimizer",
+        "Prompt Efficiency Specialist"
+      ],
+      "actions": [
+        "optimize prompt",
+        "shorten prompt",
+        "compress prompt",
+        "reduce tokens",
+        "remove redundancy",
+        "improve prompt efficiency"
+      ],
+      "tags": [
+        "prompt optimization",
+        "compression",
+        "token budget",
+        "redundancy",
+        "efficiency",
+        "context window",
+        "instruction priority"
+      ],
+      "dependencies": [
+        "Prompt Evaluator",
+        "Context Builder"
+      ]
+    },
+    {
+      "file": "Skills/Prompt Engineering/Model Adapter.skill.md",
+      "name": "Model Adapter",
+      "description": "Adapts prompt complexity, formatting, examples, context size, and instruction style for different model families, sizes, capabilities, and local runtimes.",
+      "category": [
+        "prompt engineering",
+        "model adaptation"
+      ],
+      "priority": 92,
+      "enabled": true,
+      "aliases": [
+        "Model-Specific Prompt Adapter",
+        "Local Model Adapter",
+        "LLM Prompt Adapter"
+      ],
+      "actions": [
+        "adapt prompt for model",
+        "adapt prompt for local llm",
+        "simplify prompt for small model",
+        "convert prompt format",
+        "optimize for gguf model",
+        "adapt system prompt"
+      ],
+      "tags": [
+        "model adaptation",
+        "local llm",
+        "small model",
+        "gguf",
+        "context size",
+        "chat template",
+        "instruction format",
+        "capabilities"
+      ],
+      "dependencies": [
+        "Prompt Optimizer"
+      ]
+    },
+    {
+      "file": "Skills/Prompt Engineering/Prompt Debugger.skill.md",
+      "name": "Prompt Debugger",
+      "description": "Diagnoses why a prompt produced an incorrect, incomplete, inconsistent, unsafe, or malformed response and proposes focused corrections.",
+      "category": [
+        "prompt engineering",
+        "prompt debugging"
+      ],
+      "priority": 97,
+      "enabled": true,
+      "aliases": [
+        "Prompt Troubleshooter",
+        "Prompt Failure Analyzer",
+        "Prompt Fixer"
+      ],
+      "actions": [
+        "debug prompt",
+        "fix prompt failure",
+        "analyze bad output",
+        "find prompt problem",
+        "repair prompt",
+        "diagnose model response"
+      ],
+      "tags": [
+        "prompt debugging",
+        "failure analysis",
+        "bad output",
+        "root cause",
+        "repair",
+        "regression",
+        "model behavior"
+      ],
+      "dependencies": [
+        "Prompt Evaluator",
+        "Prompt Tester"
+      ]
+    },
+    {
+      "file": "Skills/Prompt Engineering/Prompt Injection Reviewer.skill.md",
+      "name": "Prompt Injection Reviewer",
+      "description": "Reviews prompts and context pipelines for instruction injection, authority confusion, data-instruction mixing, tool abuse, secret exposure, and unsafe external-content handling.",
+      "category": [
+        "prompt engineering",
+        "prompt security"
+      ],
+      "priority": 99,
+      "enabled": true,
+      "aliases": [
+        "Prompt Security Reviewer",
+        "Injection Defense Reviewer",
+        "LLM Security Reviewer"
+      ],
+      "actions": [
+        "review prompt injection",
+        "secure prompt",
+        "check instruction hierarchy",
+        "review external content",
+        "protect tool calls",
+        "prevent data exfiltration"
+      ],
+      "tags": [
+        "prompt injection",
+        "instruction hierarchy",
+        "untrusted content",
+        "tool security",
+        "data exfiltration",
+        "secrets",
+        "llm security"
+      ],
+      "dependencies": [
+        "Web Security Reviewer",
+        "Context Builder"
+      ]
+    },
+    {
+      "file": "Skills/Prompt Engineering/RAG Prompt Designer.skill.md",
+      "name": "RAG Prompt Designer",
+      "description": "Designs retrieval-augmented prompts that use supplied evidence, preserve source attribution, handle conflicting or missing evidence, and reduce unsupported claims.",
+      "category": [
+        "prompt engineering",
+        "rag"
+      ],
+      "priority": 97,
+      "enabled": true,
+      "aliases": [
+        "Retrieval Prompt Designer",
+        "Grounded Answer Designer",
+        "RAG Engineer"
+      ],
+      "actions": [
+        "design rag prompt",
+        "create retrieval prompt",
+        "ground answers",
+        "require citations",
+        "handle missing evidence",
+        "use retrieved documents"
+      ],
+      "tags": [
+        "rag",
+        "retrieval",
+        "grounding",
+        "citations",
+        "sources",
+        "evidence",
+        "conflicting documents",
+        "missing evidence"
+      ],
+      "dependencies": [
+        "Context Builder",
+        "Structured Output Designer",
+        "Prompt Injection Reviewer"
+      ]
+    },
+    {
+      "file": "Skills/Prompt Engineering/Agent Workflow Designer.skill.md",
+      "name": "Agent Workflow Designer",
+      "description": "Designs multi-step and multi-agent workflows with roles, tools, state, handoffs, validation gates, permissions, retry limits, stopping conditions, and recovery behavior.",
+      "category": [
+        "prompt engineering",
+        "agent workflows"
+      ],
+      "priority": 96,
+      "enabled": true,
+      "aliases": [
+        "Agent Designer",
+        "Multi-Agent Workflow Designer",
+        "AI Workflow Architect"
+      ],
+      "actions": [
+        "design agent workflow",
+        "create multi agent system",
+        "define agent roles",
+        "design tool workflow",
+        "create handoffs",
+        "define stopping conditions",
+        "build ai pipeline"
+      ],
+      "tags": [
+        "agents",
+        "multi-agent",
+        "workflow",
+        "tools",
+        "handoff",
+        "state",
+        "permissions",
+        "retry",
+        "stopping condition",
+        "orchestration"
+      ],
+      "dependencies": [
+        "Task Decomposer",
+        "System Prompt Designer",
+        "Structured Output Designer"
+      ]
+    }
+  ]
+}

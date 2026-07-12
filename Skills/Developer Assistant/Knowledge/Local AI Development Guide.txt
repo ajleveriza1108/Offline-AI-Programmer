@@ -1,0 +1,9 @@
+LOCAL AI DEVELOPMENT GUIDE
+
+- Confirm model format, runtime, chat template, context size, quantization, and hardware requirements.
+- Keep the application functional without internet access when offline operation is promised.
+- Keep model files outside source control.
+- Test the actual model and quantization.
+- Use shorter, staged prompts for smaller models.
+- Document RAM, VRAM, CPU, NPU, storage, and platform limitations honestly.
+- Never assume a model name proves tool use, structured output reliability, or coding quality.

@@ -1,0 +1,54 @@
+[
+  {
+    "prompt": "Create a semantic accessible HTML page.",
+    "expected": "HTML Developer"
+  },
+  {
+    "prompt": "Write responsive CSS using grid and flexbox.",
+    "expected": "CSS Developer"
+  },
+  {
+    "prompt": "Build the client interface and connect the API.",
+    "expected": "Frontend Developer"
+  },
+  {
+    "prompt": "Create a React component with correct hooks.",
+    "expected": "React Developer"
+  },
+  {
+    "prompt": "Build a validated backend route.",
+    "expected": "Backend Web Developer"
+  },
+  {
+    "prompt": "Build an end-to-end frontend, API, and database feature.",
+    "expected": "Full Stack Developer"
+  },
+  {
+    "prompt": "Design a REST API with pagination and error responses.",
+    "expected": "API Developer"
+  },
+  {
+    "prompt": "Create a schema, migration, indexes, and transactions.",
+    "expected": "Database Developer"
+  },
+  {
+    "prompt": "Analyze this browser console and network failure.",
+    "expected": "Browser Debugger"
+  },
+  {
+    "prompt": "Fix this mobile layout and horizontal overflow.",
+    "expected": "Responsive Design Specialist"
+  },
+  {
+    "prompt": "Review keyboard navigation, focus, labels, and contrast.",
+    "expected": "Accessibility Reviewer"
+  },
+  {
+    "prompt": "Review this web application for XSS, CSRF, and authorization.",
+    "expected": "Web Security Reviewer"
+  },
+  {
+    "prompt": "Prepare a production build and rollback plan.",
+    "expected": "Deployment Assistant"
+  }
+]

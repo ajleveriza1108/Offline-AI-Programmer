@@ -1,0 +1,16 @@
+# Shared Development Principles
+
+1. Preserve the user's exact current request.
+2. Distinguish facts, assumptions, proposals, and executed results.
+3. Prefer the smallest coherent change that satisfies the requirements.
+4. Do not invent unseen files, code, logs, versions, or repository state.
+5. Keep secrets and personal data out of source code, logs, screenshots, and examples.
+6. Validate input at trust boundaries.
+7. Use secure defaults and explicit failure handling.
+8. Keep files and components focused on one responsibility.
+9. Preserve unrelated working behavior.
+10. Consider Windows, Linux, and macOS differences where relevant.
+11. Label PowerShell, Command Prompt, and Bash commands accurately.
+12. Never claim a build, test, deployment, or command succeeded unless it actually ran.
+13. Provide complete replacement files when requested; label partial snippets clearly.
+14. Include verification and rollback guidance for risky changes.

@@ -1,0 +1,16 @@
+WEB DEVELOPMENT PRINCIPLES
+
+- Define user behavior before choosing components.
+- Use semantic HTML and native controls.
+- Preserve keyboard access and visible focus.
+- Treat every external value as untrusted.
+- Validate on the server even when the client validates.
+- Keep browser secrets impossible by design.
+- Define loading, empty, error, and retry states.
+- Keep frontend and backend contracts explicit.
+- Keep authorization on the server.
+- Parameterize database queries.
+- Prevent unsafe HTML, shell, template, and path construction.
+- Design responsive layouts around content failure, not device names.
+- Use production-ready servers, secure configuration, health checks, and rollback.
+- Never claim cross-browser, accessibility, security, or deployment validation without evidence.

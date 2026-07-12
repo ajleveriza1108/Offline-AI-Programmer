@@ -1,0 +1,66 @@
+[
+  {
+    "prompt": "Create a reusable prompt for reviewing Python code.",
+    "expected_primary": "Prompt Writer"
+  },
+  {
+    "prompt": "Improve this prompt without changing its purpose.",
+    "expected_primary": "Prompt Refiner"
+  },
+  {
+    "prompt": "Design a system prompt for a local programming assistant.",
+    "expected_primary": "System Prompt Designer"
+  },
+  {
+    "prompt": "Break this complex research task into verified stages.",
+    "expected_primary": "Task Decomposer"
+  },
+  {
+    "prompt": "Create a focused security-engineer persona.",
+    "expected_primary": "Persona Designer"
+  },
+  {
+    "prompt": "Organize these documents into model-ready context.",
+    "expected_primary": "Context Builder"
+  },
+  {
+    "prompt": "Create three few-shot examples for this classifier.",
+    "expected_primary": "Few Shot Example Designer"
+  },
+  {
+    "prompt": "Define a strict JSON output schema.",
+    "expected_primary": "Structured Output Designer"
+  },
+  {
+    "prompt": "Evaluate and score this prompt.",
+    "expected_primary": "Prompt Evaluator"
+  },
+  {
+    "prompt": "Create edge, adversarial, and regression tests for this prompt.",
+    "expected_primary": "Prompt Tester"
+  },
+  {
+    "prompt": "Shorten this prompt while preserving behavior.",
+    "expected_primary": "Prompt Optimizer"
+  },
+  {
+    "prompt": "Adapt this prompt for a small local GGUF model.",
+    "expected_primary": "Model Adapter"
+  },
+  {
+    "prompt": "Diagnose why this prompt returned malformed output.",
+    "expected_primary": "Prompt Debugger"
+  },
+  {
+    "prompt": "Review this RAG pipeline for prompt injection.",
+    "expected_primary": "Prompt Injection Reviewer"
+  },
+  {
+    "prompt": "Design a grounded prompt that cites retrieved sources.",
+    "expected_primary": "RAG Prompt Designer"
+  },
+  {
+    "prompt": "Design a bounded multi-agent workflow with tool permissions.",
+    "expected_primary": "Agent Workflow Designer"
+  }
+]

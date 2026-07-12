@@ -1,0 +1,38 @@
+[
+  {
+    "prompt": "Analyze the requirements and write acceptance criteria for this feature.",
+    "expected": "Requirement Analyst"
+  },
+  {
+    "prompt": "Create a technical implementation plan with milestones and validation.",
+    "expected": "Technical Planner"
+  },
+  {
+    "prompt": "Design the software architecture and component interfaces.",
+    "expected": "Solution Architect"
+  },
+  {
+    "prompt": "Tell me which files to create, modify, and delete.",
+    "expected": "File Structure Planner"
+  },
+  {
+    "prompt": "Review the required pip and npm dependencies and versions.",
+    "expected": "Dependency Analyst"
+  },
+  {
+    "prompt": "Make these commands work on Windows, Linux, and macOS.",
+    "expected": "Compatibility Reviewer"
+  },
+  {
+    "prompt": "Create an accurate README and installation guide.",
+    "expected": "Documentation Generator"
+  },
+  {
+    "prompt": "Perform a final quality review for correctness and completeness.",
+    "expected": "Quality Reviewer"
+  },
+  {
+    "prompt": "Apply only the requested revision and preserve all working behavior.",
+    "expected": "Revision Manager"
+  }
+]

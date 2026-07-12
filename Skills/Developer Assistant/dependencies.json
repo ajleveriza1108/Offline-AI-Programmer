@@ -1,0 +1,173 @@
+{
+  "Technical Planner": [
+    "Requirement Analyst"
+  ],
+  "Solution Architect": [
+    "Requirement Analyst",
+    "Technical Planner"
+  ],
+  "File Structure Planner": [
+    "Requirement Analyst"
+  ],
+  "Dependency Analyst": [
+    "Requirement Analyst"
+  ],
+  "Compatibility Reviewer": [
+    "Requirement Analyst"
+  ],
+  "Documentation Generator": [
+    "Requirement Analyst"
+  ],
+  "Revision Manager": [
+    "Quality Reviewer"
+  ],
+  "Code Generator": [
+    "Requirement Analyst",
+    "Technical Planner"
+  ],
+  "Debugger": [
+    "Error Log Analyzer",
+    "Requirement Analyst"
+  ],
+  "Code Reviewer": [
+    "Requirement Analyst"
+  ],
+  "Code Refactorer": [
+    "Code Reviewer",
+    "Revision Manager"
+  ],
+  "Test Generator": [
+    "Requirement Analyst"
+  ],
+  "Python Developer": [
+    "Code Generator"
+  ],
+  "JavaScript Developer": [
+    "Code Generator"
+  ],
+  "PowerShell Developer": [
+    "Code Generator",
+    "Compatibility Reviewer"
+  ],
+  "Git and GitHub Assistant": [
+    "Compatibility Reviewer"
+  ],
+  "HTML Developer": [
+    "Requirement Analyst",
+    "Code Generator"
+  ],
+  "CSS Developer": [
+    "HTML Developer",
+    "Compatibility Reviewer"
+  ],
+  "Frontend Developer": [
+    "Requirement Analyst",
+    "HTML Developer",
+    "CSS Developer",
+    "JavaScript Developer"
+  ],
+  "React Developer": [
+    "Frontend Developer",
+    "JavaScript Developer"
+  ],
+  "Backend Web Developer": [
+    "Requirement Analyst",
+    "Solution Architect",
+    "Code Generator"
+  ],
+  "Full Stack Developer": [
+    "Solution Architect",
+    "Frontend Developer",
+    "Backend Web Developer",
+    "API Developer",
+    "Database Developer"
+  ],
+  "API Developer": [
+    "Requirement Analyst",
+    "Solution Architect"
+  ],
+  "Database Developer": [
+    "Requirement Analyst",
+    "Solution Architect"
+  ],
+  "Browser Debugger": [
+    "Error Log Analyzer",
+    "Frontend Developer"
+  ],
+  "Responsive Design Specialist": [
+    "HTML Developer",
+    "CSS Developer",
+    "Accessibility Reviewer"
+  ],
+  "Accessibility Reviewer": [
+    "HTML Developer"
+  ],
+  "Web Security Reviewer": [
+    "Requirement Analyst",
+    "Code Reviewer"
+  ],
+  "Deployment Assistant": [
+    "Technical Planner",
+    "Compatibility Reviewer",
+    "Web Security Reviewer"
+  ],
+  "Prompt Writer": [
+    "Requirement Analyst"
+  ],
+  "Prompt Refiner": [
+    "Prompt Writer"
+  ],
+  "System Prompt Designer": [
+    "Requirement Analyst",
+    "Prompt Writer"
+  ],
+  "Task Decomposer": [
+    "Requirement Analyst",
+    "Technical Planner"
+  ],
+  "Persona Designer": [
+    "Requirement Analyst"
+  ],
+  "Context Builder": [
+    "Requirement Analyst"
+  ],
+  "Few Shot Example Designer": [
+    "Prompt Writer",
+    "Context Builder"
+  ],
+  "Structured Output Designer": [
+    "Prompt Writer"
+  ],
+  "Prompt Evaluator": [
+    "Requirement Analyst"
+  ],
+  "Prompt Tester": [
+    "Prompt Evaluator",
+    "Test Generator"
+  ],
+  "Prompt Optimizer": [
+    "Prompt Evaluator",
+    "Context Builder"
+  ],
+  "Model Adapter": [
+    "Prompt Optimizer"
+  ],
+  "Prompt Debugger": [
+    "Prompt Evaluator",
+    "Prompt Tester"
+  ],
+  "Prompt Injection Reviewer": [
+    "Web Security Reviewer",
+    "Context Builder"
+  ],
+  "RAG Prompt Designer": [
+    "Context Builder",
+    "Structured Output Designer",
+    "Prompt Injection Reviewer"
+  ],
+  "Agent Workflow Designer": [
+    "Task Decomposer",
+    "System Prompt Designer",
+    "Structured Output Designer"
+  ]
+}

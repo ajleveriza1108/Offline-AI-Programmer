@@ -1,0 +1,70 @@
+{
+  "id": "developer_assistant",
+  "name": "Developer Assistant",
+  "display_name": "Offline AI Programmer — Developer Assistant",
+  "description": "Complete Offline AI Programmer developer module with 49 skills, 9 personas, 10 workflows, focused routing, prompt assembly, and Phase 8 regression and integration validation.",
+  "version": "0.8.0",
+  "enabled": true,
+  "autoload": true,
+  "priority": 100,
+  "runtime": {
+    "enabled": true
+  },
+  "directories": {
+    "skills": "Skills",
+    "personas": "Personas",
+    "knowledge": "Knowledge",
+    "templates": "Templates",
+    "workflows": "Workflows",
+    "quality_rules": "Quality Rules",
+    "output_formats": "Output Formats",
+    "examples": "Examples",
+    "tests": "Test"
+  },
+  "planned_domains": [
+    "programming",
+    "web development",
+    "prompt engineering"
+  ],
+  "active_domains": [
+    "shared development",
+    "programming",
+    "web development",
+    "prompt engineering"
+  ],
+  "required_files": [
+    "dependencies.json",
+    "skills.json",
+    "README.md",
+    "Skills",
+    "Personas",
+    "Knowledge",
+    "Templates",
+    "Workflows",
+    "Quality Rules",
+    "Output Formats",
+    "Examples",
+    "Test"
+  ],
+  "phase": 8,
+  "status": "complete-regression-ready",
+  "resource_registries": {
+    "personas": "personas.json",
+    "workflows": "workflows.json",
+    "catalog": "resource_catalog.json"
+  },
+  "routing": {
+    "config": "routing_config.json",
+    "personas": "personas.json",
+    "workflows": "workflows.json",
+    "max_intents": 6,
+    "max_direct_skills": 4,
+    "max_active_skills_with_dependencies": 6
+  },
+  "validation": {
+    "entrypoint": "Test/validate_phase8.py",
+    "test_manifest": "Test/phase8_test_manifest.json",
+    "routing_cases": "Test/phase8_regression_cases.json",
+    "prompt_preservation_cases": "Test/phase8_prompt_preservation_cases.json"
+  }
+}

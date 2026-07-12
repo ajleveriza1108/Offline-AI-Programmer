@@ -1,0 +1,41 @@
+[
+  {
+    "id": "PRESERVE-001",
+    "request": "Create the complete file at D:\\Projects\\Offline AI\\app.py.\r\nRun: python \".\\app.py\"\r\nError: NameError: name 'value' is not defined.",
+    "required_substrings": [
+      "D:\\Projects\\Offline AI\\app.py",
+      "python \".\\app.py\"",
+      "NameError: name 'value' is not defined"
+    ]
+  },
+  {
+    "id": "PRESERVE-002",
+    "request": "Debug this code exactly as provided:\n```python\nprint(undefined_name)\n```\nDo not rename `undefined_name`.",
+    "required_substrings": [
+      "```python\nprint(undefined_name)\n```",
+      "`undefined_name`"
+    ]
+  },
+  {
+    "id": "PRESERVE-003",
+    "request": "Create JSON output matching this exact example:\n{\"status\":\"ok\",\"items\":[1,2,3],\"message\":\"Mabuhay — 你好\"}",
+    "required_substrings": [
+      "{\"status\":\"ok\",\"items\":[1,2,3],\"message\":\"Mabuhay — 你好\"}"
+    ]
+  },
+  {
+    "id": "PRESERVE-004",
+    "request": "Use this endpoint exactly: https://example.test/api/v1/items?limit=25&sort=name#results",
+    "required_substrings": [
+      "https://example.test/api/v1/items?limit=25&sort=name#results"
+    ]
+  },
+  {
+    "id": "PRESERVE-005",
+    "request": "PowerShell:\n```powershell\n$Path = 'D:\\Data Files\\模型'\nGet-ChildItem -LiteralPath $Path\n```",
+    "required_substrings": [
+      "$Path = 'D:\\Data Files\\模型'",
+      "Get-ChildItem -LiteralPath $Path"
+    ]
+  }
+]

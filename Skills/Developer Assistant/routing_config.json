@@ -1,0 +1,262 @@
+{
+  "schema_version": "1.0",
+  "module": "developer_assistant",
+  "version": "0.8.0",
+  "max_intents": 6,
+  "intent_phrases": {
+    "requirements_analysis": [
+      "analyze the requirements",
+      "define acceptance criteria"
+    ],
+    "technical_planning": [
+      "plan the implementation",
+      "implementation stages"
+    ],
+    "architecture": [
+      "design the system",
+      "component architecture"
+    ],
+    "file_structure": [
+      "which files need to change",
+      "files that need to be updated"
+    ],
+    "dependency_management": [
+      "package conflict",
+      "dependency conflict"
+    ],
+    "compatibility": [
+      "works on windows mac and linux",
+      "portable across platforms"
+    ],
+    "documentation": [
+      "generate the documentation",
+      "update the readme"
+    ],
+    "quality_review": [
+      "check everything",
+      "final quality check"
+    ],
+    "revision": [
+      "preserve everything else",
+      "only change this"
+    ],
+    "code_generation": [
+      "generate the files",
+      "complete rewritten code",
+      "write the implementation"
+    ],
+    "code_explanation": [
+      "teach me this code",
+      "what does this code do"
+    ],
+    "error_analysis": [
+      "analyze this output",
+      "read this error"
+    ],
+    "debugging": [
+      "what is wrong",
+      "find the bug"
+    ],
+    "code_review": [
+      "audit this code",
+      "check this implementation"
+    ],
+    "refactoring": [
+      "clean up this code",
+      "restructure the project"
+    ],
+    "testing": [
+      "create regression coverage",
+      "write test cases"
+    ],
+    "python": [
+      "python script",
+      "python application"
+    ],
+    "javascript": [
+      "node script",
+      "browser javascript"
+    ],
+    "powershell": [
+      "windows powershell script",
+      "power shell script"
+    ],
+    "git": [
+      "push to github",
+      "git commit and push"
+    ],
+    "html": [
+      "semantic html",
+      "html page"
+    ],
+    "css": [
+      "stylesheet",
+      "responsive css"
+    ],
+    "react": [
+      "react component",
+      "vite react"
+    ],
+    "frontend": [
+      "client interface",
+      "browser interface"
+    ],
+    "backend": [
+      "server endpoint",
+      "server side"
+    ],
+    "full_stack": [
+      "complete web application",
+      "end to end web feature"
+    ],
+    "api": [
+      "rest endpoint",
+      "api contract"
+    ],
+    "database": [
+      "database migration",
+      "data model"
+    ],
+    "browser_debugging": [
+      "browser error",
+      "frontend console error"
+    ],
+    "responsive_design": [
+      "mobile responsive",
+      "responsive layout"
+    ],
+    "accessibility": [
+      "accessible website",
+      "keyboard and screen reader"
+    ],
+    "web_security": [
+      "application security review",
+      "secure the web app"
+    ],
+    "deployment": [
+      "production deployment",
+      "deploy the app"
+    ],
+    "prompt_creation": [
+      "create an ai prompt",
+      "write a reusable ai prompt"
+    ],
+    "prompt_refinement": [
+      "make this prompt clearer",
+      "rewrite this ai instruction"
+    ],
+    "system_prompt": [
+      "assistant system message",
+      "top level model instructions"
+    ],
+    "task_decomposition": [
+      "split into ai tasks",
+      "break into verified stages"
+    ],
+    "persona_design": [
+      "create an ai persona",
+      "design an expert role"
+    ],
+    "context_building": [
+      "prepare the model context",
+      "organize reference context"
+    ],
+    "few_shot": [
+      "few shot examples",
+      "demonstration examples"
+    ],
+    "structured_output": [
+      "json only response",
+      "schema constrained output"
+    ],
+    "prompt_evaluation": [
+      "grade this prompt",
+      "assess this prompt"
+    ],
+    "prompt_testing": [
+      "test cases for this prompt",
+      "prompt regression suite"
+    ],
+    "prompt_optimization": [
+      "make this prompt shorter",
+      "reduce prompt tokens"
+    ],
+    "model_adaptation": [
+      "adapt for a local model",
+      "adapt for a small model"
+    ],
+    "prompt_debugging": [
+      "fix this failing prompt",
+      "why is the prompt ignored"
+    ],
+    "prompt_injection": [
+      "secure against prompt injection",
+      "untrusted retrieved instructions"
+    ],
+    "rag": [
+      "retrieval grounded prompt",
+      "answer from retrieved evidence"
+    ],
+    "agent_workflow": [
+      "agent pipeline",
+      "orchestrate multiple agents"
+    ],
+    "release": [
+      "prepare github release",
+      "release checklist"
+    ]
+  },
+  "domain_map": {
+    "requirements_analysis": "shared development",
+    "technical_planning": "shared development",
+    "architecture": "shared development",
+    "file_structure": "shared development",
+    "dependency_management": "shared development",
+    "compatibility": "shared development",
+    "documentation": "shared development",
+    "quality_review": "shared development",
+    "revision": "shared development",
+    "release": "shared development",
+    "code_generation": "programming",
+    "code_explanation": "programming",
+    "error_analysis": "programming",
+    "debugging": "programming",
+    "code_review": "programming",
+    "refactoring": "programming",
+    "testing": "programming",
+    "python": "programming",
+    "javascript": "programming",
+    "powershell": "programming",
+    "git": "programming",
+    "html": "web development",
+    "css": "web development",
+    "react": "web development",
+    "frontend": "web development",
+    "backend": "web development",
+    "full_stack": "web development",
+    "api": "web development",
+    "database": "web development",
+    "browser_debugging": "web development",
+    "responsive_design": "web development",
+    "accessibility": "web development",
+    "web_security": "web development",
+    "deployment": "web development",
+    "prompt_creation": "prompt engineering",
+    "prompt_refinement": "prompt engineering",
+    "system_prompt": "prompt engineering",
+    "task_decomposition": "prompt engineering",
+    "persona_design": "prompt engineering",
+    "context_building": "prompt engineering",
+    "few_shot": "prompt engineering",
+    "structured_output": "prompt engineering",
+    "prompt_evaluation": "prompt engineering",
+    "prompt_testing": "prompt engineering",
+    "prompt_optimization": "prompt engineering",
+    "model_adaptation": "prompt engineering",
+    "prompt_debugging": "prompt engineering",
+    "prompt_injection": "prompt engineering",
+    "rag": "prompt engineering",
+    "agent_workflow": "prompt engineering"
+  },
+  "phase": 8
+}

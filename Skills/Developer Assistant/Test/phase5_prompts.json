@@ -1,0 +1,66 @@
+[
+  {
+    "prompt": "Write a reusable prompt for this task.",
+    "expected": "Prompt Writer"
+  },
+  {
+    "prompt": "Refine this prompt and remove ambiguity.",
+    "expected": "Prompt Refiner"
+  },
+  {
+    "prompt": "Create a stable system prompt.",
+    "expected": "System Prompt Designer"
+  },
+  {
+    "prompt": "Decompose this complex task into stages.",
+    "expected": "Task Decomposer"
+  },
+  {
+    "prompt": "Design an expert persona for this role.",
+    "expected": "Persona Designer"
+  },
+  {
+    "prompt": "Select and organize the required context.",
+    "expected": "Context Builder"
+  },
+  {
+    "prompt": "Create few-shot input-output examples.",
+    "expected": "Few Shot Example Designer"
+  },
+  {
+    "prompt": "Design a strict JSON output schema.",
+    "expected": "Structured Output Designer"
+  },
+  {
+    "prompt": "Evaluate and score this prompt.",
+    "expected": "Prompt Evaluator"
+  },
+  {
+    "prompt": "Create a prompt test suite.",
+    "expected": "Prompt Tester"
+  },
+  {
+    "prompt": "Reduce this prompt's token size.",
+    "expected": "Prompt Optimizer"
+  },
+  {
+    "prompt": "Adapt this prompt for a small local model.",
+    "expected": "Model Adapter"
+  },
+  {
+    "prompt": "Debug why this prompt failed.",
+    "expected": "Prompt Debugger"
+  },
+  {
+    "prompt": "Review this context pipeline for prompt injection.",
+    "expected": "Prompt Injection Reviewer"
+  },
+  {
+    "prompt": "Design a grounded RAG prompt with citations.",
+    "expected": "RAG Prompt Designer"
+  },
+  {
+    "prompt": "Design a multi-agent workflow with stopping conditions.",
+    "expected": "Agent Workflow Designer"
+  }
+]

@@ -1,0 +1,42 @@
+[
+  {
+    "request": "Create a new offline programming assistant from an empty repository.",
+    "workflow": "Build New Project"
+  },
+  {
+    "request": "Add export-to-JSON without removing existing formats.",
+    "workflow": "Add New Feature"
+  },
+  {
+    "request": "The program crashes during startup; here is the traceback.",
+    "workflow": "Debug Error"
+  },
+  {
+    "request": "Review these files before I merge them.",
+    "workflow": "Review Existing Code"
+  },
+  {
+    "request": "Split this oversized module while preserving behavior.",
+    "workflow": "Refactor Project"
+  },
+  {
+    "request": "Create tests for the current feature and previous bug.",
+    "workflow": "Generate Tests"
+  },
+  {
+    "request": "Create the system prompt for my offline coding assistant.",
+    "workflow": "Create System Prompt"
+  },
+  {
+    "request": "This prompt keeps returning malformed JSON.",
+    "workflow": "Improve Existing Prompt"
+  },
+  {
+    "request": "Prepare version 1.0 for GitHub release.",
+    "workflow": "Release Project"
+  },
+  {
+    "request": "Make launchers and setup scripts work across desktop platforms.",
+    "workflow": "Cross Platform Readiness"
+  }
+]

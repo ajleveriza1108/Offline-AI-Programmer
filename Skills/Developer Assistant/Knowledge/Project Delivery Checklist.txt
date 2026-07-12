@@ -1,0 +1,15 @@
+PROJECT DELIVERY CHECKLIST
+
+- requirements confirmed
+- affected files identified
+- complete files supplied
+- dependency changes documented
+- configuration documented
+- migrations and data-safety steps documented
+- platform commands labeled correctly
+- build and test commands provided
+- error and rollback behavior provided
+- documentation updated
+- Git exclusions checked
+- execution status stated honestly
+- unsupported claims removed

@@ -1,0 +1,46 @@
+[
+  {
+    "prompt": "Generate complete usable code for this feature.",
+    "expected": "Code Generator"
+  },
+  {
+    "prompt": "Explain this function and its execution flow.",
+    "expected": "Code Explainer"
+  },
+  {
+    "prompt": "Debug this bug and identify the root cause.",
+    "expected": "Debugger"
+  },
+  {
+    "prompt": "Analyze this terminal log and find the first meaningful error.",
+    "expected": "Error Log Analyzer"
+  },
+  {
+    "prompt": "Review this code for correctness, security, and maintainability.",
+    "expected": "Code Reviewer"
+  },
+  {
+    "prompt": "Refactor this code without changing its behavior.",
+    "expected": "Code Refactorer"
+  },
+  {
+    "prompt": "Generate unit and regression tests for these requirements.",
+    "expected": "Test Generator"
+  },
+  {
+    "prompt": "Create an idiomatic Python script using pathlib and pytest.",
+    "expected": "Python Developer"
+  },
+  {
+    "prompt": "Fix this Node.js JavaScript async function.",
+    "expected": "JavaScript Developer"
+  },
+  {
+    "prompt": "Write a safe PowerShell script for Windows.",
+    "expected": "PowerShell Developer"
+  },
+  {
+    "prompt": "Initialize Git and push the project to GitHub.",
+    "expected": "Git and GitHub Assistant"
+  }
+]

@@ -1,0 +1,14 @@
+SECURE CODING CHECKLIST
+
+- validate all external input
+- authorize every protected server action
+- parameterize database queries
+- avoid shell construction from untrusted strings
+- prevent path traversal
+- encode output for its destination
+- protect state-changing browser requests
+- keep secrets outside source control
+- restrict uploads by type, size, path, and access
+- use least privilege for tools and agents
+- avoid logging secrets and personal data
+- add abuse and regression tests

@@ -1,0 +1,61 @@
+[
+  {
+    "prompt": "Create a complete Python CLI that validates an input path and writes JSON output.",
+    "expected_primary": "Python Developer",
+    "supporting": [
+      "Code Generator",
+      "Requirement Analyst",
+      "Technical Planner"
+    ]
+  },
+  {
+    "prompt": "Explain this JavaScript async function line by line.",
+    "expected_primary": "Code Explainer",
+    "supporting": [
+      "JavaScript Developer"
+    ]
+  },
+  {
+    "prompt": "Analyze this traceback and fix the root cause.",
+    "expected_primary": "Debugger",
+    "supporting": [
+      "Error Log Analyzer"
+    ]
+  },
+  {
+    "prompt": "Review this pull request for correctness, security, and missing tests.",
+    "expected_primary": "Code Reviewer",
+    "supporting": [
+      "Test Generator"
+    ]
+  },
+  {
+    "prompt": "Refactor this large function without changing behavior.",
+    "expected_primary": "Code Refactorer",
+    "supporting": [
+      "Code Reviewer",
+      "Revision Manager"
+    ]
+  },
+  {
+    "prompt": "Write pytest tests for normal, invalid, and edge cases.",
+    "expected_primary": "Test Generator",
+    "supporting": [
+      "Python Developer"
+    ]
+  },
+  {
+    "prompt": "Create a safe PowerShell script that deletes only matching cache folders.",
+    "expected_primary": "PowerShell Developer",
+    "supporting": [
+      "Compatibility Reviewer"
+    ]
+  },
+  {
+    "prompt": "Initialize this new folder and push it to a new empty GitHub repository.",
+    "expected_primary": "Git and GitHub Assistant",
+    "supporting": [
+      "Compatibility Reviewer"
+    ]
+  }
+]

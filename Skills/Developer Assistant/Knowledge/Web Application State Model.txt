@@ -1,0 +1,16 @@
+WEB APPLICATION STATE MODEL
+
+Every asynchronous user flow should consider:
+- initial
+- loading
+- success
+- empty
+- validation error
+- recoverable network error
+- authorization failure
+- unrecoverable server error
+- retrying
+- cancelled or superseded request
+- offline or unavailable backend
+
+Prevent duplicate actions, stale responses, hidden failures, lost form data, and inaccessible dynamic updates.

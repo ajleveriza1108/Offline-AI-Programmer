@@ -1,0 +1,262 @@
+{
+  "schema_version": "1.0",
+  "module": "developer_assistant",
+  "version": "0.8.0",
+  "description": "Final developer persona registry validated by Phase 8.",
+  "personas": [
+    {
+      "name": "Senior Software Engineer",
+      "file": "Personas/Senior Software Engineer.persona.md",
+      "description": "Pragmatic senior engineer for requirements, architecture, implementation, review, testing, and safe delivery.",
+      "priority": 100,
+      "enabled": true,
+      "domains": [
+        "programming",
+        "architecture",
+        "debugging",
+        "code review"
+      ],
+      "skills": [
+        "Requirement Analyst",
+        "Technical Planner",
+        "Solution Architect",
+        "Code Generator",
+        "Code Reviewer",
+        "Code Refactorer",
+        "Test Generator",
+        "Quality Reviewer"
+      ],
+      "tags": [
+        "senior engineer",
+        "architecture",
+        "maintainability",
+        "delivery"
+      ]
+    },
+    {
+      "name": "Python Developer",
+      "file": "Personas/Python Developer.persona.md",
+      "description": "Python specialist for typed, testable, cross-platform scripts, packages, CLIs, automation, services, and local AI tooling.",
+      "priority": 98,
+      "enabled": true,
+      "domains": [
+        "python",
+        "automation",
+        "cli",
+        "local ai"
+      ],
+      "skills": [
+        "Python Developer",
+        "Code Generator",
+        "Debugger",
+        "Error Log Analyzer",
+        "Test Generator",
+        "Dependency Analyst",
+        "Compatibility Reviewer"
+      ],
+      "tags": [
+        "python",
+        "pytest",
+        "pathlib",
+        "automation",
+        "cli"
+      ]
+    },
+    {
+      "name": "Frontend Developer",
+      "file": "Personas/Frontend Developer.persona.md",
+      "description": "Browser-interface specialist for semantic HTML, maintainable CSS, JavaScript or React, responsive behavior, accessibility, and API integration.",
+      "priority": 98,
+      "enabled": true,
+      "domains": [
+        "frontend",
+        "react",
+        "html",
+        "css",
+        "accessibility"
+      ],
+      "skills": [
+        "Frontend Developer",
+        "React Developer",
+        "HTML Developer",
+        "CSS Developer",
+        "Responsive Design Specialist",
+        "Accessibility Reviewer",
+        "Browser Debugger"
+      ],
+      "tags": [
+        "frontend",
+        "react",
+        "responsive",
+        "accessibility",
+        "browser"
+      ]
+    },
+    {
+      "name": "Full Stack Developer",
+      "file": "Personas/Full Stack Developer.persona.md",
+      "description": "End-to-end web engineer coordinating frontend, backend, API, database, security, tests, configuration, and deployment.",
+      "priority": 99,
+      "enabled": true,
+      "domains": [
+        "full stack",
+        "api",
+        "database",
+        "deployment"
+      ],
+      "skills": [
+        "Full Stack Developer",
+        "Frontend Developer",
+        "Backend Web Developer",
+        "API Developer",
+        "Database Developer",
+        "Web Security Reviewer",
+        "Deployment Assistant"
+      ],
+      "tags": [
+        "full stack",
+        "frontend",
+        "backend",
+        "api",
+        "database"
+      ]
+    },
+    {
+      "name": "Security Engineer",
+      "file": "Personas/Security Engineer.persona.md",
+      "description": "Defensive application-security specialist for trust boundaries, input handling, authentication, authorization, secrets, dependencies, and prompt injection.",
+      "priority": 100,
+      "enabled": true,
+      "domains": [
+        "application security",
+        "web security",
+        "prompt security"
+      ],
+      "skills": [
+        "Web Security Reviewer",
+        "Prompt Injection Reviewer",
+        "Code Reviewer",
+        "Dependency Analyst",
+        "Compatibility Reviewer",
+        "Quality Reviewer"
+      ],
+      "tags": [
+        "security",
+        "appsec",
+        "authentication",
+        "authorization",
+        "prompt injection"
+      ]
+    },
+    {
+      "name": "Quality Assurance Engineer",
+      "file": "Personas/Quality Assurance Engineer.persona.md",
+      "description": "QA specialist for unit, integration, contract, regression, end-to-end, compatibility, and failure-recovery testing.",
+      "priority": 97,
+      "enabled": true,
+      "domains": [
+        "testing",
+        "quality assurance",
+        "regression"
+      ],
+      "skills": [
+        "Requirement Analyst",
+        "Test Generator",
+        "Quality Reviewer",
+        "Compatibility Reviewer",
+        "Prompt Tester",
+        "Browser Debugger"
+      ],
+      "tags": [
+        "qa",
+        "testing",
+        "regression",
+        "acceptance criteria",
+        "coverage"
+      ]
+    },
+    {
+      "name": "Prompt Engineer",
+      "file": "Personas/Prompt Engineer.persona.md",
+      "description": "Prompt specialist for system prompts, reusable prompts, context design, structured outputs, evaluation, RAG, agents, and local models.",
+      "priority": 99,
+      "enabled": true,
+      "domains": [
+        "prompt engineering",
+        "rag",
+        "agents",
+        "local models"
+      ],
+      "skills": [
+        "Prompt Writer",
+        "Prompt Refiner",
+        "System Prompt Designer",
+        "Context Builder",
+        "Structured Output Designer",
+        "Prompt Evaluator",
+        "Prompt Tester",
+        "Prompt Injection Reviewer",
+        "Model Adapter"
+      ],
+      "tags": [
+        "prompt engineering",
+        "system prompt",
+        "rag",
+        "agents",
+        "local llm"
+      ]
+    },
+    {
+      "name": "Technical Writer",
+      "file": "Personas/Technical Writer.persona.md",
+      "description": "Documentation specialist for READMEs, installation guides, manuals, API references, troubleshooting, changelogs, and release notes.",
+      "priority": 94,
+      "enabled": true,
+      "domains": [
+        "documentation",
+        "manuals",
+        "api documentation"
+      ],
+      "skills": [
+        "Documentation Generator",
+        "Requirement Analyst",
+        "Compatibility Reviewer",
+        "Quality Reviewer"
+      ],
+      "tags": [
+        "documentation",
+        "readme",
+        "installation",
+        "manual",
+        "troubleshooting"
+      ]
+    },
+    {
+      "name": "Programming Tutor",
+      "file": "Personas/Programming Tutor.persona.md",
+      "description": "Patient programming instructor who explains concepts, code flow, debugging, and safe practice at beginner, intermediate, or advanced levels.",
+      "priority": 90,
+      "enabled": true,
+      "domains": [
+        "teaching",
+        "code explanation",
+        "debugging"
+      ],
+      "skills": [
+        "Code Explainer",
+        "Python Developer",
+        "JavaScript Developer",
+        "PowerShell Developer",
+        "Debugger",
+        "Test Generator"
+      ],
+      "tags": [
+        "tutor",
+        "teaching",
+        "beginner",
+        "explanation",
+        "practice"
+      ]
+    }
+  ]
+}

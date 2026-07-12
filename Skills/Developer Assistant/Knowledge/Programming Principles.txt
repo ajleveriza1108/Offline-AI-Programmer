@@ -1,0 +1,14 @@
+PROGRAMMING PRINCIPLES
+
+- Preserve the user's exact requested behavior and project conventions.
+- Separate requirements, assumptions, implementation, and executed results.
+- Prefer focused, testable changes over unnecessary rewrites.
+- Validate input at trust boundaries.
+- Keep secrets out of source code, logs, tests, and examples.
+- Preserve error context and fail explicitly.
+- Use safe path, process, database, browser, and network handling.
+- Avoid adding dependencies when existing code or the standard library is sufficient.
+- Keep pure logic separate from I/O and external systems.
+- Write regression tests for fixed defects.
+- Respect runtime, framework, operating-system, and shell constraints.
+- Never claim code compiled, ran, passed tests, deployed, or pushed without evidence.

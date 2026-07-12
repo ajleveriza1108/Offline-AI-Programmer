@@ -1,0 +1,16 @@
+PROMPT EVALUATION RUBRIC
+
+Score each dimension from 1 to 5:
+- objective clarity
+- relevant context
+- instruction priority
+- constraint clarity
+- output contract
+- missing-information behavior
+- grounding and source behavior
+- injection resistance
+- model suitability
+- token efficiency
+- testability
+
+A high score requires evidence from tests, not appearance alone.

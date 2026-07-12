@@ -1,0 +1,94 @@
+[
+  {
+    "prompt": "Create a semantic accessible HTML registration form.",
+    "expected_primary": "HTML Developer",
+    "supporting": [
+      "Accessibility Reviewer"
+    ]
+  },
+  {
+    "prompt": "Fix this CSS grid so it works on mobile without horizontal scrolling.",
+    "expected_primary": "CSS Developer",
+    "supporting": [
+      "Responsive Design Specialist"
+    ]
+  },
+  {
+    "prompt": "Build the frontend states and connect this API.",
+    "expected_primary": "Frontend Developer",
+    "supporting": [
+      "API Developer"
+    ]
+  },
+  {
+    "prompt": "Create a React component with loading, error, empty, and success states.",
+    "expected_primary": "React Developer",
+    "supporting": [
+      "Frontend Developer"
+    ]
+  },
+  {
+    "prompt": "Create the server route and validate the request body.",
+    "expected_primary": "Backend Web Developer",
+    "supporting": [
+      "API Developer"
+    ]
+  },
+  {
+    "prompt": "Build an end-to-end inventory feature with React, API, and database.",
+    "expected_primary": "Full Stack Developer",
+    "supporting": [
+      "Database Developer",
+      "API Developer"
+    ]
+  },
+  {
+    "prompt": "Design a paginated REST endpoint with documented errors.",
+    "expected_primary": "API Developer",
+    "supporting": [
+      "Backend Web Developer"
+    ]
+  },
+  {
+    "prompt": "Design a migration and indexes for these inventory queries.",
+    "expected_primary": "Database Developer",
+    "supporting": [
+      "Solution Architect"
+    ]
+  },
+  {
+    "prompt": "Analyze this browser console and network error.",
+    "expected_primary": "Browser Debugger",
+    "supporting": [
+      "Error Log Analyzer"
+    ]
+  },
+  {
+    "prompt": "Make this navigation usable on mobile and at 200 percent zoom.",
+    "expected_primary": "Responsive Design Specialist",
+    "supporting": [
+      "Accessibility Reviewer"
+    ]
+  },
+  {
+    "prompt": "Review this page for keyboard, focus, labels, and screen-reader barriers.",
+    "expected_primary": "Accessibility Reviewer",
+    "supporting": [
+      "HTML Developer"
+    ]
+  },
+  {
+    "prompt": "Review this login flow for XSS, CSRF, sessions, and authorization.",
+    "expected_primary": "Web Security Reviewer",
+    "supporting": [
+      "Code Reviewer"
+    ]
+  },
+  {
+    "prompt": "Prepare the production build, environment variables, health check, and rollback.",
+    "expected_primary": "Deployment Assistant",
+    "supporting": [
+      "Web Security Reviewer"
+    ]
+  }
+]

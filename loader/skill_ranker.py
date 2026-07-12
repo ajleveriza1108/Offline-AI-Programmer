@@ -2,92 +2,63 @@ from __future__ import annotations
 
 import math
 import re
-from typing import Any, Dict, Iterable, List, Sequence, Set, Tuple
+from typing import Any, Iterable, List, Sequence, Set, Tuple
 
 
 class SkillRanker:
-    """Ranks filesystem-discovered skills by contextual relevance.
+    """Ranks dynamically discovered skills for developer requests.
 
-    Selection is capability-aware rather than score-only. This prevents a broad
-    parent match such as ``email`` from activating a specialized skill such as
-    an email-campaign writer unless the campaign concept is also requested. It
-    also preserves secondary explicit actions such as proofreading, grammar
-    correction, tone conversion, SEO, and workflow design even when their raw
-    scores are lower than the primary writing skill.
+    No skill filenames are hard-coded. Ranking uses the metadata loaded by the
+    registry: names, aliases, actions, tags, categories, descriptions, priority,
+    and classifier intents.
     """
 
     GENERIC_TERMS = {
-        "a", "an", "and", "article", "assistant", "builder", "content",
-        "create", "creator", "draft", "engine", "final", "for", "generate",
-        "generator", "in", "manager", "message", "of", "on", "or", "post",
-        "professional", "prompt", "quality", "report", "review", "skill",
-        "summary", "the", "to", "tool", "write", "writer", "writing",
-        "writ", "build", "manag", "generat", "creat", "document",
+        "a", "an", "and", "assistant", "build", "builder", "create", "creator",
+        "developer", "development", "engine", "for", "generate", "generator",
+        "help", "in", "manager", "of", "on", "or", "project", "prompt",
+        "quality", "review", "skill", "specialist", "the", "to", "tool",
+        "write", "writer",
     }
 
-    ROLE_TERMS = {
-        "assistant", "analyz", "assess", "builder", "checker", "creator",
-        "editor", "engine", "evaluat", "generator", "inspector", "manager",
-        "orchestrator", "reviewer", "specialist", "tool", "writer",
-        "writ", "build", "creat", "generat", "edit", "review", "check",
-    }
-
-    ANALYSIS_ROLE_TERMS = {
-        "analyz", "assess", "detect", "diagnos", "evaluat", "inspect",
-        "review", "check", "score", "audit",
-    }
-
-    ACTION_ROLE_TERMS = {
-        "build", "chang", "compose", "correct", "creat", "design", "draft",
-        "edit", "format", "generat", "optim", "proofread", "rewrit",
-        "simpl", "summar", "translat", "writ",
-    }
-
-    INTENT_TERMS: Dict[str, Set[str]] = {
-        "api": {"api", "endpoint", "http", "request", "response", "rest", "graphql", "sdk"},
-        "resume": {"resume", "cv", "career", "ats", "profile"},
-        "cover_letter": {"cover", "letter", "application"},
-        "email": {"email", "mail"},
-        "sop": {"sop", "procedure", "operat", "instruction"},
-        "workflow": {"workflow", "process", "flow", "handoff", "approval", "pipeline"},
-        "documentation": {"document", "manual", "guide", "readme", "technical"},
-        "blog": {"blog", "article"},
-        "story": {"story", "fiction", "novel", "narrative"},
-        "report": {"report"},
-        "proposal": {"proposal"},
-        "business_plan": {"business", "plan"},
-        "marketing": {"marketing", "advertis", "campaign", "sales", "product"},
-        "research": {"research", "academic", "citation", "thesis", "dissertation"},
-        "seo": {"seo", "keyword", "search", "optim"},
-        "prompt_engineering": {"prompt", "instruction", "system", "few", "zero"},
-        "training": {"training", "onboard", "lesson"},
-        "sermon": {"sermon", "homily", "biblical", "preach"},
-        "translate": {"translat", "language", "localiz"},
-        "proofread": {"proofread", "grammar", "spell", "punctuat", "correct", "edit"},
-        "rewrite": {"rewrit", "rephras", "paraphras", "edit", "chang"},
-        "summarize": {"summar", "brief", "condens", "overview"},
-        "expand": {"expand", "elaborat", "lengthen"},
-        "shorten": {"shorten", "condens", "concise"},
-        "simplify": {"simpl", "plain", "beginner"},
-        "tone": {"tone", "style", "warm", "empathetic", "friendly", "formal", "casual", "persuasive", "chang"},
-    }
-
-    TRANSFORM_CUES = {
-        "build", "chang", "compose", "correct", "creat", "design", "draft",
-        "edit", "fix", "generat", "make", "proofread", "rephras", "rewrit",
-        "simpl", "summar", "translat", "writ",
-    }
-
-    ANALYSIS_CUES = {
-        "analyz", "assess", "audit", "detect", "diagnos", "evaluat",
-        "inspect", "review", "score",
+    STEM_REPLACEMENTS = {
+        "requirements": "requirement",
+        "analysis": "analyze",
+        "analyzer": "analyze",
+        "architecture": "architect",
+        "documentation": "document",
+        "debugging": "debug",
+        "debugger": "debug",
+        "explanation": "explain",
+        "refactoring": "refactor",
+        "reviewer": "review",
+        "testing": "test",
+        "tester": "test",
+        "generation": "generate",
+        "generator": "generate",
+        "optimization": "optimize",
+        "optimizer": "optimize",
+        "deployment": "deploy",
+        "accessibility": "accessible",
+        "responsive": "respond",
+        "javascript": "javascript",
+        "powershell": "powershell",
+        "frontend": "frontend",
+        "backend": "backend",
+        "database": "database",
+        "structured": "structure",
+        "evaluation": "evaluate",
+        "evaluator": "evaluate",
+        "injection": "inject",
+        "retrieval": "retrieve",
+        "workflow": "workflow",
     }
 
     def __init__(
         self,
-        minimum_score: float = 55.0,
-        relative_floor: float = 0.48,
-        max_selected: int = 3,
+        minimum_score: float = 52.0,
+        relative_floor: float = 0.55,
+        max_selected: int = 4,
     ) -> None:
         self.minimum_score = float(minimum_score)
         self.relative_floor = min(0.95, max(0.05, float(relative_floor)))
@@ -101,55 +72,23 @@ class SkillRanker:
     @classmethod
     def _stem(cls, token: str) -> str:
         token = token.lower().strip()
-        replacements = (
-            ("documentation", "document"),
-            ("documenting", "document"),
-            ("proofreading", "proofread"),
-            ("proofreader", "proofread"),
-            ("translation", "translat"),
-            ("translator", "translat"),
-            ("translate", "translat"),
-            ("summarization", "summar"),
-            ("summarizer", "summar"),
-            ("summarize", "summar"),
-            ("simplification", "simpl"),
-            ("simplifier", "simpl"),
-            ("simplify", "simpl"),
-            ("rewriting", "rewrit"),
-            ("rewriter", "rewrit"),
-            ("rewrite", "rewrit"),
-            ("optimization", "optim"),
-            ("optimizer", "optim"),
-            ("optimize", "optim"),
-            ("analyzer", "analyz"),
-            ("analyser", "analyz"),
-            ("analyze", "analyz"),
-            ("analysis", "analyz"),
-            ("evaluator", "evaluat"),
-            ("evaluate", "evaluat"),
-            ("evaluation", "evaluat"),
-            ("reviewer", "review"),
-            ("editor", "edit"),
-            ("editing", "edit"),
-            ("changer", "chang"),
-            ("changing", "chang"),
-            ("writer", "writ"),
-            ("writing", "writ"),
-            ("builder", "build"),
-            ("creator", "creat"),
-            ("generator", "generat"),
-            ("manager", "manag"),
-        )
-        for source, target in replacements:
-            if token == source:
-                return target
-        for suffix in ("ization", "ation", "ments", "ment", "ingly", "edly"):
+        if token in cls.STEM_REPLACEMENTS:
+            return cls.STEM_REPLACEMENTS[token]
+
+        for suffix in (
+            "izations", "ization", "ations", "ation", "ments", "ment",
+            "ingly", "edly", "nesses", "ness",
+        ):
             if len(token) > len(suffix) + 3 and token.endswith(suffix):
                 token = token[: -len(suffix)]
                 break
-        for suffix in ("ists", "ers", "ors", "ing", "ed", "es", "s"):
+
+        for suffix in ("ists", "ers", "ors", "ing", "ed", "ies", "es", "s"):
             if len(token) > len(suffix) + 3 and token.endswith(suffix):
-                token = token[: -len(suffix)]
+                if suffix == "ies":
+                    token = token[:-3] + "y"
+                else:
+                    token = token[: -len(suffix)]
                 break
         return token
 
@@ -157,128 +96,51 @@ class SkillRanker:
     def _tokens(cls, text: Any) -> List[str]:
         return [
             cls._stem(word)
-            for word in re.findall(r"[a-z0-9]+", cls._normalize(text))
+            for word in re.findall(r"[a-z0-9+#.]+", cls._normalize(text))
         ]
 
     @classmethod
     def _token_set(cls, values: Iterable[Any]) -> Set[str]:
-        tokens: Set[str] = set()
+        result: Set[str] = set()
         for value in values:
-            tokens.update(cls._tokens(value))
-        return tokens
-
-    @classmethod
-    def _specific_tokens(cls, value: Any) -> Set[str]:
-        return {
-            token
-            for token in cls._tokens(value)
-            if token
-            and token not in cls.GENERIC_TERMS
-            and token not in cls.ROLE_TERMS
-            and len(token) > 1
-        }
-
-    @classmethod
-    def _prompt_tokens(cls, value: Any) -> Set[str]:
-        excluded = cls.GENERIC_TERMS - cls.TRANSFORM_CUES - cls.ANALYSIS_CUES
-        return {
-            token
-            for token in cls._tokens(value)
-            if token and token not in excluded and len(token) > 1
-        }
+            result.update(cls._tokens(value))
+        return result
 
     @staticmethod
     def _values(skill: Any, attribute: str) -> List[str]:
-        value = getattr(skill, attribute, [])
+        value = getattr(skill, attribute, []) or []
         if isinstance(value, str):
             return [value]
-        return [str(item) for item in (value or [])]
-
-    @staticmethod
-    def _enabled_skills(registry: Any) -> List[Any]:
-        if hasattr(registry, "enabled"):
-            return list(registry.enabled())
-        return [skill for skill in registry if getattr(skill, "enabled", True)]
-
-    def _priority_bonus(self, skill: Any) -> float:
-        try:
-            priority = float(getattr(skill, "priority", 0))
-        except (TypeError, ValueError):
-            priority = 0.0
-        sign = -1.0 if priority < 0 else 1.0
-        return sign * min(18.0, math.log1p(abs(priority)) * 2.5)
-
-    def _phrase_score(self, prompt: str, phrase: str, weight: float) -> float:
-        phrase = self._normalize(phrase)
-        if not phrase:
-            return 0.0
-        pattern = r"(?<![a-z0-9])" + re.escape(phrase) + r"(?![a-z0-9])"
-        return weight if re.search(pattern, prompt) else 0.0
+        return [str(item) for item in value if str(item).strip()]
 
     @classmethod
-    def _field_tokens(cls, skill: Any) -> Dict[str, Set[str]]:
+    def _meaningful(cls, values: Iterable[Any]) -> Set[str]:
         return {
-            "name": cls._specific_tokens(getattr(skill, "name", "")),
-            "aliases": cls._token_set(cls._values(skill, "aliases")) - cls.GENERIC_TERMS - cls.ROLE_TERMS,
-            "actions": cls._token_set(cls._values(skill, "actions")) - cls.GENERIC_TERMS - cls.ROLE_TERMS,
-            "tags": cls._token_set(cls._values(skill, "tags")) - cls.GENERIC_TERMS - cls.ROLE_TERMS,
-            "categories": cls._token_set(cls._values(skill, "category")) - cls.GENERIC_TERMS - cls.ROLE_TERMS,
-            "description": cls._specific_tokens(getattr(skill, "description", "")),
-            "role": cls._token_set([getattr(skill, "name", "")]) & (cls.ANALYSIS_ROLE_TERMS | cls.ACTION_ROLE_TERMS),
+            token for token in cls._token_set(values)
+            if token and token not in cls.GENERIC_TERMS and len(token) > 1
         }
 
-    @classmethod
-    def _intent_terms(cls, intent: str) -> Set[str]:
-        key = str(intent or "").strip().lower()
-        return set(cls.INTENT_TERMS.get(key, cls._specific_tokens(key)))
+    @staticmethod
+    def _priority_bonus(skill: Any) -> float:
+        try:
+            priority = int(getattr(skill, "priority", 50))
+        except (TypeError, ValueError):
+            priority = 50
+        return max(0.0, min(20.0, priority / 5.0))
 
-    @classmethod
-    def _is_transform_request(cls, prompt_tokens: Set[str]) -> bool:
-        return bool(prompt_tokens & cls.TRANSFORM_CUES)
-
-    @classmethod
-    def _is_analysis_request(cls, prompt_tokens: Set[str]) -> bool:
-        return bool(prompt_tokens & cls.ANALYSIS_CUES)
-
-    @classmethod
-    def _negates_transform(cls, prompt: str) -> bool:
-        text = cls._normalize(prompt)
-        patterns = (
-            r"\bwithout (?:rewrit|rephras|chang|edit)(?:ing)?\b",
-            r"\bdo not (?:rewrit|rephras|chang|edit)\b",
-            r"\bdon t (?:rewrit|rephras|chang|edit)\b",
-            r"\bno (?:rewrit|rephras|chang|edit)(?:ing)?\b",
-            r"\bonly analyz\b",
-            r"\banalyz(?:e|ing)? only\b",
-        )
-        return any(re.search(pattern, text) for pattern in patterns)
-
-    def _role_adjustment(
-        self,
-        fields: Dict[str, Set[str]],
-        prompt_tokens: Set[str],
-        prompt: str = "",
-    ) -> float:
-        role = fields["role"]
-        transform = self._is_transform_request(prompt_tokens)
-        analysis = self._is_analysis_request(prompt_tokens)
-        negated_transform = self._negates_transform(prompt)
-
-        if negated_transform and analysis:
-            if role & self.ANALYSIS_ROLE_TERMS:
-                return 1.90
-            if role & self.ACTION_ROLE_TERMS:
-                return 0.08
-
-        if transform and not analysis and role & self.ANALYSIS_ROLE_TERMS:
-            return 0.30
-        if transform and role & self.ACTION_ROLE_TERMS:
-            return 1.08
-        if analysis and not transform and role & self.ANALYSIS_ROLE_TERMS:
-            return 1.55
-        if analysis and not transform and role & self.ACTION_ROLE_TERMS:
-            return 0.30
-        return 1.0
+    @staticmethod
+    def _exact_phrase_score(prompt: str, phrases: Iterable[str], weight: float) -> float:
+        score = 0.0
+        normalized_prompt = f" {prompt} "
+        for phrase in phrases:
+            normalized = re.sub(r"\s+", " ", str(phrase or "").lower().replace("_", " ").replace("-", " ")).strip()
+            if len(normalized) < 3:
+                continue
+            if f" {normalized} " in normalized_prompt:
+                score += weight
+            elif normalized in prompt and len(normalized.split()) >= 2:
+                score += weight * 0.75
+        return score
 
     def _score(
         self,
@@ -286,142 +148,166 @@ class SkillRanker:
         prompt: str,
         intents: Sequence[str],
     ) -> Tuple[float, float]:
-        prompt_normalized = self._normalize(prompt)
-        prompt_tokens = self._prompt_tokens(prompt_normalized)
-        intent_tokens = self._token_set(intents)
-        intent_tokens.difference_update(self.GENERIC_TERMS)
+        normalized_prompt = self._normalize(prompt)
+        prompt_tokens = self._meaningful([normalized_prompt])
+        intent_tokens = self._meaningful(intents)
+        primary_intent_tokens = self._meaningful(intents[:1])
 
-        name = str(getattr(skill, "name", ""))
+        name = str(getattr(skill, "name", "") or "")
         aliases = self._values(skill, "aliases")
-        fields = self._field_tokens(skill)
+        actions = self._values(skill, "actions")
+        tags = self._values(skill, "tags")
+        categories = self._values(skill, "category")
+        description = str(getattr(skill, "description", "") or "")
 
-        exact = self._phrase_score(prompt_normalized, name, 320.0)
-        for alias in aliases:
-            exact = max(exact, self._phrase_score(prompt_normalized, alias, 270.0))
+        name_tokens = self._meaningful([name])
+        alias_tokens = self._meaningful(aliases)
+        action_tokens = self._meaningful(actions)
+        tag_tokens = self._meaningful(tags)
+        category_tokens = self._meaningful(categories)
+        description_tokens = self._meaningful([description])
 
-        name_overlap = prompt_tokens & fields["name"]
-        alias_overlap = prompt_tokens & fields["aliases"]
-        action_overlap = prompt_tokens & fields["actions"]
-        tag_overlap = prompt_tokens & fields["tags"]
-        category_overlap = prompt_tokens & fields["categories"]
-        description_overlap = prompt_tokens & fields["description"]
+        name_overlap = prompt_tokens & name_tokens
+        alias_overlap = prompt_tokens & alias_tokens
+        action_overlap = prompt_tokens & action_tokens
+        tag_overlap = prompt_tokens & tag_tokens
+        category_overlap = prompt_tokens & category_tokens
+        description_overlap = prompt_tokens & description_tokens
 
-        intent_name = intent_tokens & fields["name"]
-        intent_action = intent_tokens & fields["actions"]
-        intent_tag = intent_tokens & fields["tags"]
-        intent_category = intent_tokens & fields["categories"]
-        intent_description = intent_tokens & fields["description"]
+        intent_name = intent_tokens & name_tokens
+        intent_alias = intent_tokens & alias_tokens
+        intent_action = intent_tokens & action_tokens
+        intent_tag = intent_tokens & tag_tokens
+        intent_category = intent_tokens & category_tokens
+        intent_description = intent_tokens & description_tokens
+        primary_name = primary_intent_tokens & name_tokens
+        primary_alias = primary_intent_tokens & alias_tokens
+        primary_action = primary_intent_tokens & action_tokens
+        primary_tag = primary_intent_tokens & tag_tokens
 
-        name_coverage = (
-            len(name_overlap) / len(fields["name"])
-            if fields["name"]
-            else 0.0
-        )
-        intent_name_coverage = (
-            len(intent_name) / len(fields["name"])
-            if fields["name"]
-            else 0.0
-        )
+        relevance = 0.0
+        relevance += self._exact_phrase_score(normalized_prompt, [name], 150.0)
+        relevance += self._exact_phrase_score(normalized_prompt, aliases, 115.0)
+        relevance += self._exact_phrase_score(normalized_prompt, actions, 90.0)
+        relevance += self._exact_phrase_score(normalized_prompt, tags, 60.0)
 
-        relevance = exact
-        relevance += 105.0 * len(name_overlap) * (0.40 + 0.60 * name_coverage)
-        relevance += 70.0 * len(alias_overlap)
-        relevance += 55.0 * len(action_overlap)
-        relevance += 45.0 * len(tag_overlap)
-        relevance += 24.0 * len(category_overlap)
+        relevance += 92.0 * len(name_overlap)
+        relevance += 67.0 * len(alias_overlap)
+        relevance += 52.0 * len(action_overlap)
+        relevance += 42.0 * len(tag_overlap)
+        relevance += 25.0 * len(category_overlap)
 
-        relevance += 165.0 * len(intent_name) * (0.45 + 0.55 * intent_name_coverage)
-        relevance += 115.0 * len(intent_action)
-        relevance += 95.0 * len(intent_tag)
-        relevance += 70.0 * len(intent_category)
-        relevance += 45.0 * len(intent_description)
+        relevance += 170.0 * len(intent_name)
+        relevance += 135.0 * len(intent_alias)
+        relevance += 110.0 * len(intent_action)
+        relevance += 88.0 * len(intent_tag)
+        relevance += 65.0 * len(intent_category)
+        relevance += 38.0 * len(intent_description)
+
+        # The classifier's first intent is the strongest task signal.
+        relevance += 190.0 * len(primary_name)
+        relevance += 155.0 * len(primary_alias)
+        relevance += 130.0 * len(primary_action)
+        relevance += 105.0 * len(primary_tag)
 
         if len(description_overlap) >= 2:
             relevance += min(36.0, 9.0 * len(description_overlap))
 
-        strong_signals = (
-            bool(exact)
-            or bool(name_overlap)
-            or bool(alias_overlap)
-            or bool(intent_name)
-            or bool(intent_action)
-            or bool(intent_tag)
-            or bool(intent_category)
-        )
+        strong_signal = any(
+            (
+                name_overlap,
+                alias_overlap,
+                action_overlap,
+                intent_name,
+                intent_alias,
+                intent_action,
+                intent_tag,
+                intent_category,
+            )
+        ) or self._exact_phrase_score(normalized_prompt, [name, *aliases, *actions], 1.0) > 0
 
-        # A multi-concept skill must match its distinguishing concepts. This is
-        # what keeps "email" from automatically selecting "email campaign".
-        if (
-            relevance > 0
-            and not exact
-            and len(fields["name"]) > 1
-            and max(name_coverage, intent_name_coverage) < 1.0
-        ):
-            coverage = max(name_coverage, intent_name_coverage, 0.15)
-            relevance *= max(0.22, coverage ** 1.65)
-
-        relevance *= self._role_adjustment(fields, prompt_tokens, prompt_normalized)
-
-        is_engine = "engine" in self._token_set(self._values(skill, "category"))
-        if is_engine and not (exact or intent_name or intent_action or name_overlap):
-            relevance *= 0.18
-
-        if not strong_signals:
+        if not strong_signal:
             relevance = 0.0
+
+        intent_set = {str(value).strip().lower() for value in intents}
+        category_text = " ".join(self._normalize(value) for value in categories)
+        name_text = self._normalize(name)
+
+        # Specialized debugging and prompt skills require their own domain
+        # signal. A generic word such as "debug" must not activate every
+        # debugger in the registry.
+        prompt_intents = {
+            "prompt_creation", "prompt_refinement", "system_prompt",
+            "task_decomposition", "persona_design", "context_building",
+            "few_shot", "structured_output", "prompt_evaluation",
+            "prompt_testing", "prompt_optimization", "model_adaptation",
+            "prompt_debugging", "prompt_injection", "rag", "agent_workflow",
+        }
+        web_intents = {
+            "html", "css", "react", "frontend", "backend", "full_stack",
+            "api", "database", "browser_debugging", "responsive_design",
+            "accessibility", "web_security", "deployment",
+        }
+
+        if "prompt engineering" in category_text and not (
+            intent_set & prompt_intents
+        ):
+            relevance = 0.0
+
+        browser_failure_terms = {
+            "error", "fail", "debug", "broken", "issue", "problem",
+            "console", "cors", "exception", "crash",
+        }
+        browser_context_terms = {
+            "browser", "devtools", "network", "render", "dom", "cookie",
+            "cache", "frontend", "page",
+        }
+        if "browser debugger" in name_text and not (
+            "browser_debugging" in intent_set
+            or (
+                prompt_tokens & browser_context_terms
+                and prompt_tokens & browser_failure_terms
+            )
+            or (
+                intent_set & web_intents
+                and prompt_tokens & browser_failure_terms
+            )
+        ):
+            relevance = 0.0
+
+        if "error log analyzer" in name_text and not (
+            intent_set & {"error_analysis", "debugging"}
+            or prompt_tokens & {
+                "error", "traceback", "exception", "log", "stack",
+                "compiler", "terminal", "crash",
+            }
+        ):
+            relevance = 0.0
+
+        if name_text == "debugger" and "prompt_debugging" in intent_set:
+            relevance *= 0.20
+
+        # A domain-only match may support a skill but should not dominate.
+        if relevance and category_overlap and not (
+            name_overlap or alias_overlap or action_overlap
+            or intent_name or intent_alias or intent_action or intent_tag
+        ):
+            relevance *= 0.45
 
         score = relevance + self._priority_bonus(skill) if relevance > 0 else 0.0
         return round(score, 4), round(relevance, 4)
 
-    def _intent_affinity(
-        self,
-        skill: Any,
-        intent: str,
-        prompt: str,
-    ) -> float:
-        terms = self._intent_terms(intent)
-        if not terms:
-            return 0.0
-
-        fields = self._field_tokens(skill)
-        prompt_tokens = self._prompt_tokens(prompt)
-        prompt_cues = prompt_tokens & terms
-
-        affinity = 0.0
-        affinity += 70.0 * len(fields["name"] & prompt_cues)
-        affinity += 52.0 * len(fields["aliases"] & prompt_cues)
-        affinity += 44.0 * len((fields["actions"] | fields["tags"]) & prompt_cues)
-        affinity += 12.0 * len(fields["description"] & prompt_cues)
-
-        affinity += 42.0 * len(fields["name"] & terms)
-        affinity += 30.0 * len(fields["aliases"] & terms)
-        affinity += 28.0 * len((fields["actions"] | fields["tags"]) & terms)
-        affinity += 8.0 * len(fields["description"] & terms)
-
-        normalized_name = self._normalize(getattr(skill, "name", ""))
-        normalized_intent = self._normalize(intent).replace("_", " ")
-        if normalized_intent and normalized_intent in normalized_name:
-            affinity += 95.0
-
-        # Prefer a specialized skill when every distinguishing word in its
-        # filesystem name is present, even when those words are separated in
-        # the user's sentence (for example, "three-email welcome campaign").
-        if fields["name"] and fields["name"].issubset(prompt_tokens):
-            affinity += 150.0 if len(fields["name"]) > 1 else 25.0
-
-        affinity *= self._role_adjustment(fields, prompt_tokens, prompt)
-        return round(affinity, 4)
-
-    def _covered_intents(
-        self,
-        skill: Any,
-        intents: Sequence[str],
-        prompt: str,
-    ) -> Set[str]:
-        return {
-            intent
-            for intent in intents
-            if intent != "write" and self._intent_affinity(skill, intent, prompt) >= 35.0
-        }
+    @staticmethod
+    def _enabled_skills(registry: Any) -> List[Any]:
+        if hasattr(registry, "enabled"):
+            try:
+                return list(registry.enabled())
+            except TypeError:
+                pass
+        return [
+            skill for skill in list(registry)
+            if bool(getattr(skill, "enabled", True))
+        ]
 
     def rank(self, registry: Any, prompt: str, intents=None) -> List[Any]:
         normalized_intents = [str(item).lower() for item in (intents or [])]
@@ -432,6 +318,28 @@ class SkillRanker:
             setattr(skill, "relevance_score", relevance)
         return self.sort(ranked)
 
+    def _fallback(self, registry: Any, prompt: str, ranked: Sequence[Any]) -> List[Any]:
+        lowered = self._normalize(prompt)
+        development_terms = {
+            "code", "program", "software", "script", "project", "application",
+            "website", "repository", "developer", "function", "class", "module",
+        }
+        if development_terms & set(self._tokens(lowered)):
+            getter = getattr(registry, "get", None)
+            if callable(getter):
+                for name in ("Requirement Analyst", "Code Generator"):
+                    skill = getter(name)
+                    if skill is not None and bool(getattr(skill, "enabled", True)):
+                        setattr(skill, "relevance_score", 1.0)
+                        skill.score = self._priority_bonus(skill)
+                        return [skill]
+
+        non_engine = [
+            skill for skill in ranked
+            if "engine" not in self._meaningful(self._values(skill, "category"))
+        ]
+        return list(non_engine or ranked)[:1]
+
     def top(
         self,
         registry: Any,
@@ -439,115 +347,46 @@ class SkillRanker:
         intents=None,
         limit: int = 10,
     ) -> List[Any]:
-        requested_limit = max(0, int(limit))
-        if requested_limit == 0:
+        requested = max(0, int(limit))
+        if requested == 0:
             return []
 
-        effective_limit = min(requested_limit, self.max_selected)
-        normalized_intents = [str(item).strip().lower() for item in (intents or []) if str(item).strip()]
-        ranked = self.rank(registry, prompt, normalized_intents)
-        eligible = [
-            skill
-            for skill in ranked
+        effective = min(requested, self.max_selected)
+        ranked = self.rank(registry, prompt, intents)
+        relevant = [
+            skill for skill in ranked
             if float(getattr(skill, "relevance_score", 0.0)) >= self.minimum_score
         ]
 
-        if not eligible:
-            non_engine = [
-                skill
-                for skill in ranked
-                if "engine" not in self._token_set(self._values(skill, "category"))
+        if relevant:
+            strongest = float(getattr(relevant[0], "score", 0.0))
+            floor = max(self.minimum_score, strongest * self.relative_floor)
+            selected = [
+                skill for skill in relevant
+                if float(getattr(skill, "score", 0.0)) >= floor
             ]
-            fallback = non_engine or ranked
-            return fallback[:1]
+            return selected[:effective]
 
-        selected: List[Any] = []
-        selected_ids: Set[int] = set()
-        requested_capabilities = [intent for intent in normalized_intents if intent != "write"]
-
-        # Pick the best skill for each requested capability. This preserves
-        # explicit secondary actions even when the main skill has a much larger
-        # raw score.
-        for intent in requested_capabilities:
-            best = max(
-                eligible,
-                key=lambda skill: (
-                    self._intent_affinity(skill, intent, prompt),
-                    float(getattr(skill, "score", 0.0)),
-                    int(getattr(skill, "priority", 0)),
-                ),
-            )
-            affinity = self._intent_affinity(best, intent, prompt)
-            if affinity < 35.0 or id(best) in selected_ids:
-                continue
-            selected.append(best)
-            selected_ids.add(id(best))
-            if len(selected) >= effective_limit:
-                break
-
-        if not selected:
-            selected.append(eligible[0])
-            selected_ids.add(id(eligible[0]))
-
-        covered: Set[str] = set()
-        for skill in selected:
-            covered.update(self._covered_intents(skill, requested_capabilities, prompt))
-
-        top_score = float(getattr(eligible[0], "score", 0.0))
-        relative_floor = max(self.minimum_score, top_score * self.relative_floor)
-
-        # Add only candidates that contribute a capability not already covered,
-        # or that are explicitly named by the user. A specialized child skill
-        # with only the same broad parent capability is therefore rejected.
-        for skill in eligible:
-            if len(selected) >= effective_limit:
-                break
-            if id(skill) in selected_ids:
-                continue
-
-            exact = self._phrase_score(
-                self._normalize(prompt),
-                str(getattr(skill, "name", "")),
-                1.0,
-            ) > 0
-            capabilities = self._covered_intents(skill, requested_capabilities, prompt)
-            contributes = bool(capabilities - covered)
-            score = float(getattr(skill, "score", 0.0))
-            if not exact and not contributes:
-                continue
-            if not exact and score < relative_floor and not capabilities:
-                continue
-
-            selected.append(skill)
-            selected_ids.add(id(skill))
-            covered.update(capabilities)
-
-        # Preserve the global relevance order in the final router output.
-        order = {id(skill): index for index, skill in enumerate(ranked)}
-        selected.sort(key=lambda skill: order.get(id(skill), len(order)))
-        return selected[:effective_limit]
+        return self._fallback(registry, prompt, ranked)[:effective]
 
     def by_category(self, skills, category) -> List[Any]:
         key = self._normalize(category)
         return [
-            skill
-            for skill in skills
+            skill for skill in skills
             if key in map(self._normalize, self._values(skill, "category"))
         ]
 
     def by_action(self, skills, action) -> List[Any]:
         key = self._normalize(action)
         return [
-            skill
-            for skill in skills
+            skill for skill in skills
             if key in map(self._normalize, self._values(skill, "actions"))
         ]
 
     def by_tag(self, skills, tag) -> List[Any]:
         key = self._normalize(tag)
         return [
-            skill
-            for skill in skills
+            skill for skill in skills
             if key in map(self._normalize, self._values(skill, "tags"))
         ]
 

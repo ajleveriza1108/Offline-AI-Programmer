@@ -1,0 +1,32 @@
+{
+  "schema_version": "1.0",
+  "phase": 8,
+  "version": "0.8.0",
+  "description": "Final loader files installed and regression-tested by Phase 8.",
+  "files": [
+    {
+      "path": "loader/intent_classifier.py",
+      "purpose": "Developer intent classification with optional module routing configuration."
+    },
+    {
+      "path": "loader/skill_ranker.py",
+      "purpose": "Focused dynamic ranking from skill metadata and classified intents."
+    },
+    {
+      "path": "loader/skill_router.py",
+      "purpose": "Backward-compatible focused skill routing and diagnostics."
+    },
+    {
+      "path": "loader/persona_loader.py",
+      "purpose": "Persona registry loading, ranking, and selection."
+    },
+    {
+      "path": "loader/workflow_loader.py",
+      "purpose": "Workflow registry loading, ranking, and selection."
+    },
+    {
+      "path": "loader/prompt_builder.py",
+      "purpose": "Developer prompt assembly with skills, dependencies, personas, workflows, output contracts, and request preservation."
+    }
+  ]
+}

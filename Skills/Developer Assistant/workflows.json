@@ -1,0 +1,221 @@
+{
+  "schema_version": "1.0",
+  "module": "developer_assistant",
+  "version": "0.8.0",
+  "description": "Final developer workflow registry validated by Phase 8.",
+  "workflows": [
+    {
+      "name": "Build New Project",
+      "file": "Workflows/Build New Project.workflow.md",
+      "description": "Creates a new project from requirements through architecture, scaffold, implementation, tests, documentation, and Git readiness.",
+      "domains": [
+        "shared development",
+        "programming"
+      ],
+      "personas": [
+        "Senior Software Engineer"
+      ],
+      "skills": [
+        "Requirement Analyst",
+        "Technical Planner",
+        "Solution Architect",
+        "File Structure Planner",
+        "Dependency Analyst",
+        "Code Generator",
+        "Test Generator",
+        "Compatibility Reviewer",
+        "Documentation Generator",
+        "Git and GitHub Assistant",
+        "Quality Reviewer"
+      ]
+    },
+    {
+      "name": "Add New Feature",
+      "file": "Workflows/Add New Feature.workflow.md",
+      "description": "Adds a feature while preserving existing behavior and updating dependent code, tests, documentation, and compatibility.",
+      "domains": [
+        "programming",
+        "web development"
+      ],
+      "personas": [
+        "Senior Software Engineer"
+      ],
+      "skills": [
+        "Requirement Analyst",
+        "Technical Planner",
+        "File Structure Planner",
+        "Code Generator",
+        "Test Generator",
+        "Revision Manager",
+        "Documentation Generator",
+        "Quality Reviewer"
+      ]
+    },
+    {
+      "name": "Debug Error",
+      "file": "Workflows/Debug Error.workflow.md",
+      "description": "Finds the first meaningful failure, identifies root cause, applies a focused fix, and adds regression protection.",
+      "domains": [
+        "programming",
+        "web development"
+      ],
+      "personas": [
+        "Senior Software Engineer",
+        "Quality Assurance Engineer"
+      ],
+      "skills": [
+        "Error Log Analyzer",
+        "Debugger",
+        "Browser Debugger",
+        "Test Generator",
+        "Quality Reviewer"
+      ]
+    },
+    {
+      "name": "Review Existing Code",
+      "file": "Workflows/Review Existing Code.workflow.md",
+      "description": "Reviews code for correctness, security, compatibility, maintainability, and missing tests.",
+      "domains": [
+        "programming",
+        "security"
+      ],
+      "personas": [
+        "Senior Software Engineer",
+        "Security Engineer"
+      ],
+      "skills": [
+        "Requirement Analyst",
+        "Code Reviewer",
+        "Web Security Reviewer",
+        "Compatibility Reviewer",
+        "Test Generator",
+        "Quality Reviewer"
+      ]
+    },
+    {
+      "name": "Refactor Project",
+      "file": "Workflows/Refactor Project.workflow.md",
+      "description": "Improves project structure while preserving public behavior, tests, data formats, and platform compatibility.",
+      "domains": [
+        "programming",
+        "architecture"
+      ],
+      "personas": [
+        "Senior Software Engineer"
+      ],
+      "skills": [
+        "Requirement Analyst",
+        "Code Reviewer",
+        "Solution Architect",
+        "File Structure Planner",
+        "Code Refactorer",
+        "Test Generator",
+        "Compatibility Reviewer",
+        "Revision Manager"
+      ]
+    },
+    {
+      "name": "Generate Tests",
+      "file": "Workflows/Generate Tests.workflow.md",
+      "description": "Builds a focused test suite from acceptance criteria, defects, integration boundaries, and compatibility requirements.",
+      "domains": [
+        "testing",
+        "quality assurance"
+      ],
+      "personas": [
+        "Quality Assurance Engineer"
+      ],
+      "skills": [
+        "Requirement Analyst",
+        "Test Generator",
+        "Compatibility Reviewer",
+        "Quality Reviewer"
+      ]
+    },
+    {
+      "name": "Create System Prompt",
+      "file": "Workflows/Create System Prompt.workflow.md",
+      "description": "Creates a stable system prompt with scope, priorities, tools, uncertainty behavior, safety boundaries, and tests.",
+      "domains": [
+        "prompt engineering"
+      ],
+      "personas": [
+        "Prompt Engineer"
+      ],
+      "skills": [
+        "Requirement Analyst",
+        "System Prompt Designer",
+        "Context Builder",
+        "Structured Output Designer",
+        "Prompt Injection Reviewer",
+        "Prompt Evaluator",
+        "Prompt Tester"
+      ]
+    },
+    {
+      "name": "Improve Existing Prompt",
+      "file": "Workflows/Improve Existing Prompt.workflow.md",
+      "description": "Diagnoses prompt failures, preserves intent, refines instructions, adapts to the model, and verifies regressions.",
+      "domains": [
+        "prompt engineering"
+      ],
+      "personas": [
+        "Prompt Engineer"
+      ],
+      "skills": [
+        "Prompt Evaluator",
+        "Prompt Debugger",
+        "Prompt Refiner",
+        "Prompt Optimizer",
+        "Model Adapter",
+        "Prompt Tester",
+        "Revision Manager"
+      ]
+    },
+    {
+      "name": "Release Project",
+      "file": "Workflows/Release Project.workflow.md",
+      "description": "Prepares a release with validation, documentation, package review, Git checks, deployment readiness, and rollback.",
+      "domains": [
+        "release",
+        "deployment",
+        "documentation"
+      ],
+      "personas": [
+        "Senior Software Engineer",
+        "Technical Writer",
+        "Quality Assurance Engineer"
+      ],
+      "skills": [
+        "Quality Reviewer",
+        "Compatibility Reviewer",
+        "Documentation Generator",
+        "Deployment Assistant",
+        "Git and GitHub Assistant",
+        "Web Security Reviewer"
+      ]
+    },
+    {
+      "name": "Cross Platform Readiness",
+      "file": "Workflows/Cross Platform Readiness.workflow.md",
+      "description": "Prepares a project for Windows, Linux, and macOS paths, shells, permissions, runtimes, packaging, and launch behavior.",
+      "domains": [
+        "compatibility",
+        "release"
+      ],
+      "personas": [
+        "Senior Software Engineer",
+        "Quality Assurance Engineer"
+      ],
+      "skills": [
+        "Compatibility Reviewer",
+        "Dependency Analyst",
+        "PowerShell Developer",
+        "Python Developer",
+        "JavaScript Developer",
+        "Test Generator",
+        "Documentation Generator"
+      ]
+    }
+  ]
+}

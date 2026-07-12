@@ -1,0 +1,275 @@
+[
+  {
+    "prompt": "Analyze the requirements and define acceptance criteria.",
+    "intent": "requirements_analysis",
+    "skill": "Requirement Analyst",
+    "persona": "Senior Software Engineer",
+    "workflow": null
+  },
+  {
+    "prompt": "Create an implementation plan for this feature.",
+    "intent": "technical_planning",
+    "skill": "Technical Planner",
+    "persona": "Senior Software Engineer",
+    "workflow": "Add New Feature"
+  },
+  {
+    "prompt": "Design the software architecture and component interfaces.",
+    "intent": "architecture",
+    "skill": "Solution Architect",
+    "persona": "Senior Software Engineer",
+    "workflow": null
+  },
+  {
+    "prompt": "Tell me which files need to be created, modified, and deleted.",
+    "intent": "file_structure",
+    "skill": "File Structure Planner",
+    "persona": "Senior Software Engineer",
+    "workflow": null
+  },
+  {
+    "prompt": "Review the pip and npm dependency versions.",
+    "intent": "dependency_management",
+    "skill": "Dependency Analyst",
+    "persona": "Senior Software Engineer",
+    "workflow": null
+  },
+  {
+    "prompt": "Make the launch scripts work on Windows, Linux, and macOS.",
+    "intent": "compatibility",
+    "skill": "Compatibility Reviewer",
+    "persona": "Senior Software Engineer",
+    "workflow": "Cross Platform Readiness"
+  },
+  {
+    "prompt": "Generate the README and installation guide.",
+    "intent": "documentation",
+    "skill": "Documentation Generator",
+    "persona": "Technical Writer",
+    "workflow": null
+  },
+  {
+    "prompt": "Generate complete Python code for a CLI tool.",
+    "intent": "python",
+    "skill": "Python Developer",
+    "persona": "Python Developer",
+    "workflow": null
+  },
+  {
+    "prompt": "Explain this function line by line.",
+    "intent": "code_explanation",
+    "skill": "Code Explainer",
+    "persona": "Programming Tutor",
+    "workflow": null
+  },
+  {
+    "prompt": "Analyze this traceback and find the first meaningful error.",
+    "intent": "error_analysis",
+    "skill": "Error Log Analyzer",
+    "persona": "Senior Software Engineer",
+    "workflow": "Debug Error"
+  },
+  {
+    "prompt": "Debug this crash and fix the root cause.",
+    "intent": "debugging",
+    "skill": "Debugger",
+    "persona": "Senior Software Engineer",
+    "workflow": "Debug Error"
+  },
+  {
+    "prompt": "Review this code for correctness and security.",
+    "intent": "code_review",
+    "skill": "Code Reviewer",
+    "persona": "Security Engineer",
+    "workflow": "Review Existing Code"
+  },
+  {
+    "prompt": "Refactor this oversized module without changing behavior.",
+    "intent": "refactoring",
+    "skill": "Code Refactorer",
+    "persona": "Senior Software Engineer",
+    "workflow": "Refactor Project"
+  },
+  {
+    "prompt": "Write pytest regression tests for this bug.",
+    "intent": "testing",
+    "skill": "Test Generator",
+    "persona": "Quality Assurance Engineer",
+    "workflow": "Generate Tests"
+  },
+  {
+    "prompt": "Write a safe PowerShell script for Windows.",
+    "intent": "powershell",
+    "skill": "PowerShell Developer",
+    "persona": "Senior Software Engineer",
+    "workflow": null
+  },
+  {
+    "prompt": "Commit these changes and push to GitHub.",
+    "intent": "git",
+    "skill": "Git and GitHub Assistant",
+    "persona": "Senior Software Engineer",
+    "workflow": null
+  },
+  {
+    "prompt": "Create a semantic accessible HTML form.",
+    "intent": "html",
+    "skill": "HTML Developer",
+    "persona": "Frontend Developer",
+    "workflow": null
+  },
+  {
+    "prompt": "Fix the responsive CSS grid and horizontal overflow.",
+    "intent": "css",
+    "skill": "CSS Developer",
+    "persona": "Frontend Developer",
+    "workflow": null
+  },
+  {
+    "prompt": "Create a React component with loading and error states.",
+    "intent": "react",
+    "skill": "React Developer",
+    "persona": "Frontend Developer",
+    "workflow": null
+  },
+  {
+    "prompt": "Build the frontend and connect it to the API.",
+    "intent": "frontend",
+    "skill": "Frontend Developer",
+    "persona": "Frontend Developer",
+    "workflow": null
+  },
+  {
+    "prompt": "Build a validated backend server route.",
+    "intent": "backend",
+    "skill": "Backend Web Developer",
+    "persona": "Full Stack Developer",
+    "workflow": null
+  },
+  {
+    "prompt": "Build a full-stack React, API, and database feature.",
+    "intent": "full_stack",
+    "skill": "Full Stack Developer",
+    "persona": "Full Stack Developer",
+    "workflow": null
+  },
+  {
+    "prompt": "Design a paginated REST API endpoint.",
+    "intent": "api",
+    "skill": "API Developer",
+    "persona": "Full Stack Developer",
+    "workflow": null
+  },
+  {
+    "prompt": "Create a database migration and indexes.",
+    "intent": "database",
+    "skill": "Database Developer",
+    "persona": "Full Stack Developer",
+    "workflow": null
+  },
+  {
+    "prompt": "Analyze this browser console and CORS error.",
+    "intent": "browser_debugging",
+    "skill": "Browser Debugger",
+    "persona": "Frontend Developer",
+    "workflow": "Debug Error"
+  },
+  {
+    "prompt": "Review keyboard navigation, focus, and screen reader support.",
+    "intent": "accessibility",
+    "skill": "Accessibility Reviewer",
+    "persona": "Frontend Developer",
+    "workflow": null
+  },
+  {
+    "prompt": "Review this web login for XSS, CSRF, and authorization flaws.",
+    "intent": "web_security",
+    "skill": "Web Security Reviewer",
+    "persona": "Security Engineer",
+    "workflow": "Review Existing Code"
+  },
+  {
+    "prompt": "Prepare a production deployment and rollback plan.",
+    "intent": "deployment",
+    "skill": "Deployment Assistant",
+    "persona": "Full Stack Developer",
+    "workflow": null
+  },
+  {
+    "prompt": "Create a reusable prompt for reviewing code.",
+    "intent": "prompt_creation",
+    "skill": "Prompt Writer",
+    "persona": "Prompt Engineer",
+    "workflow": null
+  },
+  {
+    "prompt": "Refine this prompt and remove ambiguity.",
+    "intent": "prompt_refinement",
+    "skill": "Prompt Refiner",
+    "persona": "Prompt Engineer",
+    "workflow": "Improve Existing Prompt"
+  },
+  {
+    "prompt": "Create a system prompt for a local coding assistant.",
+    "intent": "system_prompt",
+    "skill": "System Prompt Designer",
+    "persona": "Prompt Engineer",
+    "workflow": "Create System Prompt"
+  },
+  {
+    "prompt": "Design a strict JSON output schema.",
+    "intent": "structured_output",
+    "skill": "Structured Output Designer",
+    "persona": "Prompt Engineer",
+    "workflow": null
+  },
+  {
+    "prompt": "Evaluate and score this prompt.",
+    "intent": "prompt_evaluation",
+    "skill": "Prompt Evaluator",
+    "persona": "Prompt Engineer",
+    "workflow": null
+  },
+  {
+    "prompt": "Create edge and adversarial tests for this prompt.",
+    "intent": "prompt_testing",
+    "skill": "Prompt Tester",
+    "persona": "Prompt Engineer",
+    "workflow": null
+  },
+  {
+    "prompt": "Adapt this prompt for a small local GGUF model.",
+    "intent": "model_adaptation",
+    "skill": "Model Adapter",
+    "persona": "Prompt Engineer",
+    "workflow": "Improve Existing Prompt"
+  },
+  {
+    "prompt": "Review this RAG pipeline for prompt injection.",
+    "intent": "prompt_injection",
+    "skill": "Prompt Injection Reviewer",
+    "persona": "Security Engineer",
+    "workflow": null
+  },
+  {
+    "prompt": "Design a grounded RAG prompt with source citations.",
+    "intent": "rag",
+    "skill": "RAG Prompt Designer",
+    "persona": "Prompt Engineer",
+    "workflow": null
+  },
+  {
+    "prompt": "Design a multi-agent workflow with tool permissions and stopping conditions.",
+    "intent": "agent_workflow",
+    "skill": "Agent Workflow Designer",
+    "persona": "Prompt Engineer",
+    "workflow": null
+  },
+  {
+    "prompt": "Prepare version 1.0 for release.",
+    "intent": "release",
+    "skill": "Deployment Assistant",
+    "persona": "Senior Software Engineer",
+    "workflow": "Release Project"
+  }
+]

@@ -1,0 +1,20 @@
+CODE REVIEW SEVERITY GUIDE
+
+BLOCKING
+- data loss
+- security vulnerability
+- broken required behavior
+- build or startup failure
+- incompatible public contract without migration
+
+IMPORTANT
+- likely correctness defect
+- weak failure handling
+- serious maintainability or performance risk
+- missing critical tests
+
+MINOR
+- localized clarity or low-risk maintainability issue
+
+OPTIONAL
+- preference or future improvement without current failure risk
